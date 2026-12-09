@@ -399,6 +399,18 @@ body:is([data-pal="sea"],[data-pal="sea2"])[data-sty="arc"] nav button.on{box-sh
 body:is([data-pal="sea"],[data-pal="sea2"])[data-sty="arc"] .cc.on{background:var(--deep);border-color:var(--deep);color:#fff}
 body:is([data-pal="sea"],[data-pal="sea2"]) .ah-h em{color:var(--ac)}
 body:is([data-pal="sea"],[data-pal="sea2"]) .sbar i{background:var(--ac)}
+
+/* === v7: обложки коллекций на странице персонажа === */
+.seg{display:inline-flex;border:1px solid var(--bd);padding:3px;border-radius:999px;margin-left:auto;background:var(--card)}
+body .seg button.ghost{border:0;background:none;color:var(--mut);padding:7px 16px;border-radius:999px;font-size:14px}
+body .seg button.ghost.on{background:var(--tx);color:var(--bg)}
+.kg{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:28px 16px;margin-top:24px}
+@media(min-width:700px){.kg{grid-template-columns:repeat(auto-fill,minmax(190px,1fr));gap:34px 20px}}
+.kg .kl{width:auto}
+.kg .kl b{font-size:22px}
+.kg .addc{align-self:start}
+.kv .kx{width:100%;height:100%;display:flex;align-items:center;justify-content:center;font:500 64px 'Cormorant Garamond',Georgia,serif;color:var(--mut)}
+.kh .chc{aspect-ratio:3/4}
 @media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
 </style>
 </head>
@@ -630,7 +642,9 @@ const charHead=(c,nc)=>{if(!c)return '';const n=itemsOf(c.id).length;
   return `<div class="bc"><button class="lk" onclick="go('home')">Главная</button>/<button class="lk" onclick="go('chars')">Персонажи</button>/<b>${esc(c.name)}</b></div>
   <div class="chh">${c.img?`<div class="chc"><img src="${c.img}" alt="" onerror="retry(this)"></div>`:''}<div class="chi"><h2 class="cn">${esc(c.name)}</h2>
   <div class="cst"><div><b>${n}</b><span>${pl(n,'образ','образа','образов')}</span></div><div><b>${nc}</b><span>${pl(nc,'полка','полки','полок')}</span></div></div>${charDesc(c)}</div></div>`};
-let KORD=null,sIdx=0,sLast=0,sSwiped=false;
+let KORD=null,sIdx=0,sLast=0,sSwiped=false,VM='k';
+try{VM=localStorage.getItem('wvm')==='s'?'s':'k'}catch(e){}
+function setVM(v){VM=v;try{localStorage.setItem('wvm',v)}catch(e){}render()}
 const kItems=c=>S.items.filter(i=>i.cat===c.id);
 const kCover=c=>c.img||(kItems(c).find(i=>i.img)||{}).img||'';
 function kOrder(){
@@ -641,7 +655,8 @@ function kOrder(){
   return KORD.map(id=>S.cats.find(c=>c.id===id));
 }
 const kMeta=c=>{const n=kItems(c).length;return charName(c.char)+' · '+n+' '+pl(n,'образ','образа','образов')};
-const kCard=c=>`<div class="kl" onclick="openShelf('${c.char}','${c.id}')"><div class="kv"><img src="${kCover(c)}" alt="" loading="lazy" onerror="retry(this)"></div><b>${esc(c.name)}</b><span class="tm">${esc(kMeta(c))}</span></div>`;
+const kCard=(c,loc)=>{const cv=kCover(c),n=kItems(c).length;
+  return `<div class="kl" onclick="${loc===true?`go('cat','${c.id}')`:`openShelf('${c.char}','${c.id}')`}"><div class="kv">${cv?`<img src="${cv}" alt="" loading="lazy" onerror="retry(this)">`:`<div class="kx">${esc([...(c.name||'?')][0].toUpperCase())}</div>`}</div><b>${esc(c.name)}</b><span class="tm">${loc===true?n+' '+pl(n,'образ','образа','образов'):esc(kMeta(c))}</span></div>`};
 function kOpen(){if(sSwiped){sSwiped=false;return}const ks=kOrder(),c=ks[sIdx%ks.length];if(c)openShelf(c.char,c.id)}
 function sCap(){const ks=kOrder(),n=ks.length,k=sIdx%n,c=ks[k];if(!c)return;
   const a=$('sN'),b=$('sM'),bar=document.querySelector('.sbar i');
@@ -688,7 +703,7 @@ function homeHtml(){
   h+=sldHtml();
   h+=`</section>`;
   const ks=kOrder();
-  if(ks.length)h+=`<section class="sh"><div class="hd"><h2>Коллекции</h2></div><div class="rw hc">${ks.map(kCard).join('')}</div></section>`;
+  if(ks.length)h+=`<section class="sh"><div class="hd"><h2>Коллекции</h2></div><div class="rw hc">${ks.map(c=>kCard(c)).join('')}</div></section>`;
   h+=`<section class="sh"><div class="hd"><h2>Модели</h2><button class="lk" onclick="go('chars')">Все персонажи</button></div><div class="rw hc">${S.chars.map(charTile).join('')}</div></section>`;
   const cols=COL.map(c=>[c,S.items.filter(i=>colorsOf(i).includes(c[0])).length]).filter(x=>x[1]);
   if(cols.length)h+=`<section class="sh"><div class="hd"><h2>По цвету</h2></div><div class="cols">${cols.map(([c,n])=>`<button class="colb" onclick="colAll('${c[0]}')"><b style="background:${c[2]}"></b>${c[1]} <small>${n}</small></button>`).join('')}</div></section>`;
@@ -726,6 +741,9 @@ function render(){
     m.innerHTML=`<div class="cb">${selBtn()}</div><div class="gr">${f.length?f.map(tile).join(''):(on?none:'<div class="empty">Здесь будут вещи, которые ты отметишь сердечком.</div>')}</div>`;
   }else if(V==='cat'){
     $('title').textContent=catName(catId);
+    {const c=S.cats.find(x=>x.id===catId),cv=c&&kCover(c),n=c?kItems(c).length:0;
+     if(c)$('lead').innerHTML=`<div class="bc"><button class="lk" onclick="go('home')">Главная</button>/<button class="lk" onclick="go('shelf')">${esc(charName(c.char))}</button>/<b>${esc(c.name)}</b></div>
+       <div class="chh kh">${cv?`<div class="chc"><img src="${cv}" alt="" onerror="retry(this)"></div>`:''}<div class="chi"><h2 class="cn">${esc(c.name)}</h2><div class="cst"><div><b>${n}</b><span>${pl(n,'образ','образа','образов')}</span></div></div></div></div>`}
     const its=itemsOf(charId).filter(i=>i.cat===catId&&match(i));
     m.innerHTML=`<div class="cb"><button class="ghost" onclick="go('shelf')">${ICON('back')} Назад</button><button class="ghost ed" onclick="renCat()">${ICON('edit')} Изменить</button>${selBtn()}<button class="ghost ed" onclick="openMoveCat()">${ICON('move')} Другому персонажу</button><button class="ghost ic ed" onclick="delCat()" aria-label="Удалить категорию">${ICON('trash')}</button></div><div class="gr">${on?'':addTile(catId)}${its.map(tile).join('')}</div>${on&&!its.length?none:''}`;
   }else if(on){
@@ -735,10 +753,12 @@ function render(){
   }else{
     $('title').textContent=charName(charId);
     const cs=catsOf(charId);
-    const top=`<div class="cb"><button class="ghost ed" onclick="openCh('${charId}')">${ICON('edit')} Изменить</button>${selBtn()}</div>`;
+    const seg=`<div class="seg"><button class="ghost${VM==='k'?' on':''}" onclick="setVM('k')">Обложки</button><button class="ghost${VM==='s'?' on':''}" onclick="setVM('s')">Полки</button></div>`;
+    const top=`<div class="cb"><button class="ghost ed" onclick="openCh('${charId}')">${ICON('edit')} Изменить</button>${VM==='s'?selBtn():''}${seg}</div>`;
     const arc=document.body.dataset.sty==='arc';
     $('title').textContent='Гардероб';
     $('lead').innerHTML=charHead(S.chars.find(x=>x.id===charId),cs.length)+top;
+    if(VM==='k'){m.innerHTML=cs.length?`<div class="kg">${cs.map(c=>kCard(c,true)).join('')}<button class="addc ed" onclick="addCat()" aria-label="Новая коллекция">${ICON('plus')}</button></div>`:`<div class="empty" style="margin-top:40px">Пока нет ни одной коллекции.<button class="ed" onclick="addCat()">${ICON('plus')} Создать коллекцию</button></div>`;return}
     m.innerHTML=(cs.length?cs.map(c=>{const its=S.items.filter(i=>i.cat===c.id);return `<section class="sh"><div class="hd"><h2>${esc(c.name)}<span class="tm">${its.length} ${pl(its.length,'образ','образа','образов')}</span></h2><button class="lk" onclick="go('cat','${c.id}')">Все (${its.length})</button></div>${ban(c.id,its)}<div class="rw rail">${addTile(c.id)}${(arc?its.slice(0,8):its).map(i=>tile(i)).join('')}</div></section>`}).join('')+`<button class="newshelf ed" onclick="addCat()">${ICON('plus')} Новая полка</button>`
      :`<div class="empty" style="margin-top:40px">Пока нет ни одной полки.<button class="ed" onclick="addCat()">${ICON('plus')} Создать полку</button></div>`);
   }
