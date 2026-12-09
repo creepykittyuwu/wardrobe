@@ -656,7 +656,7 @@ function kOrder(){
 }
 const kMeta=c=>{const n=kItems(c).length;return charName(c.char)+' · '+n+' '+pl(n,'образ','образа','образов')};
 const kCard=(c,loc)=>{const cv=kCover(c),n=kItems(c).length;
-  return `<div class="kl" onclick="${loc===true?`go('cat','${c.id}')`:`openShelf('${c.char}','${c.id}')`}"><div class="kv">${cv?`<img src="${cv}" alt="" loading="lazy" onerror="retry(this)">`:`<div class="kx">${esc([...(c.name||'?')][0].toUpperCase())}</div>`}</div><b>${esc(c.name)}</b><span class="tm">${loc===true?n+' '+pl(n,'образ','образа','образов'):esc(kMeta(c))}</span></div>`};
+  return `<div class="kl" onclick="${loc===true?`go('cat','${c.id}')`:`openShelf('${c.char}','${c.id}')`}"><div class="kv">${cv?`<img src="${cv}" alt="" loading="lazy" onerror="retry(this)">`:`<div class="kx">${esc([...(c.name||'?')][0].toUpperCase())}</div>`}</div><b>${esc(c.name)}</b><span class="tm">${loc?n+' '+pl(n,'образ','образа','образов'):esc(kMeta(c))}</span></div>`};
 function kOpen(){if(sSwiped){sSwiped=false;return}const ks=kOrder(),c=ks[sIdx%ks.length];if(c)openShelf(c.char,c.id)}
 function sCap(){const ks=kOrder(),n=ks.length,k=sIdx%n,c=ks[k];if(!c)return;
   const a=$('sN'),b=$('sM'),bar=document.querySelector('.sbar i');
@@ -703,7 +703,8 @@ function homeHtml(){
   h+=sldHtml();
   h+=`</section>`;
   const ks=kOrder();
-  if(ks.length)h+=`<section class="sh"><div class="hd"><h2>Коллекции</h2></div><div class="rw hc">${ks.map(c=>kCard(c)).join('')}</div></section>`;
+  S.chars.forEach(ch=>{const mine=ks.filter(c=>c.char===ch.id);if(!mine.length)return;
+    h+=`<section class="sh"><div class="hd"><h2>Коллекции: ${esc(ch.name)}<span class="tm">${mine.length} ${pl(mine.length,'коллекция','коллекции','коллекций')}</span></h2><button class="lk" onclick="enterChar('${ch.id}')">Все</button></div><div class="rw hc">${mine.map(c=>kCard(c,'n')).join('')}</div></section>`});
   h+=`<section class="sh"><div class="hd"><h2>Модели</h2><button class="lk" onclick="go('chars')">Все персонажи</button></div><div class="rw hc">${S.chars.map(charTile).join('')}</div></section>`;
   const cols=COL.map(c=>[c,S.items.filter(i=>colorsOf(i).includes(c[0])).length]).filter(x=>x[1]);
   if(cols.length)h+=`<section class="sh"><div class="hd"><h2>По цвету</h2></div><div class="cols">${cols.map(([c,n])=>`<button class="colb" onclick="colAll('${c[0]}')"><b style="background:${c[2]}"></b>${c[1]} <small>${n}</small></button>`).join('')}</div></section>`;
