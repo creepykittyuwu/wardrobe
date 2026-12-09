@@ -131,7 +131,8 @@
   {
    "id": "c1792782402599",
    "name": "OLD MONEY",
-   "char": "ch1"
+   "char": "ch1",
+   "img": "images/c1792782402599.jpg"
   },
   {
    "id": "c1793029256210",
@@ -156,7 +157,8 @@
   {
    "id": "c1796832595115",
    "name": "Casual",
-   "char": "ch1"
+   "char": "ch1",
+   "img": "images/c1796832595115.jpg"
   },
   {
    "id": "c1796833105799",
@@ -2452,97 +2454,6 @@
    "cat": "c1796832595115",
    "desc": "Main color: Dusty rose / light blue denim / white / gold. Outfit: Dusty rose knit wrap top with a deep V-neckline and a bow tied at the side waist, worn with a light blue denim A-line mini skirt with a button front. Fabric / transparency: Soft matte knit top and washed denim skirt, both opaque. Cutouts / straps: Deep V-neckline with cleavage, cropped wrap top showing a strip of the midriff, no straps. Figure: Full, large bust; narrow waist; wide hips and soft thighs. Silhouette: Fitted cropped wrap top with a short, slightly flared denim skirt. Length: Skirt ends at upper thigh. Sleeves: Loose three-quarter sleeves with turned-up cuffs. Footwear: White canvas platform sneakers with white socks. Accessories: Layered thin gold necklaces, small pearl stud earrings, thin gold bracelet, small pearl hairpins in the buns. Hairstyle: Two high curly space buns on top of the head decorated with pearl pins, the rest of the very long wavy hair left loose down the back, curled strands framing the face.",
    "img": "images/i1796834146334.jpg",
-   "fav": false
-  },
-  {
-   "id": "i1796834370011",
-   "cat": "c1796832595115",
-   "desc": "Main color: Red / white / tan. Outfit: Red and white gingham corset top with a sweetheart neckline, a front lace-up detail and thin shoulder straps, worn with high-waisted wide white cropped trousers. Fabric / transparency: Structured cotton gingham top and soft flowing trousers, both opaque. Cutouts / straps: Thin spaghetti straps, low sweetheart neckline with cleavage, front lacing, no skin cutouts. Figure: Full, large bust; narrow waist; wide hips and soft thighs. Silhouette: Fitted cropped corset top with loose, wide culotte-style trousers. Length: Trousers end at mid-calf. Sleeves: Sleeveless. Footwear: Tan rope espadrille sandals with ankle ties. Accessories: Small red cherry drop earrings, red gingham ribbon in the braid, red nail polish. Hairstyle: Very long wavy hair with a braid wrapped across the top of the head like a crown, decorated with a gingham ribbon, the rest left loose down the back.",
-   "img": "images/i1796834370011.jpg",
-   "fav": false
-  },
-  {
-   "id": "i1796834370012",
-   "cat": "c1796832595115",
-   "desc": "Main color: Black / light beige denim / white / silver. Outfit: Fitted black ribbed long-sleeve top with a square neckline, tucked into high-waisted light beige flared jeans with raw hems. Fabric / transparency: Ribbed cotton knit top and washed denim, both opaque. Cutouts / straps: Wide square neckline with cleavage, no straps or cutouts. Figure: Full, large bust; narrow waist; wide hips and soft thighs. Silhouette: Fitted top with high-waisted, flared bootcut jeans. Length: Jeans reach the floor, covering most of the shoes. Sleeves: Long fitted ribbed sleeves. Footwear: White chunky sneakers. Accessories: Small silver hoop earrings, thin silver chain necklace with a tiny star pendant, silver rings, black velvet ribbon bow on the ponytail. Hairstyle: All hair gathered into a very high curly ponytail tied with a black velvet ribbon, long ringlet curls falling down the back.",
-   "img": "images/i1796834370012.jpg",
-   "fav": false
-  },
-  {
-   "id": "i1796834370013",
-   "cat": "c1796832595115",
-   "desc": "Main color: Champagne / ivory / beige denim / blush pink. Outfit: Champagne satin camisole top with ivory lace trim along the V-neckline and thin spaghetti straps, tucked into baggy high-waisted wide-leg beige jeans. Fabric / transparency: Smooth satin camisole with lace trim and washed denim, both opaque. Cutouts / straps: Thin spaghetti straps, V-neckline with cleavage, no cutouts. Figure: Full, large bust; narrow waist; wide hips and soft thighs. Silhouette: Fitted camisole with very wide, loose floor-length jeans. Length: Jeans reach the floor. Sleeves: Sleeveless. Footwear: Blush pink glossy ballet flats with small bows. Accessories: Small pearl stud earrings, thin gold chain necklace, pink satin bow hair clip, pink nail polish. Hairstyle: Very long knee-length loose hair with soft waves and big curly ends, swept to one side, with a small pink bow clip above one ear.",
-   "img": "images/i1796834370013.jpg",
-   "fav": false
-  },
-  {
-   "id": "i1796834370014",
-   "cat": "c1796832595115",
-   "desc": "Main color: Sage green / cream / white / gold. Outfit: Sage green ribbed knit halter crop top with a crossed neck strap and a keyhole cutout on the chest, worn with a high-waisted cream midi skirt with side pockets. Fabric / transparency: Ribbed knit top and smooth matte skirt, both opaque. Cutouts / straps: Halter neck, keyhole cutout on the chest showing cleavage, bare shoulders and back of arms, cropped top showing a strip of the midriff. Figure: Full, large bust; narrow waist; wide hips and soft thighs. Silhouette: Fitted cropped halter top with a wide, flowing A-line midi skirt. Length: Skirt ends at mid-calf. Sleeves: Sleeveless. Footwear: White chunky platform sandals with buckle straps. Accessories: Small gold stud earrings, thin gold bangles, sage green nail polish, sage green ribbons on the buns. Hairstyle: Two curly buns on top of the head tied with sage green ribbons, wispy bangs, the rest of the long wavy hair left loose down the back.",
-   "img": "images/i1796834370014.jpg",
-   "fav": false
-  },
-  {
-   "id": "i1796834531922",
-   "cat": "c1796832595115",
-   "desc": "Main color: White / grey denim / tan / gold. Outfit: Oversized white linen button-up shirt with the top buttons undone and the front tied in a knot at the waist, worn with a straight mid-wash grey denim midi skirt with a front side slit. Fabric / transparency: Soft crinkled linen shirt and washed denim skirt, both opaque. Cutouts / straps: Deep open V-neckline with cleavage, slit on the skirt rising above the knee, no straps. Figure: Full, large bust; narrow waist; wide hips and soft thighs. Silhouette: Loose knotted shirt over a fitted straight pencil-like midi skirt. Length: Skirt ends at mid-calf. Sleeves: Long sleeves rolled up to the elbows. Footwear: Tan leather sandals with thin straps and a low block heel. Accessories: Small gold hoop earrings, layered thin gold necklaces with a small coin pendant, thin gold bangle, thin gold hair stick in the bun. Hairstyle: All hair gathered into a messy low bun held with a gold hair stick, curly wavy strands falling around the face.",
-   "img": "images/i1796834531922.jpg",
-   "fav": false
-  },
-  {
-   "id": "i1796834567677",
-   "cat": "c1791370419407",
-   "desc": "Main color: White / olive green / cognac / gold. Outfit: Crisp white short-sleeve button-up shirt with an open collar, tucked into a high-waisted olive green straight midi skirt with a side slit, cinched with a thin cognac leather belt. Fabric / transparency: Crisp cotton shirt and smooth matte skirt, both opaque. Cutouts / straps: Open collar, no straps; slit on the skirt rising to the knee. Figure: Full, large bust; narrow waist; wide hips and soft thighs. Silhouette: Neat tucked-in shirt with a fitted, figure-hugging pencil midi skirt. Length: Skirt ends at mid-calf. Sleeves: Short shirt sleeves. Footwear: Cognac brown glossy leather pointed-toe pumps with a low heel. Accessories: Small gold stud earrings, thin gold watch with a cognac leather strap, thin gold ring, cognac leather hair cuff on the ponytail. Hairstyle: All hair smoothed back into a low wavy ponytail draped over one shoulder, secured with a leather hair cuff, center part.",
-   "img": "images/i1796834567677.jpg",
-   "fav": false
-  },
-  {
-   "id": "i1796834779242",
-   "cat": "c1796832595115",
-   "desc": "Main color: Terracotta / cream / tan / gold. Outfit: Boho maxi dress with a ruched terracotta sweetheart bodice on thin straps and a tiered cream skirt with a small terracotta floral print and ruffled tiers. Fabric / transparency: Soft cotton with a gathered bodice and airy tiered skirt, opaque. Cutouts / straps: Thin spaghetti straps, sweetheart neckline with cleavage, no cutouts. Figure: Full, large bust; narrow waist; wide hips and soft thighs. Silhouette: Fitted ruched bodice flowing into a full, layered tiered skirt. Length: Ankle-length maxi. Sleeves: Sleeveless. Footwear: Tan leather slide sandals with a low wedge. Accessories: Layered thin gold necklaces, small gold hoop earrings, stacked thin gold bangles on both wrists, small dried flowers in the hair. Hairstyle: Very long knee-length loose hair with soft waves and big curly ends, with thin braids from the temples tied back like a headband and decorated with small dried flowers.",
-   "img": "images/i1796834779242.jpg",
-   "fav": false
-  },
-  {
-   "id": "i1796834870033",
-   "cat": "c1796832595115",
-   "desc": "Main color: Graphite grey / black / silver. Outfit: Fitted graphite grey top with a wide scoop neckline, tucked into high-waisted wide-leg black trousers with front pleats, cinched with a black leather belt with a silver buckle. Fabric / transparency: Soft matte jersey top and smooth tailored trousers, both opaque. Cutouts / straps: Wide scoop neckline with bare collarbones and cleavage, no straps or cutouts. Figure: Full, large bust; narrow waist; wide hips and soft thighs. Silhouette: Fitted top with long, loose, wide tailored trousers. Length: Trousers reach the floor, showing only the toes of the shoes. Sleeves: Fitted three-quarter sleeves. Footwear: Black glossy pointed-toe flats. Accessories: Thin silver bracelet, no visible earrings. Hairstyle: All hair smoothed back and gathered into a high messy top knot bun, a few short wispy strands at the temples.",
-   "img": "images/i1796834870033.jpg",
-   "fav": false
-  },
-  {
-   "id": "i1796835051611",
-   "cat": "c1792782402599",
-   "desc": "Main color: White / cream / navy / brown / gold. Outfit: Crisp white cotton shirt with a classic collar tucked into a high-waisted navy knife-pleated midi skirt, cinched with a thin brown leather belt with a gold buckle, with a cream cable-knit sweater draped over the shoulders and its sleeves knotted across the chest. Fabric / transparency: Crisp cotton shirt, chunky cable knit and fine pleated skirt, all opaque. Cutouts / straps: No cutouts or straps; top shirt button undone. Figure: Full, large bust; narrow waist; wide hips and soft thighs. Silhouette: Neat tucked-in shirt with a long, straight pleated midi skirt and a soft knit layer over the shoulders. Length: Skirt ends at mid-calf. Sleeves: Long shirt sleeves with buttoned cuffs. Footwear: Brown glossy leather horsebit loafers. Accessories: Small pearl stud earrings, thin gold watch with a brown leather strap, thin gold signet ring, navy velvet ribbon bow at the nape. Hairstyle: All hair smoothed back into a low wavy ponytail draped over one shoulder, tied with a navy velvet bow at the nape, center part.",
-   "img": "images/i1796835051611.jpg",
-   "fav": false
-  },
-  {
-   "id": "i1796835104230",
-   "cat": "c1792782402599",
-   "desc": "Main color: Cream / white / navy / beige / gold. Outfit: Cream fine-knit short-sleeve top with a deep V-neckline, tucked into high-waisted white tailored trousers with sharp front creases and a thin gold chain belt. Fabric / transparency: Soft fine knit top and smooth tailored trousers, both opaque. Cutouts / straps: Deep V-neckline with cleavage, no straps or cutouts. Figure: Full, large bust; narrow waist; wide hips and soft thighs. Silhouette: Fitted top with high-waisted trousers that flare slightly from the knee. Length: Trousers reach the floor, showing only the toes of the shoes. Sleeves: Short fitted sleeves. Footwear: Beige leather slingback kitten heels with black toe caps. Accessories: Large thin gold hoop earrings, small gold pendant necklace, gold tennis bracelet, delicate gold watch, navy and cream patterned silk scarf tied as a headband. Hairstyle: Very long knee-length loose hair in a glossy voluminous blowout with big bouncy curls, with a silk scarf headband tied with a knot on top.",
-   "img": "images/i1796835104230.jpg",
-   "fav": false
-  },
-  {
-   "id": "i1796835162566",
-   "cat": "c1792782402599",
-   "desc": "Main color: Camel / champagne beige / nude / gold / pearl white. Outfit: Camel silk satin blouse with a deep wrap V-neckline and voluminous sleeves, tucked into high-waisted wide-leg pleated trousers in a matching satin tone, cinched with a slim camel leather belt with a gold buckle. Fabric / transparency: Glossy silk satin blouse and trousers with a soft sheen, opaque. Cutouts / straps: Deep V-neckline with cleavage, no straps or cutouts. Figure: Full, large bust; narrow waist; wide hips and soft thighs. Silhouette: Soft draped blouse and flowing wide trousers in one tone, reading almost like a jumpsuit. Length: Trousers reach the floor. Sleeves: Long voluminous bishop sleeves gathered into buttoned cuffs. Footwear: Nude glossy pointed-toe stiletto pumps. Accessories: Single strand pearl necklace, pearl drop earrings, gold bangle watch, pearl hair comb in the bun. Hairstyle: All hair gathered into an elegant low chignon decorated with a pearl hair comb, soft curled strands framing the face.",
-   "img": "images/i1796835162566.jpg",
-   "fav": false
-  },
-  {
-   "id": "i1796835222000",
-   "cat": "c1792782402599",
-   "desc": "Main color: Cream / beige / dark brown / gold. Outfit: Fitted cream ribbed knit short-sleeve polo top with an open collar and a deep V placket, tucked into high-waisted fitted beige riding breeches, cinched with a dark brown leather belt with a gold horsebit buckle. Fabric / transparency: Ribbed knit top and stretchy smooth breeches, both opaque. Cutouts / straps: Deep V-neckline with cleavage, no straps or cutouts. Figure: Full, large bust; narrow waist; wide hips and soft thighs. Silhouette: Fitted equestrian look with a tucked-in top and skin-tight breeches tucked into tall boots. Length: Breeches tucked into knee-high boots. Sleeves: Short fitted sleeves. Footwear: Tall glossy dark brown leather knee-high riding boots with a low block heel. Accessories: Small gold stud earrings, gold chain bracelet, slim gold watch. Hairstyle: All hair gathered into a sleek high ponytail with a strand wrapped around the base, long wavy ponytail falling down the back.",
-   "img": "images/i1796835222000.jpg",
-   "fav": false
-  },
-  {
-   "id": "i1796835572933",
-   "cat": "c1792782402599",
-   "desc": "Main color: White / cream / navy / green / gold. Outfit: Fitted white sleeveless knit top with a V-neckline trimmed in navy and green stripes, worn with a white pleated tennis mini skirt and a cream cable-knit cardigan tied around the waist. Fabric / transparency: Ribbed knit top, crisp pleated skirt and chunky cable knit, all opaque. Cutouts / straps: Sleeveless with wide straps, V-neckline with cleavage, no cutouts. Figure: Full, large bust; narrow waist; wide hips and soft thighs. Silhouette: Fitted top with a short flared pleated skirt, the cardigan knotted at the front of the waist. Length: Skirt ends at upper thigh. Sleeves: Sleeveless. Footwear: White glossy pointed flats worn with white ankle socks with a thin green stripe. Accessories: Small pearl stud earrings, thin white satin headband, gold tennis bracelet. Hairstyle: All hair brushed back into a sleek high ponytail with a long soft wavy tail falling down the back, thin satin headband, center part.",
-   "img": "images/i1796835572933.jpg",
    "fav": false
   }
  ]
