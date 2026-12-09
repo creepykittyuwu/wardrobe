@@ -319,6 +319,14 @@ body[data-sty="arc"] h1::before{display:none}
 body[data-sty="arc"] header{margin-top:0;border-radius:0;border:0;border-bottom:1px solid var(--bd);box-shadow:none;padding:12px 0;background:color-mix(in srgb,var(--bg) 92%,transparent)}
 body[data-sty="arc"] button{border-radius:0}
 body[data-sty="arc"] button:not(.ghost):not(.lk):not(.colb):not(.cc):not(.clr):not(.nv):not(.ov){background:var(--tx);color:var(--bg)}
+body[data-sty="arc"] .lr button{background:none!important;color:var(--tx)!important}
+body[data-sty="arc"] nav button{background:none!important;color:var(--mut)!important}
+body[data-sty="arc"] nav button.on{color:var(--tx)!important}
+.ahr .ph{max-height:66vh}
+body[data-sty="arc"][data-sz="m"]{--ar:2/3}
+body[data-sty="arc"] .p{background:transparent}
+body[data-sty="arc"] .ahr .ph{background:transparent;border:0}
+@media(min-width:900px){body[data-sty="arc"] h1{margin-right:auto}}
 body[data-sty="arc"] button.ghost{background:transparent;border:1px solid var(--bd);color:var(--tx)}
 body[data-sty="arc"] header button.ghost{border-color:transparent;border-radius:50%}
 body[data-sty="arc"] header button.ic:not(.ghost){border-radius:50%}
@@ -497,7 +505,7 @@ const ban=(cid,its)=>{const nw=its.filter(isNew);if(!nw.length||selOn)return '';
 function hideBan(cid,n){try{localStorage.setItem(nbKey(cid),String(n))}catch(e){}render()}
 const ttl=i=>{const d=i.desc||'',m=d.match(/outfit:\s*([^.]*)/i);return (m?m[1]:d).trim()};
 const fmtD=t=>new Date(t).toLocaleDateString('ru',{day:'numeric',month:'long'});
-const tile=(i,meta)=>{const on=selOn&&sel.has(i.id);if(typeof meta!=='string'){const t=stamp(i);meta=t?'добавлено '+fmtD(t):''}return `<div class="t${on?' sel':''}" onclick="${selOn?`pick('${i.id}',this)`:`openItem('${i.id}')`}"><div class="p"><img src="${i.img}" alt="" loading="lazy" onerror="retry(this)">${isNew(i)&&!selOn?'<div class="nw">NEW</div>':''}${i.fav&&!selOn?`<div class="hb">${ICON('heart')}</div>`:''}${selOn?`<div class="ck">${on?ICON('check'):''}</div>`:''}</div><span>${esc(ttl(i)||'Без описания')}</span>${meta?`<em class="tm">${esc(meta)}</em>`:''}</div>`};
+const tile=(i,meta)=>{const on=selOn&&sel.has(i.id);if(typeof meta!=='string'){const t=stamp(i);meta=t?'добавлено '+fmtD(t):''}return `<div class="t${on?' sel':''}" onclick="${selOn?`pick('${i.id}',this)`:`openItem('${i.id}')`}"><div class="p"><img src="${i.img}" alt="" loading="lazy" onerror="retry(this)">${isNew(i)&&!selOn?'<div class="nw">NEW</div>':''}${i.fav&&!selOn?`<div class="hb">${ICON('heart')}</div>`:''}${selOn?`<div class="ck">${on?ICON('check'):''}</div>`:''}</div>${ttl(i)?`<span>${esc(ttl(i))}</span>`:''}${meta?`<em class="tm">${esc(meta)}</em>`:''}</div>`};
 const selBtn=()=>`<button class="ghost ed" onclick="toggleSel()">${ICON('check')} ${selOn?'Отменить выбор':'Выбрать'}</button>`;
 const addTile=c=>`<button class="addt ed" onclick="openAdd('${c}')" aria-label="Добавить вещь">${ICON('plus')}</button>`;
 const can=()=>!!(G.u&&G.r&&G.t);
