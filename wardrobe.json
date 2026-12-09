@@ -152,6 +152,11 @@
    "id": "c1793029586184",
    "name": "Gothic",
    "char": "ch1791830474154"
+  },
+  {
+   "id": "c1796832595115",
+   "name": "Casual",
+   "char": "ch1"
   }
  ],
  "items": [
@@ -2316,6 +2321,20 @@
    "cat": "c1793029435363",
    "desc": "",
    "img": "images/i1793029470997.jpg",
+   "fav": false
+  },
+  {
+   "id": "i1796832595116",
+   "cat": "c1796832595115",
+   "desc": "Main color: Sky blue / light denim / tan. Outfit: Light blue cotton sundress with thin shoulder straps and a square neckline, worn with a cropped light-wash denim jacket open over the shoulders. Fabric / transparency: Soft matte cotton dress, slightly light and airy at the hem; the denim jacket is opaque. Cutouts / straps: Thin spaghetti shoulder straps, square neckline with cleavage, no skin cutouts. Figure: Full, large bust; narrow waist; wide hips and soft thighs. Silhouette: Fitted bodice flowing into a soft A-line skirt, short boxy jacket on top. Length: Dress ends just below the knee, jacket ends at the waist. Sleeves: Sleeveless dress; denim jacket sleeves rolled up to the elbows. Footwear: Tan leather block-heel sandals with ankle straps. Accessories: Small pearl stud earrings, thin gold anklet, thin white lace trim along the dress hem. Hairstyle: Very long knee-length hair with soft waves and big curly ends, styled in a half updo with a small white satin bow tied at the back, loose curls down the back and curled strands framing the face.",
+   "img": "images/i1796832595116.jpg",
+   "fav": false
+  },
+  {
+   "id": "i1796832595117",
+   "cat": "c1796832595115",
+   "desc": "Main color: White / cream / navy / brown. Outfit: White oxford button-down shirt with a pointed collar, worn under a cream and navy argyle V-neck sweater vest, with a navy knee-length pleated skirt. Fabric / transparency: Crisp cotton shirt, soft knit vest, structured pleated skirt, all opaque. Cutouts / straps: No cutouts or straps; shirt hem slightly visible under the vest. Figure: Full, large bust; narrow waist; wide hips and soft thighs. Silhouette: Fitted vest over a loose shirt, A-line pleated skirt with crisp pleats. Length: Skirt ends at the knee. Sleeves: Long shirt sleeves rolled up to the elbows. Footwear: Brown leather penny loafers with white crew socks. Accessories: Navy velvet headband, navy grosgrain ribbon bow on the ponytail, small gold hoop earrings, wristwatch with a thin brown leather strap. Hairstyle: Very long knee-length hair with soft waves and big curly ends, pulled back from the forehead with a headband and gathered into a low ponytail tied with a ribbon bow.",
+   "img": "images/i1796832595117.jpg",
    "fav": false
   }
  ]
