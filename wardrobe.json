@@ -184,6 +184,11 @@
    "name": "Alt",
    "char": "ch1",
    "img": "images/c1796833105799.jpg"
+  },
+  {
+   "id": "c1796848221172",
+   "name": "Gothic",
+   "char": "ch1"
   }
  ],
  "items": [
@@ -2516,8 +2521,16 @@
    "nai": "black turtleneck crop top, ribbed, cleavage cutout, shoulder cutout, long sleeves, bare midriff, black leather miniskirt, belt, hip chains, fishnet pantyhose, thigh strap, o-ring, chain, black combat boots, platform boots, buckles, cross necklace, rings, black nails, very long hair, curtain bangs, hands on hips, legs apart"
   },
   {
+   "id": "i1793006277052",
+   "cat": "c1791370419407",
+   "desc": "Main color: Black / white / silver. Outfit: Dark academia office look: a white blouse buttoned up to a ruffled high collar with big puffed sleeves, under a fitted black buttoned waistcoat, with a black pencil mini skirt with a front slit and sheer black tights with an outlined bow pattern. Fabric / transparency: Soft opaque cotton blouse, matte black waistcoat and skirt, sheer patterned tights. Cutouts / straps: Closed neckline, a small slit at the skirt hem. Figure: Very full, large bust; narrow waist; wide hips and thick, soft thighs. Silhouette: Fitted waistcoat and pencil skirt with voluminous sleeves. Length: Skirt at mid-thigh. Sleeves: Long puffed sleeves with ruffled cuffs. Footwear: Black patent pointed loafers with silver horsebit buckles. Accessories: Thin round wire-rimmed glasses, silver flower hair clip, silver cross necklace over the collar, drop earrings. Hairstyle: Very long loose curls swept to one side with a silver flower clip. Pose: Three-quarter view, pushing up the glasses with one hand.",
+   "img": "images/i1793006277052.jpg",
+   "fav": false,
+   "nai": "white blouse, buttoned blouse, high collar, frilled collar, puffy long sleeves, frilled cuffs, black waistcoat, black pencil skirt, miniskirt, side slit, black pantyhose, bow print legwear, black loafers, horsebit, round eyewear, adjusting eyewear, flower hair clip, cross necklace, drop earrings, very long hair, curly hair, hair over shoulder, three-quarter view, dark academia, office lady"
+  },
+  {
    "id": "i1791826687065",
-   "cat": "c1796833105799",
+   "cat": "c1796848221172",
    "desc": "Main color: Burgundy / ivory / black. Outfit: Gothic doll look: a strapless burgundy pinstriped velvet corset with side lacing and long black ribbons, a huge fluffy ivory off-shoulder shrug, ivory ruffled lace bloomers with embroidery, burgundy fishnet tights and long burgundy opera gloves. Fabric / transparency: Pinstriped velvet, fluffy ivory trim, cotton lace ruffles, fishnet, glossy gloves. Cutouts / straps: Strapless neckline with bare shoulders and cleavage, side lacing. Figure: Very full, large bust; narrow waist; wide hips and thick, soft thighs. Silhouette: Corseted body, a wide fluffy cloud around the arms, short puffed bloomers, long mesh legs. Length: Corset to the hips, bloomers at the upper thigh. Sleeves: Fluffy off-shoulder shrug with opera gloves. Footwear: Burgundy patent platform Mary Janes with ruffled lace socks tied with black ribbons. Accessories: Ivory lace choker with a gold-and-pearl cross, ivory lace and pearl hair bow, pearl drop earrings, long black ribbons. Hairstyle: Very long soft waves, center part, lace bow on one side. Pose: Gloved hands folded in front, knees together, toes turned in.",
    "img": "images/i1791826687065.jpg",
    "fav": false,
@@ -2525,7 +2538,7 @@
   },
   {
    "id": "i1791826705902",
-   "cat": "c1796833105799",
+   "cat": "c1796848221172",
    "desc": "Main color: Black / white / silver. Outfit: Gothic glam: a black strapless ribbed bandeau top with a lace high-collar halter and a hanging silver cross, a wide black leather underbust corset with buckles and chains, a layered black tulle ruffled mini skirt with a long sheer trailing back, and a huge white shaggy faux fur coat off the shoulders. Fabric / transparency: Ribbed knit, glossy leather, sheer black tulle and lace, long white faux fur. Cutouts / straps: Strapless top with a lace collar, cleavage, bare shoulders and legs, lace thigh garter with a cross charm. Figure: Very full, large bust; narrow waist; wide hips and thick, soft thighs. Silhouette: Corseted waist with a frilly short skirt, a sheer train and a big fluffy coat. Length: Mini skirt at the upper thigh, sheer back to the floor. Sleeves: Sleeveless; the fur coat drapes around the arms. Footwear: Black patent pointed stilettos with silver ankle chains. Accessories: Silver cross pendants, chains on the corset, lace thigh garter with a cross, large black bow with pearls on the arm, drop earrings. Hairstyle: Very long loose waves, center part. Pose: Three-quarter view, one hand holding the fur coat, stepping forward.",
    "img": "images/i1791826705902.jpg",
    "fav": false,
@@ -2533,19 +2546,11 @@
   },
   {
    "id": "i1791826718838",
-   "cat": "c1796833105799",
+   "cat": "c1796848221172",
    "desc": "Main color: Burgundy / black / silver. Outfit: Victorian gothic: a black mesh high-collar blouse with burgundy lace embroidery and black lace over the bust, a black glossy corset with burgundy lacing, a full burgundy satin tiered ruffle mini skirt, and garter straps with sheer black stockings with burgundy lace tops. Fabric / transparency: Sheer mesh sleeves, floral lace, glossy corset, satin ruffles, sheer stockings. Cutouts / straps: High lace collar, garter straps peeking under the skirt. Figure: Very full, large bust; narrow waist; wide hips and thick, soft thighs. Silhouette: Strict corseted hourglass with wide sheer sleeves and a short full skirt. Length: Skirt at the upper thigh, stockings to the thighs. Sleeves: Wide sheer bell sleeves with burgundy lace cuffs and black bows at the shoulders. Footwear: Black patent platform lace-up ankle boots with burgundy ribbon laces. Accessories: Silver spider brooch at the collar, pearl drop earrings, black hair bow. Hairstyle: Half updo with a black ribbon bow, long curls down the back, tendrils framing the face. Pose: Three-quarter view, one hand touching the brooch.",
    "img": "images/i1791826718838.jpg",
    "fav": false,
    "nai": "black see-through blouse, mesh, high collar, burgundy lace, lace bust, wide sleeves, bell sleeves, shoulder bows, spider brooch, black corset, burgundy lacing, burgundy satin skirt, tiered skirt, ruffled miniskirt, garter straps, black thighhighs, lace-trimmed legwear, platform boots, lace-up boots, pearl earrings, hair bow, half updo, very long hair, curly hair, hand on own chest, three-quarter view, victorian goth"
-  },
-  {
-   "id": "i1793006277052",
-   "cat": "c1791370419407",
-   "desc": "Main color: Black / white / silver. Outfit: Dark academia: an oversized white blouse with a wide collar open at the neck under a black waistcoat top tied in a knot at the front, with a black pleated mini skirt and sheer black tights with an outlined bow pattern. Fabric / transparency: Soft opaque cotton, matte black waistcoat, sheer patterned tights. Cutouts / straps: Open collar with deep cleavage, a small gap of midriff under the knot. Figure: Very full, large bust; narrow waist; wide hips and thick, soft thighs. Silhouette: Fitted waistcoat over a loose blouse with a flared skirt. Length: Upper thigh. Sleeves: Long loose sleeves gathered with ruffled cuffs. Footwear: Black patent pointed loafers with silver horsebit buckles. Accessories: Thin round wire-rimmed glasses, silver flower hair clip, silver cross necklace, drop earrings. Hairstyle: Very long loose curls swept to one side with a silver flower clip. Pose: Pushing up the glasses with one hand.",
-   "img": "images/i1793006277052.jpg",
-   "fav": false,
-   "nai": "white blouse, oversized blouse, open collar, cleavage, puffy sleeves, black waistcoat, tied front, black pleated skirt, miniskirt, black pantyhose, bow print legwear, black loafers, horsebit, round eyewear, adjusting eyewear, flower hair clip, cross necklace, drop earrings, very long hair, curly hair, hair over shoulder, dark academia"
   }
  ]
 }
