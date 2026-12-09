@@ -503,7 +503,8 @@ const ban=(cid,its)=>{const nw=its.filter(isNew);if(!nw.length||selOn)return '';
   const last=Math.max(...nw.map(i=>+String(i.id).slice(1))),n=nw.length,m=n%10,w=(n%100>10&&n%100<20)?'образов':m==1?'образ':(m>1&&m<5)?'образа':'образов';
   return `<div class="nb"><b>NEW</b><div><strong>Новое на полке · ${n} ${w}</strong>добавлено ${new Date(last).toLocaleDateString('ru',{day:'numeric',month:'long'})}</div><button onclick="hideBan('${cid}',${n})" aria-label="Скрыть">✕</button></div>`};
 function hideBan(cid,n){try{localStorage.setItem(nbKey(cid),String(n))}catch(e){}render()}
-const ttl=i=>{const d=i.desc||'',m=d.match(/outfit:\s*([^.]*)/i);return (m?m[1]:d).trim()};
+const short=s=>{s=s.trim();let t=s.split(/,|;| — /)[0];if(t.length>64){const w=t.search(/\s(with|over|under|and|in)\s/i);if(w>12)t=t.slice(0,w)}return t.trim()};
+const ttl=i=>{const d=i.desc||'',m=d.match(/outfit:\s*([^.]*)/i);return m?short(m[1]):d.trim()};
 const fmtD=t=>new Date(t).toLocaleDateString('ru',{day:'numeric',month:'long'});
 const tile=(i,meta)=>{const on=selOn&&sel.has(i.id);if(typeof meta!=='string'){const t=stamp(i);meta=t?'добавлено '+fmtD(t):''}return `<div class="t${on?' sel':''}" onclick="${selOn?`pick('${i.id}',this)`:`openItem('${i.id}')`}"><div class="p"><img src="${i.img}" alt="" loading="lazy" onerror="retry(this)">${isNew(i)&&!selOn?'<div class="nw">NEW</div>':''}${i.fav&&!selOn?`<div class="hb">${ICON('heart')}</div>`:''}${selOn?`<div class="ck">${on?ICON('check'):''}</div>`:''}</div>${ttl(i)?`<span>${esc(ttl(i))}</span>`:''}${meta?`<em class="tm">${esc(meta)}</em>`:''}</div>`};
 const selBtn=()=>`<button class="ghost ed" onclick="toggleSel()">${ICON('check')} ${selOn?'Отменить выбор':'Выбрать'}</button>`;
@@ -586,7 +587,7 @@ function dayItem(){
 function shuffleDay(){dayOff++;render();const m=document.querySelector('.mir');if(m){m.classList.remove('sl');void m.offsetWidth;m.classList.add('sl')}}
 function colAll(k){clearF();favAll=false;F.c.add(k);V='all';render();scrollTo(0,0)}
 const charHead=(c,nc)=>{if(!c)return '';const n=itemsOf(c.id).length;
-  return `<nav class="bc"><button class="lk" onclick="go('home')">Главная</button>/<button class="lk" onclick="go('chars')">Персонажи</button>/<b>${esc(c.name)}</b></nav>
+  return `<div class="bc"><button class="lk" onclick="go('home')">Главная</button>/<button class="lk" onclick="go('chars')">Персонажи</button>/<b>${esc(c.name)}</b></div>
   <div class="chh">${c.img?`<div class="chc"><img src="${c.img}" alt="" onerror="retry(this)"></div>`:''}<div class="chi"><h2 class="cn">${esc(c.name)}</h2>
   <div class="cst"><div><b>${n}</b><span>${pl(n,'образ','образа','образов')}</span></div><div><b>${nc}</b><span>${pl(nc,'полка','полки','полок')}</span></div></div>${charDesc(c)}</div></div>`};
 function homeSearch(e){e.preventDefault();const v=$('hq').value.trim();clearF();favAll=false;V='all';if(v){F.q=v.toLowerCase();$('q').value=v;$('qc').hidden=false}render();scrollTo(0,0)}
@@ -715,7 +716,7 @@ function addItem(){
 const item=()=>S.items.find(x=>x.id===openId);
 function fit(){const t=$('vDesc');t.style.height='auto';t.style.height=Math.max(90,t.scrollHeight)+'px'}
 function paint(dir){
-  const i=item();$('vDesc').readOnly=!can();{const m=(i.desc||'').match(/outfit:\s*([^.]*)/i);$('vTtl').hidden=!m;$('vTtl').textContent=m?m[1].trim():''}$('vImg').src=i.img;$('vDesc').value=i.desc||'';
+  const i=item();$('vDesc').readOnly=!can();{const m=(i.desc||'').match(/outfit:\s*([^.]*)/i);$('vTtl').hidden=!m;$('vTtl').textContent=m?short(m[1]):''}$('vImg').src=i.img;$('vDesc').value=i.desc||'';
   const k=navL.indexOf(openId);
   $('vCat').textContent=charName(charOf(i))+' · '+catName(i.cat)+(navL.length>1?' · '+(k+1)+'/'+navL.length:'');
   $('bFav').classList.toggle('on',!!i.fav);
