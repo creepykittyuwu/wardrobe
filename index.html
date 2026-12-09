@@ -411,6 +411,12 @@ body .seg button.ghost.on{background:var(--tx);color:var(--bg)}
 .kg .addc{align-self:start}
 .kv .kx{width:100%;height:100%;display:flex;align-items:center;justify-content:center;font:500 64px 'Cormorant Garamond',Georgia,serif;color:var(--mut)}
 .kh .chc{aspect-ratio:3/4}
+/* === v8: промпт NovelAI === */
+.nai{margin-top:16px}
+.nh{display:flex;justify-content:space-between;align-items:baseline;gap:12px;margin-bottom:6px}
+.nh .ey{margin:0;color:var(--ac)}
+.nh .lk{font-size:14px;padding:0}
+#vNai,#aNai{font:13px/1.55 'IBM Plex Mono',ui-monospace,monospace;resize:vertical}
 @media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
 </style>
 </head>
@@ -473,6 +479,8 @@ body .seg button.ghost.on{background:var(--tx);color:var(--bg)}
   <span class="tag" id="vCat"></span>
   <h2 class="vt" id="vTtl" hidden></h2>
   <textarea id="vDesc" placeholder="Описание: что это, с чем носить…" rows="3"></textarea>
+  <div class="nai" id="naiB"><div class="nh"><span class="ey">Промпт NovelAI</span><button class="lk" onclick="copyNai()">Копировать промпт</button></div>
+  <textarea id="vNai" placeholder="Теги NovelAI через запятую…" rows="3" spellcheck="false" autocomplete="off" data-lpignore="true" data-form-type="other"></textarea></div>
   <div class="row"><button onclick="copyImg()"><svg class="i"><use href="#i-copy"/></svg> Копировать фото</button><button class="ghost" onclick="saveImg()"><svg class="i"><use href="#i-dl"/></svg> Скачать</button></div>
   <div class="row"><button class="ghost" onclick="copyDesc()"><svg class="i"><use href="#i-copy"/></svg> Копировать описание</button></div>
   <div class="row ed"><button class="ghost" onclick="openMove()"><svg class="i"><use href="#i-move"/></svg> Перенести в…</button><button class="ghost ic" style="flex:none" onclick="delItem()" aria-label="Удалить"><svg class="i"><use href="#i-trash"/></svg></button></div>
@@ -487,6 +495,7 @@ body .seg button.ghost.on{background:var(--tx);color:var(--bg)}
   <input type="file" id="aFile" accept="image/*" onchange="aPrev.src=URL.createObjectURL(this.files[0])">
   <img id="aPrev" alt="">
   <textarea id="aDesc" rows="3" placeholder="Описание: что это, с чем носить…"></textarea>
+  <textarea id="aNai" rows="3" placeholder="Промпт NovelAI (необязательно)" spellcheck="false"></textarea>
   <div class="row"><button onclick="addItem()">Добавить</button><button class="ghost" onclick="dAdd.close()">Отмена</button></div>
 </dialog>
 <dialog id="dCh"><b id="chHead">Новый персонаж</b>
@@ -586,7 +595,7 @@ const colSrc=d=>{d=d||'';const m=d.match(/main colou?r:\s*([^.]*)/i);return m?m[
 const colorsOf=i=>{const t=colSrc(i.desc);return COL.filter(c=>c[3].test(t)).map(c=>c[0])};
 const filterOn=()=>!!(F.q||F.c.size);
 function match(i){
-  if(F.q&&!((i.desc||'')+' '+catName(i.cat)).toLowerCase().includes(F.q))return false;
+  if(F.q&&!((i.desc||'')+' '+(i.nai||'')+' '+catName(i.cat)).toLowerCase().includes(F.q))return false;
   if(F.c.size){const cs=colorsOf(i);for(const k of F.c)if(!cs.includes(k))return false}
   return true;
 }
@@ -811,15 +820,15 @@ function saveCat(){const c=S.cats.find(c=>c.id===catId);if(!c)return;const n=$('
   if(f)shrink(f,900,done);else done()}
 function rmCatCover(){const c=S.cats.find(c=>c.id===catId);if(!c)return;delete c.img;commit();dCat.close();render();toast('Обложка убрана')}
 function delCat(){if(!confirm(`Удалить «${catName(catId)}» вместе со всеми вещами?`))return;S.cats=S.cats.filter(x=>x.id!==catId);S.items=S.items.filter(i=>i.cat!==catId);commit();V='shelf';render()}
-function openAdd(c){addTo=c;$('aFile').value='';$('aDesc').value='';$('aPrev').removeAttribute('src');dAdd.showModal()}
+function openAdd(c){addTo=c;$('aFile').value='';$('aDesc').value='';$('aNai').value='';$('aPrev').removeAttribute('src');dAdd.showModal()}
 function addItem(){
   const f=$('aFile').files[0];if(!f)return toast('Выбери фото');
-  shrink(f,900,url=>{S.items.push({id:'i'+Date.now(),cat:addTo,desc:$('aDesc').value.trim(),img:url});commit();dAdd.close();render();toast('Добавлено')});
+  shrink(f,900,url=>{{const it={id:'i'+Date.now(),cat:addTo,desc:$('aDesc').value.trim(),img:url},n=$('aNai').value.trim();if(n)it.nai=n;S.items.push(it)}commit();dAdd.close();render();toast('Добавлено')});
 }
 const item=()=>S.items.find(x=>x.id===openId);
-function fit(){const t=$('vDesc');t.style.height='auto';t.style.height=Math.max(90,t.scrollHeight)+'px'}
+function fit(){for(const id of ['vDesc','vNai']){const t=$(id);t.style.height='auto';t.style.height=Math.max(id==='vNai'?70:90,t.scrollHeight)+'px'}}
 function paint(dir){
-  const i=item();$('vDesc').readOnly=!can();{const m=(i.desc||'').match(/outfit:\s*([^.]*)/i);$('vTtl').hidden=!m;$('vTtl').textContent=m?short(m[1]):''}$('vImg').src=i.img;$('vDesc').value=i.desc||'';
+  const i=item();$('vDesc').readOnly=!can();{const m=(i.desc||'').match(/outfit:\s*([^.]*)/i);$('vTtl').hidden=!m;$('vTtl').textContent=m?short(m[1]):''}$('vImg').src=i.img;$('vDesc').value=i.desc||'';$('vNai').value=i.nai||'';$('vNai').readOnly=!can();$('naiB').hidden=!can()&&!i.nai;
   const k=navL.indexOf(openId);
   $('vCat').textContent=charName(charOf(i))+' · '+catName(i.cat)+(navL.length>1?' · '+(k+1)+'/'+navL.length:'');
   $('bFav').classList.toggle('on',!!i.fav);
@@ -838,7 +847,7 @@ function navIds(id){
   return l;
 }
 function openItem(id){const it=S.items.find(x=>x.id===id),ch=it&&charOf(it);if(ch)charId=ch;openId=id;navL=navIds(id);$('det').hidden=false;document.body.style.overflow='hidden';paint();$('det').scrollTop=0}
-function flush(){const i=item(),v=$('vDesc').value.trim();if(i&&can()&&v!==(i.desc||'')){i.desc=v;commit()}}
+function flush(){const i=item();if(!i||!can())return;const v=$('vDesc').value.trim(),n=$('vNai').value.trim();if(v!==(i.desc||'')||n!==(i.nai||'')){i.desc=v;if(n)i.nai=n;else delete i.nai;commit()}}
 function step(d){
   if(navL.length<2)return;
   flush();
@@ -854,8 +863,14 @@ async function copyDesc(){
   try{await navigator.clipboard.writeText(t)}catch(e){try{const a=$('vDesc');a.select();document.execCommand('copy')}catch(_){return toast('Не вышло, выдели текст и скопируй вручную')}}
   toast('Описание скопировано');
 }
-function closeDet(){$('det').hidden=true;document.body.style.overflow='';render()}
-$('vDesc').addEventListener('input',fit);
+function closeDet(){flush();$('det').hidden=true;document.body.style.overflow='';render()}
+$('vDesc').addEventListener('input',fit);$('vNai').addEventListener('input',fit);
+$('vNai').addEventListener('change',()=>{const i=item();if(i){const n=$('vNai').value.trim();if(n)i.nai=n;else delete i.nai;commit()}});
+async function copyNai(){
+  const t=$('vNai').value.trim();if(!t)return toast('Промпта пока нет');
+  try{await navigator.clipboard.writeText(t)}catch(e){try{const a=$('vNai');a.select();document.execCommand('copy')}catch(_){return toast('Не вышло, выдели текст и скопируй вручную')}}
+  toast('Промпт скопирован');
+}
 $('vDesc').addEventListener('change',()=>{const i=item();if(i){i.desc=$('vDesc').value.trim();commit()}});
 function toggleFav(){const i=item();i.fav=!i.fav;commit();$('bFav').classList.toggle('on',i.fav);toast(i.fav?'Добавлено в любимое':'Убрано из любимого')}
 function buildMove(){
@@ -929,7 +944,7 @@ async function push(){
       let img=i.img;
       if(img.startsWith('data:image/jpeg')){img='images/'+i.id+'.jpg';toast(`Загружаю фото ${++n}…`);await put(img,i.img.split(',')[1],'Add '+i.id);paths[i.id]=img}
       else if(img.startsWith('data:'))img='';
-      out.items.push({id:i.id,cat:i.cat,desc:i.desc,img,fav:!!i.fav});
+      {const o={id:i.id,cat:i.cat,desc:i.desc,img,fav:!!i.fav};if(i.nai)o.nai=i.nai;out.items.push(o)}
     }
     await put('wardrobe.json',b64(JSON.stringify(out,null,1)),'Update wardrobe');
     S.items.forEach(i=>{if(paths[i.id])i.img=paths[i.id]});
