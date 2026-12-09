@@ -157,6 +157,11 @@
    "id": "c1796832595115",
    "name": "Casual",
    "char": "ch1"
+  },
+  {
+   "id": "c1796833105799",
+   "name": "Alt",
+   "char": "ch1"
   }
  ],
  "items": [
@@ -2356,6 +2361,13 @@
    "cat": "c1796832595115",
    "desc": "Main color: Cream / light grey denim / tan / gold. Outfit: Loose cream peasant blouse with pintuck pleats and small embroidered flowers along the V-neckline, worn with light grey washed cropped jeans and a wide tan suede belt with a round brass buckle, a cream scarf tied to the belt and hanging over one hip. Fabric / transparency: Soft airy cotton blouse, faded washed denim, suede belt, all opaque. Cutouts / straps: No cutouts or straps; relaxed V-neckline. Figure: Full, large bust; narrow waist; wide hips and soft thighs. Silhouette: Billowy, relaxed blouse over fitted jeans with a slight flare at the hem. Length: Cropped jeans ending above the ankle with a frayed hem. Sleeves: Long billowy balloon sleeves gathered into elastic cuffs. Footwear: Soft slouchy tan suede ankle boots. Accessories: Layered thin gold necklaces with small coin pendants, small turquoise stud earrings, stacked thin gold and wooden bangles on one wrist, small dried flowers woven into the braid, thin cream ribbon tied at the end of the braid. Hairstyle: All hair gathered into one long loose braid draped over the front of one shoulder, decorated with dried flowers and a ribbon, loose wispy strands at the temples.",
    "img": "images/i1796832999710.jpg",
+   "fav": false
+  },
+  {
+   "id": "i1796833105800",
+   "cat": "c1796833105799",
+   "desc": "Main color: Charcoal grey / black / lilac / silver. Outfit: Fitted charcoal grey ribbed long-sleeve top with a scoop neckline, tucked into a black A-line pleated skirt, worn with opaque black tights. Fabric / transparency: Ribbed knit top, matte pleated skirt and opaque black tights, all opaque. Cutouts / straps: No cutouts or straps; scoop neckline with cleavage. Figure: Full, large bust; narrow waist; wide hips and soft thighs. Silhouette: Fitted top and a flared pleated skater-style skirt. Length: Skirt ends just above the knee. Sleeves: Long fitted ribbed sleeves. Footwear: Black glossy leather platform derby shoes with chunky soles and lace-up fronts. Accessories: Thin black velvet choker with a small lilac gemstone pendant, small silver crescent moon earrings, silver star charms hanging from the skirt waistband, lilac nail polish, black velvet ribbon bows on both pigtails. Hairstyle: All hair gathered into two low wavy pigtails falling over the shoulders, tied with black velvet ribbon bows, center part.",
+   "img": "images/i1796833105800.jpg",
    "fav": false
   }
  ]
