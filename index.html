@@ -6,7 +6,7 @@
 <meta name="robots" content="noindex, nofollow">
 <meta name="theme-color" content="#2b292d">
 <title>Мой гардероб</title>
-<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@600;700&family=Manrope:wght@400;600;700&family=Playfair+Display:wght@700;900&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@600;700&family=Manrope:wght@400;600;700&family=Playfair+Display:wght@700;900&family=Prata&family=Comfortaa:wght@500;700&family=Cormorant+Unicase:wght@500;700&display=swap" rel="stylesheet">
 <style>
 :root{box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px);
 --tw:128px;--ar:9/20;--pbg:#fff;--gw:140px;--bg:#ece5e8;--card:#f7f2f4;--tx:#2f2b2e;--mut:#857a80;--ac:#d0709a;--ac2:#e6d9df;--bd:#d9cbd2;--on:#fff}
@@ -158,6 +158,84 @@ body[data-sty="mag"] h1::before{display:none}
 body[data-sty="mag"] .hd h2{font-size:19px;text-transform:uppercase;letter-spacing:1.5px}
 body[data-sty="mag"] .hd h2::before{display:none}
 body[data-sty="mag"] .ch span{text-transform:uppercase;letter-spacing:1px;font-size:17px}
+body[data-sty="mag"] .cgr{grid-template-columns:repeat(auto-fill,minmax(190px,1fr));gap:22px}
+body[data-sty="mag"] .cv{aspect-ratio:2/3}
+body[data-sty="mag"] .t span{font-family:'Playfair Display',Georgia,serif;font-style:italic}
+
+/* === оформление v3: новые палитры === */
+body[data-pal="chm"]{--bg:#e8e2dc;--card:#f4f0eb;--tx:#2a2228;--mut:#857a77;--ac:#8c6b44;--ac2:#ddd2c4;--bd:#d3c7b9;--on:#fff;color-scheme:light}
+body[data-pal="vel"]{--bg:#1b0f15;--card:#281820;--tx:#eddcd9;--mut:#a68e94;--ac:#c9a25e;--ac2:#3a2129;--bd:#4b2c36;--on:#1b0f15;color-scheme:dark}
+body[data-pal="mrs"]{--bg:#f4ecf6;--card:#fffafe;--tx:#4b3552;--mut:#93809a;--ac:#c4679f;--ac2:#f2dcec;--bd:#e8d3e8;--on:#fff;color-scheme:light}
+
+/* стиль «Бутик»: тихо, тонко, дорого */
+body[data-sty="btq"]::before{display:none}
+body[data-sty="btq"] h1,body[data-sty="btq"] h2,body[data-sty="btq"] .ch span,body[data-sty="btq"] .mh,body[data-sty="btq"] .cv b{font-family:Prata,Georgia,serif;font-weight:400}
+body[data-sty="btq"] h1{color:var(--tx);font-size:30px;letter-spacing:.4px}
+body[data-sty="btq"] h1::before{display:none}
+body[data-sty="btq"] .hd h2{font-size:23px}
+body[data-sty="btq"] .hd h2::before{width:22px;height:1px;vertical-align:.3em;border-radius:0}
+body[data-sty="btq"] header,body[data-sty="btq"] nav{border-radius:6px;box-shadow:none}
+body[data-sty="btq"] nav button{border-radius:4px}
+body[data-sty="btq"] button{border-radius:6px}
+body[data-sty="btq"] button.ghost{background:transparent;border:1px solid var(--bd);color:var(--tx)}
+body[data-sty="btq"] .p,body[data-sty="btq"] .cv,body[data-sty="btq"] .addt,body[data-sty="btq"] .addc,body[data-sty="btq"] .newshelf,body[data-sty="btq"] dialog,body[data-sty="btq"] .nb,body[data-sty="btq"] .cd,body[data-sty="btq"] .empty{border-radius:4px}
+body[data-sty="btq"] .addt,body[data-sty="btq"] .addc,body[data-sty="btq"] .newshelf{border:1px solid var(--bd);color:var(--mut)}
+body[data-sty="btq"] .p,body[data-sty="btq"] .cv{box-shadow:none;border:1px solid var(--bd)}
+body[data-sty="btq"] .cv::after{background:none}
+body[data-sty="btq"] .ch{text-align:center}
+body[data-sty="btq"] .ch span{font-size:19px;margin-top:12px}
+body[data-sty="btq"] .chip{border-radius:4px;background:transparent;border:1px solid var(--bd);color:var(--tx);font-weight:400}
+body[data-sty="btq"] .nb,body[data-sty="btq"] .cd{border-left-width:1px;background:transparent}
+body[data-sty="btq"] .dp{border-radius:0}
+@media(hover:hover){body[data-sty="btq"] .t:hover .p,body[data-sty="btq"] .ch:hover .cv{transform:none;border-color:var(--tx);box-shadow:none}}
+
+/* стиль «Готика»: арки соборных окон и орнамент */
+body[data-sty="goth"]::before{background:radial-gradient(circle,color-mix(in srgb,var(--ac) 14%,transparent) 1.2px,transparent 1.8px) 0 0/22px 22px,radial-gradient(700px 500px at 50% -10%,color-mix(in srgb,var(--ac) 14%,transparent),transparent 70%)}
+body[data-sty="goth"] h1,body[data-sty="goth"] h2,body[data-sty="goth"] .ch span,body[data-sty="goth"] .mh,body[data-sty="goth"] .cv b{font-family:'Cormorant Unicase','Cormorant Garamond',Georgia,serif;font-weight:700}
+body[data-sty="goth"] h1::before{content:'\2766';font-family:Georgia,serif;font-size:.62em;vertical-align:.15em}
+body[data-sty="goth"] .hd h2::before{content:'\2766';width:auto;height:auto;background:none;color:var(--ac);font-family:Georgia,serif;font-size:.7em;vertical-align:.05em}
+body[data-sty="goth"] .cv,body[data-sty="goth"] .addc{border-radius:50% 50% 10px 10px/32% 32% 10px 10px}
+body[data-sty="goth"] .cv{outline:1px solid color-mix(in srgb,var(--ac) 70%,transparent);outline-offset:5px}
+body[data-sty="goth"] .p,body[data-sty="goth"] .addt{border-radius:50% 50% 8px 8px/14% 14% 8px 8px}
+body[data-sty="goth"] .ch{text-align:center;padding-top:6px}
+body[data-sty="goth"] .ch span{margin-top:14px}
+body[data-sty="goth"] .sh+.sh{border-top:1px solid var(--bd);padding-top:18px}
+body[data-sty="goth"] dialog{border:3px double var(--bd)}
+body[data-sty="goth"] .chip{border-radius:4px}
+body[data-sty="goth"] .dp{border-radius:0 0 50% 50%/0 0 46px 46px}
+
+/* стиль «Милый»: мягко, кругло, со строчкой как на шве */
+body[data-sty="cute"]::before{background:radial-gradient(600px 460px at 95% 0%,color-mix(in srgb,var(--ac) 20%,transparent),transparent 70%),radial-gradient(560px 480px at 0% 100%,color-mix(in srgb,#8fd3c1 22%,transparent),transparent 70%)}
+body[data-sty="cute"] h1,body[data-sty="cute"] h2,body[data-sty="cute"] .ch span,body[data-sty="cute"] .mh,body[data-sty="cute"] .cv b{font-family:Comfortaa,Manrope,sans-serif;font-weight:700}
+body[data-sty="cute"] h1{font-size:26px}
+body[data-sty="cute"] h1::before{content:'\2661';font-size:.8em;vertical-align:.05em}
+body[data-sty="cute"] .hd h2{font-size:21px}
+body[data-sty="cute"] .hd h2::before{width:10px;height:10px;border-radius:50%;vertical-align:.1em}
+body[data-sty="cute"] header,body[data-sty="cute"] nav,body[data-sty="cute"] button,body[data-sty="cute"] nav button{border-radius:999px}
+body[data-sty="cute"] .p{border-radius:24px;border:2px dashed color-mix(in srgb,var(--ac) 45%,transparent);box-shadow:0 5px 0 var(--ac2)}
+body[data-sty="cute"] .cv{border-radius:30px;border:2px dashed color-mix(in srgb,var(--ac) 45%,transparent);box-shadow:0 6px 0 var(--ac2)}
+body[data-sty="cute"] .cv::after{background:none}
+body[data-sty="cute"] .addt,body[data-sty="cute"] .newshelf{border-radius:24px}
+body[data-sty="cute"] .addc{border-radius:30px}
+body[data-sty="cute"] dialog{border-radius:28px}
+body[data-sty="cute"] input,body[data-sty="cute"] textarea{border-radius:18px}
+body[data-sty="cute"] .nb,body[data-sty="cute"] .cd{border-radius:20px;border-left-width:1px}
+body[data-sty="cute"] .ch{text-align:center}
+body[data-sty="cute"] .dp{border-radius:0 0 40px 40px}
+@media(hover:hover){body[data-sty="cute"] .t:hover .p,body[data-sty="cute"] .ch:hover .cv{box-shadow:0 9px 0 var(--ac2)}}
+
+/* окно вещи на широком экране: фото слева, описание справа */
+@media(min-width:900px){
+ #det:not([hidden]){display:grid;grid-template-columns:minmax(0,1.3fr) minmax(380px,1fr)}
+ #det .dp{height:100vh;min-height:0;position:sticky;top:0;border-radius:0}
+ #det .db{max-width:520px;margin:0;padding:56px 44px}
+}
+/* палитры и готовые образы в окне темы */
+.pd{display:inline-flex;gap:3px;margin-right:4px}
+.pd i{width:12px;height:12px;border-radius:50%;border:1px solid rgba(128,128,128,.45)}
+.lk2{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-top:8px}.lk2 button{width:100%;margin:0}
+:focus-visible{outline:2px solid var(--ac);outline-offset:2px}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
 </style>
 </head>
 <body>
@@ -333,15 +411,19 @@ function chips(){
 }
 
 /* темы */
-const PALS=[['pud','Розовая пудра'],['got','Готика']],STYS=[['cl','Классика'],['mag','Журнал']];
+const PALS=[['pud','Розовая пудра',['#ece5e8','#d0709a','#2f2b2e']],['got','Готика',['#17121a','#c23a63','#efe6ee']],['chm','Шампань',['#e8e2dc','#8c6b44','#2a2228']],['vel','Бархат',['#1b0f15','#c9a25e','#3a2129']],['mrs','Зефир',['#f4ecf6','#c4679f','#8fd3c1']]],
+STYS=[['cl','Классика'],['mag','Журнал'],['btq','Бутик'],['goth','Готика'],['cute','Милый']],
+LOOKS=[['Модный бутик','chm','btq'],['Тёмная готика','vel','goth'],['Милый зефир','mrs','cute'],['Лукбук','pud','mag']];
+const pdots=p=>`<span class="pd">${p[2].map(c=>`<i style="background:${c}"></i>`).join('')}</span>`;
+function setLook(p,s){TH.pal=p;TH.sty=s;saveTh();openTh()}
 let TH={pal:'pud',sty:'cl',ch:{}};
 try{const t=JSON.parse(localStorage.getItem('wth')||'null');if(t)TH=Object.assign(TH,t);TH.ch=TH.ch||{}}catch(e){}
-function applyTh(){const p=(V!=='chars'&&charId&&TH.ch[charId])||TH.pal;document.body.dataset.pal=p;document.body.dataset.sty=TH.sty;const m=document.querySelector('meta[name=theme-color]');if(m&&p==='got')m.content='#17121a'}
+function applyTh(){const p=(V!=='chars'&&charId&&TH.ch[charId])||TH.pal;document.body.dataset.pal=p;document.body.dataset.sty=TH.sty;const m=document.querySelector('meta[name=theme-color]');if(m){const c=getComputedStyle(document.body).getPropertyValue('--bg').trim();if(c)m.content=c}}
 function saveTh(){try{localStorage.setItem('wth',JSON.stringify(TH))}catch(e){}applyTh()}
 function openTh(){
   const b=(on,fn,t)=>`<button class="${on?'':'ghost'}" onclick="${fn}">${t}</button>`;
-  let h='<div class="ml"><div class="note" style="margin:10px 0 0">Цвета для всего сайта</div>'+PALS.map(p=>b(TH.pal===p[0],`setTh('pal','${p[0]}')`,p[1])).join('')+'<div class="note" style="margin:14px 0 0">Стиль</div>'+STYS.map(p=>b(TH.sty===p[0],`setTh('sty','${p[0]}')`,p[1])).join('');
-  if(V!=='chars'&&charId){const c=TH.ch[charId]||'';h+=`<div class="note" style="margin:14px 0 0">Цвета только для «${esc(charName(charId))}»</div>`+b(!c,`setTh('ch','')`,'Как на всём сайте')+PALS.map(p=>b(c===p[0],`setTh('ch','${p[0]}')`,p[1])).join('')}
+  let h='<div class="ml"><div class="note" style="margin:10px 0 0">Готовые образы</div><div class="lk2">'+LOOKS.map(l=>b(TH.pal===l[1]&&TH.sty===l[2],`setLook('${l[1]}','${l[2]}')`,l[0])).join('')+'</div><div class="note" style="margin:14px 0 0">Цвета для всего сайта</div>'+PALS.map(p=>b(TH.pal===p[0],`setTh('pal','${p[0]}')`,pdots(p)+p[1])).join('')+'<div class="note" style="margin:14px 0 0">Стиль</div>'+STYS.map(p=>b(TH.sty===p[0],`setTh('sty','${p[0]}')`,p[1])).join('');
+  if(V!=='chars'&&charId){const c=TH.ch[charId]||'';h+=`<div class="note" style="margin:14px 0 0">Цвета только для «${esc(charName(charId))}»</div>`+b(!c,`setTh('ch','')`,'Как на всём сайте')+PALS.map(p=>b(c===p[0],`setTh('ch','${p[0]}')`,pdots(p)+p[1])).join('')}
   $('thBody').innerHTML=h+'</div>';dTh.showModal()
 }
 function setTh(k,v){if(k==='ch'){if(v)TH.ch[charId]=v;else delete TH.ch[charId]}else TH[k]=v;saveTh();openTh()}
