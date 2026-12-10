@@ -66,8 +66,18 @@
    "img": "images/c1791305909846.jpg"
   },
   {
-   "id": "c1791369747075",
-   "name": "spring",
+   "id": "c1796903004594",
+   "name": "Streetwear",
+   "char": "ch1"
+  },
+  {
+   "id": "c1796903004595",
+   "name": "Cottagecore",
+   "char": "ch1"
+  },
+  {
+   "id": "c1796903004596",
+   "name": "Valentine",
    "char": "ch1"
   },
   {
@@ -193,26 +203,12 @@
  ],
  "items": [
   {
-   "id": "i1791304678096",
-   "cat": "c1791369747075",
-   "desc": "Main color: Brown / cream / white. Outfit: Oversized brown hoodie with a large graphic print and drawstrings, sliding off one shoulder, worn over a white tiered ruffle mini skirt that peeks out from under the hem. Silhouette: Loose, boxy hoodie dress-style top over a short layered skirt. Length: Hoodie reaches mid-thigh, skirt just visible below. Sleeves: Long, extra-long sleeves that cover the hands, one hand held against the mouth. Footwear: Brown chunky lace-up sneakers, worn with white ribbed leg warmers. Accessories: Brown baseball cap with an embroidered butterfly, brown leather satchel with buckle straps worn crossbody. Hairstyle: Long loose wavy hair worn down under the cap, with soft face-framing strands.",
-   "img": "images/i1791304678096-01328542.jpg",
-   "fav": false
-  },
-  {
    "id": "i1791304707402",
    "cat": "c1791304657455",
    "desc": "Main color: Grey / white. Outfit: Oversized grey zip-up track jacket with white side stripes, left open and sliding off the shoulders, worn over a white spaghetti-strap crop top, with grey baggy wide-leg track pants with white side stripes and a drawstring waist. Fabric / transparency: Soft cotton jersey crop top and brushed fleece-like track jacket and pants, all opaque. Cutouts / straps: Thin spaghetti straps, scoop neckline with cleavage, cropped top showing the midriff and navel. Figure: Full, large bust; narrow waist; wide hips and soft thighs. Silhouette: Loose, relaxed sporty streetwear with a fitted cropped top. Length: Full-length wide pants pooling over the shoes. Sleeves: Long loose jacket sleeves, hands tucked into the jacket pockets. Footwear: Grey and white chunky sneakers. Accessories: None, bare neck. Hairstyle: Very long knee-length loose hair with soft waves and big curly ends, center part.",
    "img": "images/i1791304707402-ef88ff4a.jpg",
    "fav": false,
    "nai": "oversized grey zip-up track jacket, white side stripes on sleeves, open jacket, jacket off shoulders, white spaghetti strap crop top, cleavage, bare midriff, grey baggy wide-leg track pants, white side stripes, drawstring waist, grey and white chunky sneakers, hands in pockets, loose hair, wavy hair, curly ends, center part, sporty streetwear"
-  },
-  {
-   "id": "i1791305102363",
-   "cat": "c1791369747075",
-   "desc": "Main color: Pink / white / cream. Outfit: Oversized pink knit cardigan hanging off the arms, over a white camisole with a small bow at the neckline and a white tiered ruffle mini skirt with a ribbon bow at the waist. Silhouette: Soft, feminine, slightly fitted top with a short layered skirt. Length: Mini skirt, bare thighs. Sleeves: Long loose cardigan sleeves slipping off the shoulders, hand touching the cheek. Footwear: Pink and white chunky platform sneakers with bows, worn with cream cable-knit leg warmers. Accessories: Small pink satchel with buckle straps held in the hand. Hairstyle: Long loose wavy hair, center part, soft strands falling over the shoulders.",
-   "img": "images/i1791305102363-1b6d814e.jpg",
-   "fav": false
   },
   {
    "id": "i1791305114316",
@@ -336,26 +332,12 @@
    "fav": false
   },
   {
-   "id": "i1791369762593",
-   "cat": "c1791369747075",
-   "desc": "Main color: Cream / ivory / soft beige / pale pink / muted green. Outfit: Cream fitted camisole-style bodice with thin spaghetti straps, a deep sweetheart neckline, delicate lace edging and tiny embroidered daisy flowers, with a large cream ribbon bow tied at the center of the bust. The bodice transitions into a high-waisted cream skirt with several wide gathered tiers and abundant ruffled hems, decorated with scattered tiny white and yellow flowers. An oversized soft cream cardigan is worn loosely off the shoulders, with voluminous sleeves and gathered cuffs. Figure: Very full, rounded bust emphasized by the fitted floral camisole; narrow waist; wide hips and soft rounded thighs; slim shoulders and delicate arms; soft feminine hourglass shape. Silhouette: Fitted floral camisole and defined waist transitioning into a voluminous layered ruffle skirt, softened by the oversized cardigan. Length: Short-to-mid-thigh skirt with multiple layered ruffles. Sleeves: Oversized long cardigan sleeves, loose and voluminous with gathered cuffs. Footwear: Cream platform sandals with rounded soles and large daisy-shaped floral decorations on the straps. Accessories: Large woven straw basket bag decorated with a cream ribbon bow and filled with a bouquet of white and pale-pink flowers; tiny floral hair accents. Hairstyle: Extremely long loose wavy pink hair falling far below the waist, center part, soft voluminous waves and curled strands framing the face and flowing around the body.",
-   "img": "images/i1791369762593-7765c9cb.jpg",
-   "fav": false
-  },
-  {
    "id": "i1791369812603",
    "cat": "c1791305756137",
    "desc": "Main color: Ivory / brown / beige / pink. Outfit: Ivory lace corset camisole with a front lace-up and long cream ribbons, high-waisted warm brown tailored shorts with a wide leather belt, an oversized long beige trench coat worn open, and a large pink and cream plaid scarf. Fabric / transparency: Lace over a structured bodice, matte twill shorts, soft trench cotton, wool scarf. Cutouts / straps: Sweetheart neckline with cleavage. Figure: Very full, large bust; narrow waist; wide hips and thick, soft thighs. Silhouette: Fitted top and shorts under a long open coat. Length: Shorts at the upper thigh, coat to the calf. Sleeves: Very loose trench sleeves. Footwear: Brown platform Mary Janes with tall cream ribbed leg warmers. Accessories: Cream beret, pink plaid scarf. Hairstyle: Very long loose wavy hair, center part, under the beret. Pose: Slight side view, both hands gripping the scarf at the chest, one knee bent inward.",
    "img": "images/i1791369812603-4a7b067e.jpg",
    "fav": false,
    "nai": "white corset, lace camisole, lace-up front, ribbons, cleavage, brown shorts, high-waist shorts, brown belt, beige trench coat, open coat, long coat, pink plaid scarf, cream beret, leg warmers, brown mary janes, platform shoes, very long hair, wavy hair, center part, holding scarf, knee bent"
-  },
-  {
-   "id": "i1791369855487",
-   "cat": "c1791369747075",
-   "desc": "Main color: White / ivory / pastel pink / soft lavender / pale blue. Outfit: Fitted ivory floral camisole with thin spaghetti straps, a sweetheart neckline, delicate lace edging and tiny pastel floral embroidery. A large satin ribbon bow is tied at the center of the bust. The top flows into a very short high-waisted skirt composed of several extremely full gathered ruffle tiers, alternating ivory and very pale lavender layers with delicate lace edging and scattered tiny floral motifs. A cropped oversized pastel-pink cardigan is worn loosely over the shoulders, with long balloon sleeves and soft ribbed cuffs. Figure: Very full rounded bust emphasized by the fitted floral camisole; narrow waist; rounded hips and soft thighs; slim shoulders and delicate arms; soft feminine hourglass shape. Silhouette: Fitted bodice with a dramatically flared, multi-layered ruffle skirt and a cropped oversized cardigan, creating a cute doll-like silhouette. Length: Very short mini skirt ending high on the upper thigh, with the layered ruffles creating additional volume. Sleeves: Long oversized pink cardigan sleeves, loose and puffy with ribbed cuffs. Footwear: White platform shoes with chunky soles and large decorative bows, paired with tall white ribbed leg warmers with small ribbon details. Accessories: Small cream shoulder bag decorated with a cute white bunny plush/charm, delicate hair clip, small pastel accents. Hairstyle: Extremely long loose wavy pastel-pink hair reaching far below the waist, voluminous soft curls, side-swept front strands and flowing curled locks around the body.",
-   "img": "images/i1791369855487-90ef593a.jpg",
-   "fav": false
   },
   {
    "id": "i1791369891987",
@@ -675,13 +657,6 @@
    "nai": "black crop top, off shoulder, spaghetti straps, heart print, cleavage, lace sleeves, see-through sleeves, pink ribbons, black pleated skirt, miniskirt, studded belt, heart buckle, chains, garter straps, black thighhighs, knee boots, platform boots, buckles, heart choker, very long hair, wavy hair, center part, playing with own hair"
   },
   {
-   "id": "i1791374033161",
-   "cat": "c1791369747075",
-   "desc": "Main color: Beige / denim blue / cream / black. Outfit: Beige off-shoulder crop top with long sleeves, cuffed denim shorts with a studded belt, slouchy leg warmers and chunky sneakers. Fabric / transparency: The top is opaque soft stretch jersey. The shorts are washed denim with a faded gradient. The leg warmers are thick ribbed knit. Everything is opaque. Cutouts / straps: Wide off-the-shoulder neckline, bare shoulders and collarbones. A bare midriff gap between the top and the shorts. A black leather belt with a heart-shaped buckle and studs. A black leather thigh garter with a heart ring and a hanging chain on the right thigh. Figure: Full, round bust; narrow waist; wide hips and thick thighs. Silhouette: Casual streetwear, a short fitted top and short shorts with chunky legwear. Length: Top ends above the navel, shorts at the upper thigh, leg warmers from the knee down, pooling at the ankles. Sleeves: Long fitted sleeves with fingerless thumb-hole cuffs. Footwear: Chunky beige and brown dad sneakers with velcro straps and thick cream soles. Accessories: Black beaded choker, silver heart pendant necklace, black crossbody bag with a thin strap and a plush charm, thigh garter with a chain. Hairstyle: Very long, loose wavy hair with a center part and thick waves down the back, no hair accessories.",
-   "img": "images/i1791374033161-0bfdc0e6.jpg",
-   "fav": false
-  },
-  {
    "id": "i1791374059977",
    "cat": "c1791370377078",
    "desc": "Main color: Beige / cream / pink. Outfit: Oversized beige off-shoulder bear sweatshirt, floral lace-trimmed shorts, strapped leg warmers and animal-face slippers. Fabric / transparency: Soft fleece-like knit, opaque, with a bear-face print and a pink bow on the chest. The shorts are light cotton with a pink floral print and a scalloped lace edge, opaque. The leg warmers are thick slouchy knit. The slippers are fluffy plush. Cutouts / straps: Wide boat neckline with a ribbed ruffle trim slipping off the shoulders, so the shoulders are bare. The shorts are tied with a thin pink satin ribbon drawstring with a bead on the end. The leg warmers are wrapped with thin leather straps and buckles and tied with long pink ribbons. Figure: Full, heavy, round bust; slim waist hidden by the loose sweatshirt; soft wide hips and thick thighs. Silhouette: Cozy, soft and cute, loose on top, with short shorts and chunky lower legs. Length: Sweatshirt ends at the hips, shorts at the upper thigh, leg warmers cover the calves down to the ankles. Sleeves: Very long, oversized sleeves with ribbed cuffs, partly covering the hands. Footwear: Fluffy beige bear or cat face slippers with pink bows and blush cheeks. Accessories: Thin chain necklace with a small pendant, pink ribbons on the leg warmers, pink bow on the sweatshirt and slippers. Hairstyle: Very long, loose voluminous hair with a center part, soft waves on top and thick spiral curls at the ends.",
@@ -717,13 +692,6 @@
    "img": "images/i1791374561519-c67aee72.jpg",
    "fav": false,
    "nai": "black dress, long sleeves, knit dress, white collar, peter pan collar, white cuffs, neck bow, pleated skirt, mini dress, white kneehighs, black mary janes, platform shoes, cross earrings, twin braids, hair ribbons, center part, no bangs, standing straight, arms at sides, expressionless"
-  },
-  {
-   "id": "i1791374577412",
-   "cat": "c1791369747075",
-   "desc": "Main color: Gray / white / black. Outfit: White cropped graphic tee, an oversized black-brown zip-up hoodie worn open, and baggy gray cargo jeans with a bead chain. Fabric / transparency: The tee is soft opaque cotton jersey with a faded print on the chest. The hoodie is a heavy matte cotton fleece. The jeans are washed, faded heavy denim. Everything is opaque. Cutouts / straps: No cutouts. A strip of bare midriff and navel shows under the cropped tee. The hoodie hangs open with the hood down at the back. Large flap cargo pockets sit on the sides of the legs. A pearl bead chain hangs from the belt loop. One backpack strap sits over the shoulder. Figure: Full, round bust under the tee; soft midriff; wide hips hidden under the loose jeans. Silhouette: Relaxed streetwear, a short fitted tee with a baggy top layer and wide legs. Length: Tee ends above the navel, hoodie ends at the hips, jeans are full-length and pool over the shoes. Sleeves: Very long, loose hoodie sleeves that cover most of the hands. Footwear: Black and white chunky sneakers with thick soles. Accessories: Black over-ear headphones around the neck, layered silver chain necklaces, rings, black nylon backpack, pearl bead belt chain. Hairstyle: Very long, loose wavy hair with a center part, soft waves on top and thick spiral curls at the ends, no hair accessories.",
-   "img": "images/i1791374577412-bfd2c2a4.jpg",
-   "fav": false
   },
   {
    "id": "i1791374600864",
@@ -973,13 +941,6 @@
    "cat": "c1791370377078",
    "desc": "Main color: White / red / cream. Outfit: White lace babydoll with a ruffled layered hem, a deep sweetheart bust with a red heart button, thin straps tied with red ribbons and small heart charms, worn with a long sheer tulle overskirt cape falling behind the legs. Fabric / transparency: The babydoll is white floral lace, semi-sheer, with ruffled layers. The detached sleeves are sheer lace. The overlay train is very light transparent tulle. The stockings are opaque white. Cutouts / straps: Thin spaghetti straps with red ribbon bows and heart charms, deep sweetheart neckline with cleavage, a light sheer train attached from the waist. Figure: Very full, large bust; narrow waist; round hips and soft thighs. Silhouette: Delicate, short in front with a long sheer train behind. Length: Babydoll ends at the upper thigh, the sheer train reaches the floor. Sleeves: Detached sheer lace sleeves with red ribbon bows at the upper arms. Footwear: Red glossy platform heels with big bows and ankle straps over opaque white thigh-high stockings. Accessories: Red heart-shaped hair clip with pearls; lace thigh garter with a red ribbon bow; red heart charms and ribbons on the straps. Hairstyle: Very long, loose, soft-parted hair with big waves and spiral curls at the front, with a red heart hair clip on the upper left side (viewer's left).",
    "img": "images/i1791391407010-ce4d5e69.jpg",
-   "fav": false
-  },
-  {
-   "id": "i1791533021785",
-   "cat": "c1791369747075",
-   "desc": "Main color: Beige / khaki / black / yellow / white. Outfit: Cropped off-shoulder sheer top with a large black graphic print, baggy wide-leg distressed cargo pants with black paint splatters, stars, a large black graphic on the thigh and handwritten “Good Things Take Time” with a heart, a checkered black-and-white belt, and a beige baseball cap. Fabric / transparency: Glossy transparent plastic-like top, washed cotton-canvas cargo pants, chunky knit arm warmers. Cutouts / straps: Bare shoulders, bare midriff, yellow ribbon bows on the sleeves, black buckled straps hanging from the waist, large cargo pockets. Figure: Full bust, narrow waist with exposed navel, soft hips. Silhouette: Oversized baggy streetwear. Length: Full-length pants pooling over the shoes. Sleeves: Short sheer sleeves tied with yellow ribbons, plus long brown knit arm warmers with yellow straps. Footwear: Chunky white sneakers with yellow fried-egg-style patches. Accessories: Tinted round orange glasses, black studded choker with an O-ring, white-and-yellow headphones worn around the neck, black crossbody strap with yellow tag lanyards, large beige backpack with yellow straps and buckles, hazard-striped yellow tags and chains on the belt, “CAT” black patch with a green heart pin on the cap, dangling earrings. Hairstyle: Loose curls under the cap, with face-framing curls and small yellow tag clips.",
-   "img": "images/i1791533021785-c6201aa6.jpg",
    "fav": false
   },
   {
@@ -1559,13 +1520,6 @@
    "fav": false
   },
   {
-   "id": "i1791826524221",
-   "cat": "c1791369747075",
-   "desc": "Main color: Charcoal black / pink / cream, with sage-green leaves. Outfit: A fitted 1950s-style black pencil dress printed with large pink roses and small white flowers with sage leaves, a wide white notched shawl collar with a V neckline, a ruched waistband, a small front hem slit, and long glossy black opera gloves. Fabric / transparency: Matte printed cotton-sateen with a faint horizontal stripe texture, glossy patent-leather gloves, patent pumps. Nothing sheer. Cutouts / straps: Deep V neckline framed by the white collar. Figure: Very full bust, tiny waist, wide rounded hips, slender legs. Silhouette: Strict hourglass pencil silhouette with puffed shoulders. Length: Mid-calf, just below the knee. Sleeves: Short puffed sleeves with a floral print, paired with elbow-to-upper-arm length gloves. Footwear: Black patent pointed pumps. Accessories: Single-strand pearl necklace, small pearl earrings, black patent opera gloves. Hairstyle: Pastel-pink hair in a neat high top bun with soft loose wisps at the temples. Face: Pale porcelain skin, grey-blue eyes, soft rosy lips, strong blush, a calm doll-like expression.",
-   "img": "images/i1791826524221-8c5ad946.jpg",
-   "fav": false
-  },
-  {
    "id": "i1791826540997",
    "cat": "c1792782402599",
    "desc": "Main color: Black / cream newsprint / brown, with pastel pink. Outfit: A wrap-style black velvet jacket with a wide cream sailor collar trimmed in brown, a peplum waist with a gold ring buckle and belt, a draped black velvet asymmetrical skirt with a brown-trimmed edge opening onto a cascading ruffled underskirt printed like old newspaper, one sleeve in black velvet and the other in newspaper-print fabric with a white cuff, and a black velvet beret with a gold star pin. Fabric / transparency: Crushed velvet, cotton printed with vintage newspaper text and engraving motifs, sheer black tights, patent leather. Cutouts / straps: Deep V neckline cut by the wrap collar, cleavage visible. Figure: Full bust, narrow waist, rounded hips, long legs. Silhouette: Fitted wrap bodice with peplum, hobble-style draped skirt with a flared handkerchief hem. Length: Ankle-length at the side, slit revealing the legs. Sleeves: Asymmetric: a long fitted black velvet sleeve on one side, a puffed newspaper-print sleeve with a white buttoned cuff on the other. Footwear: Black patent pointed stiletto ankle boots with a buckle strap, over sheer black tights. Accessories: Black satin gloves, gold teardrop pendant necklace, pearl drop earrings, gold-ring belt buckle, star hair clip. Hairstyle: Very long pastel-pink hair in voluminous spiral curls under the beret. Face: Pale skin, bright aqua-blue eyes, pink lips, blush, a gentle smile.",
@@ -1818,13 +1772,6 @@
    "nai": "yellow halter dress, midi dress, deep v-neck, cleavage, side cutouts, flared skirt, tortoiseshell sunglasses, eyewear on head, hoop earrings, gold bangle, white platform sandals, strappy sandals, very long hair, wavy hair, center part"
   },
   {
-   "id": "i1792781082942",
-   "cat": "c1791369747075",
-   "desc": "Main color: Cream / black / gold. Outfit: Cream fitted scoop-neck tank top with a black acid-wash denim micro mini skirt with side lace-up ties, a black studded belt, and draped gold chains with gold cross charms at the hip. Figure: Very full, round bust with deep cleavage; narrow waist with a slim visible midriff; wide hips; long bare legs. Silhouette: Fitted top with a very short, low-slung mini skirt. Length: Top ends just above the waistband; skirt ends at upper thigh. Sleeves: Sleeveless, bare shoulders and arms. Footwear: Gold metallic strappy stiletto sandals with thin criss-cross ankle straps. Accessories: Teal paisley bandana with long trailing tails, large gold hoop earrings, layered gold necklaces with cross pendants, stacks of gold bangles on both wrists, several gold rings, a black studded belt with gold cross chains, side ribbon ties on the skirt. Hairstyle: Long loose wavy curls worn under a teal bandana.",
-   "img": "images/i1792781082942-789b3d11.jpg",
-   "fav": false
-  },
-  {
    "id": "i1792781125189",
    "cat": "c1791814494130",
    "desc": "Main color: Sage green / cream / gold. Outfit: Sage-green lace-up corset bodice over a cream lace underlayer with a scooped neckline and front ties, with a sheer sage tulle high-low skirt with layered lace trims and floral embroidery, short in front and with a long trailing train in back. Small cream flowers are scattered along the hem. Figure: Full bust with deep cleavage; narrow cinched waist; wide hips; bare legs visible at the front. Silhouette: Fitted corset with a flowing, sheer, high-low skirt and wide fairy-like sleeves. Length: Front ends at upper thigh; the back train trails along the floor. Sleeves: Long, sheer, wide bell sleeves with embroidered lace edges and ribbon ties at the upper arm. Footwear: Sage-green platform sandals with ribbon ankle wraps and white flowers at the toes and ankles. Accessories: Layered gold necklaces with leaf-like pendants, thin gold bracelets, cream flower clusters with sage ribbons on both sides of the head, sage ribbons woven into the hair. Hairstyle: Loose voluminous curls with thin braids at the sides, with flower clusters and ribbons on each side.",
@@ -1926,66 +1873,10 @@
    "nai": "black hoodie, oversized hoodie, hoodie dress, graphic print, thighhigh boots, lace-up boots, platform boots, black boots, spiked choker, cross necklace, x hair clips, very long hair, curly hair, arms behind back, walking"
   },
   {
-   "id": "i1792782083584",
-   "cat": "c1791369747075",
-   "desc": "sweetheart neckline, tie-front ribbons and puffed three-quarter sleeves with ribbon ties at the cuffs, tucked into high-waisted cream wide-leg flared trousers with a center crease. Figure: Full bust with deep cleavage; narrow waist; wide hips; legs hidden under the flares. Silhouette: Fitted ruffled top with long flowing flared trousers. Length: Blouse ends at the waist; trousers are full-length and cover the shoes. Sleeves: Three-quarter puffed sleeves with ruffled cuffs tied with ribbons. Footwear: Cream chunky sneakers. Accessories: Small gold star stud earrings, a thin gold pendant necklace, a thin gold bracelet. Hairstyle: Loose voluminous waves, no hair accessories.",
-   "img": "images/i1792782083584-c35d7fff.jpg",
-   "fav": false
-  },
-  {
-   "id": "i1792782103263",
-   "cat": "c1791369747075",
-   "desc": "Main color: Beige / black / gold. Outfit: Beige chunky knit cropped cardigan with a tie-front, worn open over a black lace-trim bralette with a button front. High-waisted black flared trousers with a front pleat. Figure: Very full bust with deep cleavage; narrow waist; wide hips; legs hidden under the flares. Silhouette: Cropped, oversized knit with fitted high-waisted flared trousers. Length: Cardigan ends above the waist; trousers are full-length and cover the shoes. Sleeves: Long, loose knit sleeves with ribbed cuffs. Footwear: Silver chunky sneakers with a sculpted sole. Accessories: Gold ball stud earrings, a thin gold pendant necklace, a black patent leather shoulder bag with buckles on a black strap. Hairstyle: Loose voluminous curls swept to one side, no hair accessories.",
-   "img": "images/i1792782103263-29d425c9.jpg",
-   "fav": false
-  },
-  {
-   "id": "i1792782123820",
-   "cat": "c1791369747075",
-   "desc": "Main color: Brown / gray / cream. Outfit: Chocolate-brown fitted long-sleeve scoop-neck top, with loose light gray wide-leg drawstring pants with a paperbag-style elastic waistband and a side slit at the hem. Figure: Very full bust with cleavage; narrow waist; wide hips under the loose pants; legs hidden. Silhouette: Fitted top with relaxed, baggy wide-leg pants. Length: Top ends at the waist; pants are full-length, pooling over the shoes. Sleeves: Long fitted sleeves. Footwear: Cream fluffy faux-fur platform slip-on mules. Accessories: Gold ball stud earrings, a thin gold pendant necklace, a large cream canvas tote bag on a wide shoulder strap. Hairstyle: Loose voluminous curls, no hair accessories.",
-   "img": "images/i1792782123820-6f01d52f.jpg",
-   "fav": false
-  },
-  {
-   "id": "i1792782141823",
-   "cat": "c1791369747075",
-   "desc": "Main color: Black / light blue / gold. Outfit: Black ribbed fitted long-sleeve scoop-neck top with a front button placket and a bow tie at the neckline, with high-waisted light blue skinny jeans. Figure: Very full bust with cleavage; narrow waist; wide hips; slim legs. Silhouette: Fitted top with slim jeans and tall boots. Length: Top ends at the waist; jeans are full-length and tucked into the boots. Sleeves: Long fitted sleeves. Footwear: Black leather knee-high slouchy block-heel boots with gold buckle straps and pointed toes. Accessories: Gold ball stud earrings, a thin gold necklace, a small black patent leather shoulder bag on a thin strap. Hairstyle: Loose voluminous curls swept to one side, no hair accessories.",
-   "img": "images/i1792782141823-baadc340.jpg",
-   "fav": false
-  },
-  {
    "id": "i1792782165711",
    "cat": "c1791305909846",
    "desc": "Main color: Gray / white / black. Outfit: Gray cable-knit oversized V-neck sweater over a white collared shirt with the collar and hem showing, with low-rise black faded wide-leg jeans with side slits and a cuffed hem. Figure: Full bust; wide hips; narrow waist hidden under the loose sweater. Silhouette: Oversized layered top with relaxed wide-leg jeans. Length: Sweater ends at the hips; jeans are full-length, with cuffs at the ankles. Sleeves: Long, loose, gathered sleeves with ribbed cuffs. Footwear: White-silver chunky lace-up sneakers. Accessories: Gold ball stud earrings, a thin gold chain necklace with a small cross pendant, a brown leather satchel with buckle details on a shoulder strap. Hairstyle: Loose voluminous curls, no hair accessories.",
    "img": "images/i1792782165711-34a63305.jpg",
-   "fav": false
-  },
-  {
-   "id": "i1792782205392",
-   "cat": "c1791369747075",
-   "desc": "Main color: Red / white / light blue. Outfit: White ribbed scoop-neck tank top with a light blue distressed denim mini skirt with side slits, a cream lace trim along the hem, red satin ribbon bows at both sides and a silver chain with a heart charm at the waist. White lace wrist-length gloves. White ruffled ankle socks with red ribbon bows. Figure: Very full bust with cleavage; narrow waist; wide hips; full thighs. Silhouette: Fitted top with a short, slit mini skirt. Length: Top ends at the waist; skirt ends at upper thigh. Sleeves: Sleeveless, wide tank straps, with lace gloves on both hands. Footwear: Red patent platform Mary Janes with buckle straps. Accessories: Red bandana headband tied in a bow on top of the head, a red heart pendant necklace, a small red crossbody bag with a red strap and a heart charm, white lace gloves, a silver heart-charm waist chain, red ribbon bows at the skirt. Hairstyle: Loose voluminous curls, with a red bandana headband tied in a bow on top.",
-   "img": "images/i1792782205392-3214c963.jpg",
-   "fav": false
-  },
-  {
-   "id": "i1792782255453",
-   "cat": "c1791369747075",
-   "desc": "Main color: Red / white / gray. Outfit: Red chunky cable-knit cardigan with black buttons, worn open over a white ruffled lace-trim tie-front crop top with a deep V neckline. High-waisted gray washed flared jeans with a thin chain and a small red heart charm hanging at the waistband. Figure: Very full bust with deep cleavage; narrow waist with a slim visible midriff; wide hips; legs hidden under the flares. Silhouette: Cropped, cozy knit layer with fitted high-waisted flared jeans. Length: Top ends above the navel; cardigan ends at the hips; jeans are full-length and cover the shoes. Sleeves: Long, loose, chunky knit sleeves with ribbed cuffs. Footwear: Red patent platform shoes. Accessories: Red beret with a large red satin bow, a red heart pendant necklace, a small red heart-charm crossbody bag on a thin chain strap, a heart charm on the waist chain. Hairstyle: Loose voluminous curls worn under a red beret with a bow.",
-   "img": "images/i1792782255453-2b6e01ac.jpg",
-   "fav": false
-  },
-  {
-   "id": "i1792782284605",
-   "cat": "c1791369747075",
-   "desc": "Main color: White / red. Outfit: White puff-sleeve lace-up corset-style top with a square ruffled neckline, small red ribbon bows at the neckline and sleeves, and a ruffled peplum waist. A tiered white sheer tulle maxi skirt with scalloped lace trim at each tier. White lace wrist-length gloves with red ribbon bows at the wrists. White ruffled socks with red ribbon bows. Figure: Very full bust with deep cleavage; narrow cinched waist; wide hips under the flowing skirt; legs mostly hidden. Silhouette: Fitted corset bodice with a voluminous tiered maxi skirt. Length: Top ends at the waist; skirt falls to the ankles. Sleeves: Short, puffed satin sleeves with small red bows. Footwear: Red patent platform Mary Janes with buckle straps. Accessories: Large white satin bow in the hair, red heart pendant necklace, white lace gloves with red ribbon bows, white shoulder bag with a large red satin bow and a red heart charm on a white strap. Hairstyle: Loose voluminous waves, with a large white satin bow on one side at the top.",
-   "img": "images/i1792782284605-9217482c.jpg",
-   "fav": false
-  },
-  {
-   "id": "i1792782311744",
-   "cat": "c1791369747075",
-   "desc": "Main color: Cream / red. Outfit: Fitted cream mini dress with a red heart pattern, a square neckline and small red ribbon bows at the neckline and straps, with a red chunky cable-knit cardigan worn open with red ribbon ties at the cuffs. White ruffled lace ankle socks with red ribbon bows. Figure: Very full bust with cleavage; narrow waist; wide hips; full thighs. Silhouette: Fitted body-hugging mini dress with a loose chunky cardigan. Length: Dress ends at upper thigh; cardigan ends at the hips. Sleeves: Long, loose, puffed knit cardigan sleeves with ribbed cuffs and red ribbon ties; the dress is sleeveless with thin straps. Footwear: Red patent platform Mary Janes with buckle straps. Accessories: Pearl stud earrings, a gold heart pendant necklace, a small red crossbody bag with a gold chain strap, red ribbon bows on the dress and cardigan cuffs. Hairstyle: Loose voluminous curls swept to one side, no hair accessories.",
-   "img": "images/i1792782311744-0286b579.jpg",
    "fav": false
   },
   {
@@ -2339,30 +2230,6 @@
    "nai": "grey lace bralette, plunging neckline, cleavage, cropped cardigan, open cardigan, bare midriff, beige jeans, wide-leg jeans, low-rise, ghost print, star print, wallet chain, blue gem pendant, drop earrings, white baseball cap, white platform sneakers, very long hair, wavy hair"
   },
   {
-   "id": "i1791370801089",
-   "cat": "c1791369747075",
-   "desc": "Main color: Sage green / cream / white. Outfit: Sage green floral camisole mini dress with a lace-trim sweetheart bodice, cream floral embroidery, a ribbon tie at the front and a tiered ruffle skirt, worn under an open, slouchy cream cable-knit cardigan sliding off the shoulders. Fabric / transparency: Opaque cotton dress, chunky soft knit. Cutouts / straps: Thin straps, sweetheart neckline with cleavage. Figure: Very full, large bust; narrow waist; wide hips and thick, soft thighs. Silhouette: Fitted bodice with a short ruffled skirt and a puffy loose cardigan. Length: Mid-thigh. Sleeves: Wide, puffy cardigan sleeves off the shoulders. Footwear: White chunky platform Mary Janes with white socks. Accessories: None. Hairstyle: Very long loose wavy hair, center part.",
-   "img": "images/i1791370801089-051bad2c.jpg",
-   "fav": false,
-   "nai": "sage green camisole dress, floral embroidery, lace trim, sweetheart neckline, cleavage, ribbon tie, tiered ruffle skirt, mini dress, cream cable-knit cardigan, open cardigan, off shoulder, white platform mary janes, white socks, very long hair, wavy hair, center part"
-  },
-  {
-   "id": "i1791533884785",
-   "cat": "c1791369747075",
-   "desc": "Main color: Yellow / white / brown / gold. Outfit: Storybook look: a yellow pinafore dress with a lace-up bodice, pearl buttons, ruffled shoulder straps and a gold star-constellation sparkle print, over a white blouse with a big collar bow, with a white lace petticoat peeking out. Fabric / transparency: Satin-cotton dress, sheer white puffed blouse sleeves, lace trim. Cutouts / straps: High blouse collar, cross-lacing on the bodice, brown leather belt with a buckle. Figure: Very full, large bust; narrow waist; wide hips and thick, soft thighs. Silhouette: Sweet full A-line skirt. Length: Mid-calf. Sleeves: Long sheer puffed sleeves with yellow ribbon ties at the cuffs. Footwear: Brown lace-up ankle boots with white frilled socks. Accessories: White lace bonnet with a gold star headband and a yellow bow, star earrings, yellow bows on the braids. Hairstyle: Two long side braids with yellow bows, swept side fringe.",
-   "img": "images/i1791533884785-efb4dca1.jpg",
-   "fav": false,
-   "nai": "yellow pinafore dress, star print, sparkle, lace-up bodice, pearl buttons, frilled straps, white blouse, big bow, puffy long sleeves, see-through sleeves, ribbon cuffs, brown belt, lace petticoat, a-line skirt, long skirt, lace bonnet, star hair ornament, star earrings, brown boots, frilled socks, twin braids, hair bows, side-swept bangs"
-  },
-  {
-   "id": "i1792781188870",
-   "cat": "c1791369747075",
-   "desc": "Main color: Cream / sage green / pink. Outfit: Fairycore: a cream lace-up corset bodice with a sweetheart neckline and puffed sleeves, with a long sage-green ruffled wrap skirt over a cream lace underskirt, and clusters of white and pink flowers with long pink ribbons at the hips. Fabric / transparency: Opaque cotton corset, slightly sheer puffed sleeves, soft ruffles, lace. Cutouts / straps: Sweetheart neckline with cleavage, a high front slit. Figure: Very full, large bust; narrow waist; wide hips and thick, soft thighs. Silhouette: Structured corset with a soft flowing skirt. Length: Floor-length with a slit and train. Sleeves: Short puffed sleeves with frilled cuffs. Footwear: Cream chunky platform lace-up boots with flowers, white lace ankle socks. Accessories: Flower clusters with long pink ribbons in the hair and at the hips, layered thin gold necklaces, floral wrist cuffs. Hairstyle: Very long loose curls, center part.",
-   "img": "images/i1792781188870-75a20f49.jpg",
-   "fav": false,
-   "nai": "cream corset, lace-up, sweetheart neckline, cleavage, puffy short sleeves, sage green skirt, ruffled skirt, long skirt, front slit, lace underskirt, flower clusters, pink ribbons, hair flowers, gold necklaces, floral wristband, cream platform boots, lace socks, very long hair, curly hair, center part, fairycore"
-  },
-  {
    "id": "i1792781584710",
    "cat": "c1791370427205",
    "desc": "Main color: Cherry red / gold. Outfit: Summer night out: a cherry-red satin cowl-neck slip mini dress with ruched sides and a small slit. Fabric / transparency: Glossy opaque satin. Cutouts / straps: Thin spaghetti straps, draped cowl neckline with cleavage. Figure: Very full, large bust; narrow waist; wide hips and thick, soft thighs. Silhouette: Body-hugging short slip dress. Length: Upper thigh. Sleeves: None. Footwear: Gold strappy stiletto sandals. Accessories: Thin gold chain necklace, small gold drop earrings. Hairstyle: Sleek high ponytail with long curls, no bangs.",
@@ -2601,6 +2468,166 @@
    "img": "images/i1793006226671-eb4d2c4d.jpg",
    "fav": false,
    "nai": "black bodysuit, mock neck, long sleeves, corset belt, leather, lace-up, black tulle skirt, maxi skirt, long skirt, layered skirt, platform boots, lace-up boots, rings, cross earrings, chain necklace, hair bow, half updo, very long hair, curly hair, hands on own waist"
+  },
+  {
+   "id": "i1791304678096",
+   "cat": "c1796903004594",
+   "desc": "Main color: Brown / white / cream. Outfit: Cozy streetwear: an oversized brown hoodie with a large floral graphic print and drawstrings, worn as a short dress over a white tiered ruffle mini skirt peeking out at the hem. Fabric / transparency: Soft opaque cotton fleece, light cotton ruffles. Cutouts / straps: None. Figure: Very full, large bust; narrow waist; wide hips and thick, soft thighs. Silhouette: Big boxy hoodie with a frilly hem. Length: Hoodie to the upper thigh with ruffles below. Sleeves: Extra-long sleeves covering the hands. Footwear: Brown chunky lace-up sneakers with white ribbed leg warmers. Accessories: Brown baseball cap with a small embroidered butterfly. Hairstyle: Very long loose wavy hair under the cap with soft face-framing strands. Pose: Pigeon-toed, a sleeve-covered hand at the mouth.",
+   "img": "images/i1791304678096-560e3ee7.jpg",
+   "fav": false,
+   "nai": "brown hoodie, oversized hoodie, graphic print, drawstrings, sleeves past fingers, white ruffled skirt, frilled skirt, miniskirt, leg warmers, brown sneakers, brown baseball cap, butterfly emblem, very long hair, wavy hair, sleeve over mouth, pigeon-toed, streetwear"
+  },
+  {
+   "id": "i1791374577412",
+   "cat": "c1796903004594",
+   "desc": "Main color: White / black-brown / grey / silver. Outfit: Streetwear: a white cropped tee with a faded print under an oversized black-brown zip-up hoodie worn open, with baggy grey washed cargo jeans and a pearl bead belt chain. Fabric / transparency: Opaque cotton tee, heavy fleece, washed denim. Cutouts / straps: Bare midriff. Figure: Very full, large bust; narrow waist; wide hips and thick, soft thighs. Silhouette: Cropped fitted tee under a boxy hoodie with very baggy pants. Length: Full-length cargo jeans. Sleeves: Long loose hoodie sleeves. Footwear: Black and white chunky sneakers. Accessories: Layered silver chain necklaces, silver rings, pearl belt chain. Hairstyle: Very long soft waves with thick spiral curls at the ends, center part. Pose: Leaning on one leg, one hand at the hood, the other in the pocket.",
+   "img": "images/i1791374577412-5ae8d594.jpg",
+   "fav": false,
+   "nai": "white crop top, t-shirt, print, bare midriff, black hoodie, open hoodie, oversized hoodie, grey cargo pants, baggy jeans, pearl chain, chain necklace, rings, chunky sneakers, very long hair, curly hair, center part, hand in pocket, streetwear"
+  },
+  {
+   "id": "i1791533021785",
+   "cat": "c1796903004594",
+   "desc": "Main color: Beige / black / yellow / white. Outfit: Urban streetwear: a sheer glossy cropped off-shoulder top over a black bandeau with a large black graphic print, and baggy beige cargo pants with black paint splatters, stars and a big graphic on the thigh, with a checkered belt and yellow hazard tags. Fabric / transparency: See-through glossy top over an opaque bandeau, washed cotton cargo. Cutouts / straps: Off-shoulder, bare midriff. Figure: Very full, large bust; narrow waist; wide hips and thick, soft thighs. Silhouette: Cropped top with very baggy pants. Length: Full-length cargo pants. Sleeves: Long sheer sleeves. Footwear: Chunky white sneakers with yellow patches. Accessories: Beige baseball cap with a green heart pin, studded O-ring choker, dangling earrings, black and white checkered belt, yellow hazard-striped tags and chains. Hairstyle: Very long loose curls under the cap. Pose: Peace sign by the eye, other hand on the hip.",
+   "img": "images/i1791533021785-648e4d2b.jpg",
+   "fav": false,
+   "nai": "see-through top, off shoulder, black bandeau, graphic print, bare midriff, beige cargo pants, baggy pants, paint splatter, star print, checkered belt, hazard stripes, tags, chains, o-ring choker, earrings, beige baseball cap, heart pin, white sneakers, very long hair, curly hair, v over eye, hand on hip, streetwear"
+  },
+  {
+   "id": "i1791369762593",
+   "cat": "c1796903004595",
+   "desc": "Main color: Cream / ivory / yellow. Outfit: Cottagecore: a cream fitted camisole bodice with tiny embroidered daisies, lace edging and a big cream ribbon bow at the bust, flowing into a high-waisted tiered ruffle midi skirt scattered with embroidered daisies, with an oversized cream knit cardigan slipping off the shoulders. Fabric / transparency: Soft opaque cotton, light ruffles, chunky knit. Cutouts / straps: Thin straps, sweetheart neckline with cleavage. Figure: Very full, large bust; narrow waist; wide hips and thick, soft thighs. Silhouette: Fitted bodice with a full flowing tiered skirt. Length: Mid-calf. Sleeves: Cardigan sleeves off the shoulders. Footwear: Cream platform sandals with big daisy decorations. Accessories: Tiny white daisy hair clips, big ribbon bow. Hairstyle: Very long soft voluminous waves with curled strands framing the face, center part. Pose: A little twirl, hands clasped behind the back.",
+   "img": "images/i1791369762593-b7d4c343.jpg",
+   "fav": false,
+   "nai": "cream camisole, daisy embroidery, lace trim, big ribbon bow, cleavage, cream tiered skirt, ruffled skirt, midi skirt, cream cardigan, off shoulder, platform sandals, daisy, flower hair clips, very long hair, wavy hair, center part, arms behind back, cottagecore"
+  },
+  {
+   "id": "i1792781082942",
+   "cat": "c1796903004595",
+   "desc": "Main color: Lavender / white / brown. Outfit: Cottagecore: a lavender ditsy floral prairie midi dress with a ruffled square neckline, puffed short sleeves, a smocked corset bodice and a full tiered skirt with a white lace petticoat peeking out. Fabric / transparency: Soft opaque cotton, lace. Cutouts / straps: Square neckline with cleavage. Figure: Very full, large bust; narrow waist; wide hips and thick, soft thighs. Silhouette: Fitted bodice with a full swingy skirt. Length: Mid-calf. Sleeves: Short puffed sleeves. Footwear: Brown lace-up granny boots with cream lace socks. Accessories: Small lilac flowers woven into the braid, pearl stud earrings. Hairstyle: Loose side braid over one shoulder with lilac flowers, the rest long and wavy, center part. Pose: Walking with a light skip.",
+   "img": "images/i1792781082942-415a5921.jpg",
+   "fav": false,
+   "nai": "lavender dress, floral print, prairie dress, square neckline, frilled neckline, cleavage, puffy short sleeves, smocked bodice, full skirt, midi dress, lace petticoat, lace socks, brown boots, lace-up boots, side braid, flowers in hair, pearl earrings, very long hair, wavy hair, walking, cottagecore"
+  },
+  {
+   "id": "i1791370801089",
+   "cat": "c1796903004595",
+   "desc": "Main color: Sage green / cream / white. Outfit: Sage green floral camisole mini dress with a lace-trim sweetheart bodice, cream floral embroidery, a ribbon tie at the front and a tiered ruffle skirt, worn under an open, slouchy cream cable-knit cardigan sliding off the shoulders. Fabric / transparency: Opaque cotton dress, chunky soft knit. Cutouts / straps: Thin straps, sweetheart neckline with cleavage. Figure: Very full, large bust; narrow waist; wide hips and thick, soft thighs. Silhouette: Fitted bodice with a short ruffled skirt and a puffy loose cardigan. Length: Mid-thigh. Sleeves: Wide, puffy cardigan sleeves off the shoulders. Footwear: White chunky platform Mary Janes with white socks. Accessories: None. Hairstyle: Very long loose wavy hair, center part.",
+   "img": "images/i1791370801089-051bad2c.jpg",
+   "fav": false,
+   "nai": "sage green camisole dress, floral embroidery, lace trim, sweetheart neckline, cleavage, ribbon tie, tiered ruffle skirt, mini dress, cream cable-knit cardigan, open cardigan, off shoulder, white platform mary janes, white socks, very long hair, wavy hair, center part"
+  },
+  {
+   "id": "i1791533884785",
+   "cat": "c1796903004595",
+   "desc": "Main color: Yellow / white / brown / gold. Outfit: Storybook look: a yellow pinafore dress with a lace-up bodice, pearl buttons, ruffled shoulder straps and a gold star-constellation sparkle print, over a white blouse with a big collar bow, with a white lace petticoat peeking out. Fabric / transparency: Satin-cotton dress, sheer white puffed blouse sleeves, lace trim. Cutouts / straps: High blouse collar, cross-lacing on the bodice, brown leather belt with a buckle. Figure: Very full, large bust; narrow waist; wide hips and thick, soft thighs. Silhouette: Sweet full A-line skirt. Length: Mid-calf. Sleeves: Long sheer puffed sleeves with yellow ribbon ties at the cuffs. Footwear: Brown lace-up ankle boots with white frilled socks. Accessories: White lace bonnet with a gold star headband and a yellow bow, star earrings, yellow bows on the braids. Hairstyle: Two long side braids with yellow bows, swept side fringe.",
+   "img": "images/i1791533884785-efb4dca1.jpg",
+   "fav": false,
+   "nai": "yellow pinafore dress, star print, sparkle, lace-up bodice, pearl buttons, frilled straps, white blouse, big bow, puffy long sleeves, see-through sleeves, ribbon cuffs, brown belt, lace petticoat, a-line skirt, long skirt, lace bonnet, star hair ornament, star earrings, brown boots, frilled socks, twin braids, hair bows, side-swept bangs"
+  },
+  {
+   "id": "i1792781188870",
+   "cat": "c1796903004595",
+   "desc": "Main color: Cream / sage green / pink. Outfit: Fairycore: a cream lace-up corset bodice with a sweetheart neckline and puffed sleeves, with a long sage-green ruffled wrap skirt over a cream lace underskirt, and clusters of white and pink flowers with long pink ribbons at the hips. Fabric / transparency: Opaque cotton corset, slightly sheer puffed sleeves, soft ruffles, lace. Cutouts / straps: Sweetheart neckline with cleavage, a high front slit. Figure: Very full, large bust; narrow waist; wide hips and thick, soft thighs. Silhouette: Structured corset with a soft flowing skirt. Length: Floor-length with a slit and train. Sleeves: Short puffed sleeves with frilled cuffs. Footwear: Cream chunky platform lace-up boots with flowers, white lace ankle socks. Accessories: Flower clusters with long pink ribbons in the hair and at the hips, layered thin gold necklaces, floral wrist cuffs. Hairstyle: Very long loose curls, center part.",
+   "img": "images/i1792781188870-75a20f49.jpg",
+   "fav": false,
+   "nai": "cream corset, lace-up, sweetheart neckline, cleavage, puffy short sleeves, sage green skirt, ruffled skirt, long skirt, front slit, lace underskirt, flower clusters, pink ribbons, hair flowers, gold necklaces, floral wristband, cream platform boots, lace socks, very long hair, curly hair, center part, fairycore"
+  },
+  {
+   "id": "i1792782205392",
+   "cat": "c1796903004596",
+   "desc": "Main color: Red / white / light blue. Outfit: Valentine look: a white ribbed scoop-neck tank with a light blue distressed denim mini skirt with side slits, cream lace trim at the hem, red satin bows at both sides and a silver waist chain with heart charms. Fabric / transparency: Ribbed cotton, washed denim, lace, satin ribbons. Cutouts / straps: Scoop neckline with cleavage, a sliver of midriff, side slits. Figure: Very full, large bust; narrow waist; wide hips and thick, soft thighs. Silhouette: Fitted tank with a short skirt and bows. Length: Upper thigh. Sleeves: None; white lace wrist gloves. Footwear: Red patent platform Mary Janes with white ruffled lace socks tied with red bows. Accessories: Red bandana headband tied in a bow, red heart pendant, white lace gloves, heart waist chain, red ribbon bows. Hairstyle: Very long loose curls with a red bandana bow. Pose: Blowing a kiss, one heel lifted.",
+   "img": "images/i1792782205392-32e1fb4e.jpg",
+   "fav": false,
+   "nai": "white tank top, ribbed, scoop neck, cleavage, denim skirt, miniskirt, lace trim, side slit, red ribbon bows, heart charm, waist chain, lace gloves, heart necklace, red bandana, hair bow, frilled socks, red mary janes, platform shoes, very long hair, curly hair, blowing kiss, valentine"
+  },
+  {
+   "id": "i1792782255453",
+   "cat": "c1796903004596",
+   "desc": "Main color: Red / white / grey. Outfit: Valentine look: a red chunky cable-knit cardigan with black buttons worn open over a white ruffled lace-trim tie-front crop top, with high-waisted grey washed flared jeans with a red heart chain at the waistband. Fabric / transparency: Chunky knit, lace-trimmed cotton, washed denim. Cutouts / straps: Deep neckline with cleavage, bare midriff. Figure: Very full, large bust; narrow waist; wide hips and thick, soft thighs. Silhouette: Cozy oversized cardigan over a cropped top and long flares. Length: Full-length jeans. Sleeves: Long cardigan sleeves. Footwear: Red patent platform shoes. Accessories: Red beret with a big red satin bow, red heart pendant, heart charm chain. Hairstyle: Very long loose curls under the beret. Pose: Shy, both hands holding the cardigan at the chest.",
+   "img": "images/i1792782255453-88fe3c91.jpg",
+   "fav": false,
+   "nai": "red cardigan, cable-knit, open cardigan, white crop top, lace trim, tie-front, cleavage, bare midriff, grey jeans, flared jeans, high-waist jeans, heart charm, red beret, hair bow, heart necklace, red shoes, platform shoes, very long hair, curly hair, hands on own chest, shy, valentine"
+  },
+  {
+   "id": "i1792782284605",
+   "cat": "c1796903004596",
+   "desc": "Main color: White / red. Outfit: Valentine romantic: a white puff-sleeve lace-up corset top with a square ruffled neckline, small red ribbon bows and a ruffled peplum, with a long tiered white skirt with scalloped lace trim on each tier. Fabric / transparency: Opaque cotton corset, layered skirt over a lining, lace. Cutouts / straps: Square neckline with cleavage. Figure: Very full, large bust; narrow waist; wide hips and thick, soft thighs. Silhouette: Corseted bodice with a long tiered skirt pooling on the floor. Length: Floor-length. Sleeves: Short puffed sleeves with red ribbon bows. Footwear: Red patent platform Mary Janes. Accessories: Large white satin hair bow, red heart pendant, white lace gloves with red ribbon bows. Hairstyle: Very long loose waves with a big white bow on one side. Pose: Gloved hands clasped at the waist, head slightly tilted.",
+   "img": "images/i1792782284605-4ac14517.jpg",
+   "fav": false,
+   "nai": "white corset top, lace-up, square neckline, frilled neckline, cleavage, red ribbon bows, puffy short sleeves, peplum, white tiered skirt, long skirt, lace trim, lace gloves, heart necklace, white hair bow, red mary janes, platform shoes, very long hair, wavy hair, hands together, head tilt, valentine"
+  },
+  {
+   "id": "i1792782311744",
+   "cat": "c1796903004596",
+   "desc": "Main color: Cream / red. Outfit: Valentine look: a fitted cream mini dress with a red heart print, thin straps with small red bows, and a red chunky cable-knit cardigan off the shoulders with red ribbon ties at the cuffs. Fabric / transparency: Opaque stretch cotton, chunky knit. Cutouts / straps: Square neckline with cleavage, bow straps. Figure: Very full, large bust; narrow waist; wide hips and thick, soft thighs. Silhouette: Body-hugging mini dress with a slouchy cardigan. Length: Upper thigh. Sleeves: Long cardigan sleeves with ribbon ties. Footwear: Red patent platform Mary Janes with white ruffled lace socks tied with red bows. Accessories: Pearl stud earrings, gold heart pendant. Hairstyle: Very long loose curls swept to one side. Pose: Side view looking back, one foot kicked up behind.",
+   "img": "images/i1792782311744-2f37810f.jpg",
+   "fav": false,
+   "nai": "cream mini dress, heart print, square neckline, cleavage, ribbon straps, red cardigan, cable-knit, off shoulder, ribbon cuffs, frilled socks, lace socks, red mary janes, platform shoes, pearl earrings, heart necklace, very long hair, curly hair, from side, leg up, smile, valentine"
+  },
+  {
+   "id": "i1791374033161",
+   "cat": "c1796832595115",
+   "desc": "Main color: Beige / denim blue / cream / black. Outfit: Beige off-shoulder long-sleeve crop top with cuffed washed denim shorts and a studded belt. Fabric / transparency: Opaque stretch jersey, washed denim with frayed hems, thick ribbed knit leg warmers. Cutouts / straps: Wide off-shoulder neckline with cleavage, bare midriff, a thigh garter with a small chain. Figure: Very full, large bust; narrow waist; wide hips and thick, soft thighs. Silhouette: Fitted crop top with tiny shorts and slouchy legs. Length: Shorts at the upper thigh. Sleeves: Long fitted sleeves. Footwear: Chunky beige and brown dad sneakers with cream ribbed leg warmers. Accessories: Black beaded choker, silver heart pendant, thigh chain garter, studded belt. Hairstyle: Very long loose wavy hair, center part. Pose: Thumbs in the shorts pockets, hip popped.",
+   "img": "images/i1791374033161-db9c6824.jpg",
+   "fav": false,
+   "nai": "beige crop top, off shoulder, long sleeves, cleavage, bare midriff, denim shorts, frayed shorts, studded belt, thigh chain, leg warmers, dad sneakers, beaded choker, heart necklace, very long hair, wavy hair, center part, hands in pockets"
+  },
+  {
+   "id": "i1792782083584",
+   "cat": "c1796832595115",
+   "desc": "Main color: Cream / gold. Outfit: Soft casual: a cream ruffled crop blouse with a sweetheart neckline and tie-front ribbons, tucked into high-waisted cream wide-leg flared trousers with seam lines. Fabric / transparency: Light opaque cotton, smooth trouser twill. Cutouts / straps: Sweetheart neckline with cleavage. Figure: Very full, large bust; narrow waist; wide hips and thick, soft thighs. Silhouette: Puffy fitted top with long flowing flares. Length: Full-length trousers over the shoes. Sleeves: Puffed elbow sleeves with ruffles and ribbon ties. Footwear: Cream chunky sneakers. Accessories: Small gold star stud earrings, thin gold pendant necklace, thin gold bracelet. Hairstyle: Very long loose voluminous waves, center part. Pose: Walking, one hand brushing the hair back.",
+   "img": "images/i1792782083584-690c640a.jpg",
+   "fav": false,
+   "nai": "cream blouse, ruffled blouse, sweetheart neckline, tie-front, cleavage, puffy sleeves, cream pants, flared pants, wide-leg pants, high-waist pants, cream sneakers, star earrings, gold necklace, bracelet, very long hair, wavy hair, center part, walking, hand in own hair"
+  },
+  {
+   "id": "i1792782103263",
+   "cat": "c1796832595115",
+   "desc": "Main color: Beige / black / gold / silver. Outfit: Beige chunky knit cropped cardigan with a tie front worn open over a black lace-trim bralette with a button front, with high-waisted black flared trousers with front seams. Fabric / transparency: Chunky knit, lace, smooth trouser fabric. Cutouts / straps: Deep neckline with cleavage. Figure: Very full, large bust; narrow waist; wide hips and thick, soft thighs. Silhouette: Cozy cropped knit over long fitted flares. Length: Full-length trousers. Sleeves: Long loose cardigan sleeves. Footwear: Silver chunky sneakers with sculpted soles. Accessories: Gold ball earrings, thin gold pendant necklace. Hairstyle: Very long loose voluminous curls swept to one side. Pose: Three-quarter view, hands tucked into the sleeves at the waist.",
+   "img": "images/i1792782103263-ecd68a66.jpg",
+   "fav": false,
+   "nai": "beige cardigan, cropped cardigan, knit, tie-front, black bralette, lace trim, cleavage, black flared pants, high-waist pants, silver sneakers, gold earrings, gold necklace, very long hair, curly hair, hair over shoulder, hands together, three-quarter view"
+  },
+  {
+   "id": "i1792782123820",
+   "cat": "c1796832595115",
+   "desc": "Main color: Chocolate brown / light grey / cream. Outfit: Cozy loungewear casual: a chocolate brown fitted long-sleeve scoop-neck crop top with loose light grey wide-leg drawstring pants. Fabric / transparency: Soft opaque jersey, light satiny jogger fabric. Cutouts / straps: Scoop neckline with cleavage, a sliver of midriff. Figure: Very full, large bust; narrow waist; wide hips and thick, soft thighs. Silhouette: Fitted top with relaxed baggy pants. Length: Full-length pants with side slits. Sleeves: Long fitted sleeves. Footwear: Cream fluffy faux fur platform slippers. Accessories: Gold ball earrings, thin gold pendant necklace. Hairstyle: Very long loose voluminous curls, center part. Pose: Lazily stretching both arms up.",
+   "img": "images/i1792782123820-238f0193.jpg",
+   "fav": false,
+   "nai": "brown top, long sleeves, scoop neck, cleavage, crop top, grey pants, wide-leg pants, drawstring, lounge pants, fluffy slippers, fur slippers, gold earrings, gold necklace, very long hair, curly hair, center part, arms up, stretching, smile"
+  },
+  {
+   "id": "i1792782141823",
+   "cat": "c1796832595115",
+   "desc": "Main color: Black / light blue / gold. Outfit: Classic casual: a black ribbed fitted long-sleeve scoop-neck top with a button placket and a bow tie at the neckline, with high-waisted light blue skinny jeans tucked into tall boots. Fabric / transparency: Ribbed knit, stretch denim, glossy leather. Cutouts / straps: Scoop neckline with cleavage, a sliver of midriff. Figure: Very full, large bust; narrow waist; wide hips and thick, soft thighs. Silhouette: Fitted top with slim jeans and tall boots. Length: Jeans tucked into the boots. Sleeves: Long fitted sleeves. Footwear: Black glossy knee-high slouchy block-heel boots with gold buckles and pointed toes. Accessories: Gold ball earrings, thin gold necklace. Hairstyle: Very long loose voluminous curls swept to one side. Pose: Legs crossed, one hand on the hip, the other tucking hair behind the ear.",
+   "img": "images/i1792782141823-d08fcaed.jpg",
+   "fav": false,
+   "nai": "black ribbed top, long sleeves, scoop neck, buttons, neck bow, cleavage, skinny jeans, light blue jeans, high-waist jeans, knee boots, black boots, buckles, pointed boots, gold earrings, gold necklace, very long hair, curly hair, crossed legs, hand on hip, hand in own hair"
+  },
+  {
+   "id": "i1791305102363",
+   "cat": "c1796847999395",
+   "desc": "Main color: Pastel pink / white / cream. Outfit: Oversized pastel pink knit cardigan hanging off the arms, over a white camisole with a small neck bow and a white tiered ruffle mini skirt with a ribbon tie at the waist. Fabric / transparency: Soft fluffy knit, opaque cotton. Cutouts / straps: Thin straps, cleavage, bare shoulders, a sliver of midriff. Figure: Very full, large bust; narrow waist; wide hips and thick, soft thighs. Silhouette: Soft fitted top with a puffy short skirt and a slouchy cardigan. Length: Upper thigh. Sleeves: Long loose cardigan sleeves slipping off the shoulders. Footwear: Pink and white chunky platform sneakers with bows, cream cable-knit leg warmers. Accessories: Small bow on the camisole, ribbon tie on the skirt. Hairstyle: Very long loose wavy hair, center part. Pose: Three-quarter view, one hand touching the cheek, knees together.",
+   "img": "images/i1791305102363-e8e29959.jpg",
+   "fav": false,
+   "nai": "pink cardigan, oversized cardigan, off shoulder, white camisole, neck bow, cleavage, white ruffled skirt, tiered skirt, miniskirt, ribbon, cable-knit leg warmers, pink platform sneakers, bows, very long hair, wavy hair, center part, hand on own cheek, knees together"
+  },
+  {
+   "id": "i1791369855487",
+   "cat": "c1796847999395",
+   "desc": "Main color: Pale pink / ivory / white. Outfit: Coquette: a pale pink satin blouse with a big pussy-bow at the neck and puffed long sleeves with ruffled cuffs, tucked into an ivory high-waisted pleated midi skirt, with sheer white tights. Fabric / transparency: Glossy satin, soft swishy pleats, sheer tights. Cutouts / straps: Closed ruffled collar. Figure: Very full, large bust; narrow waist; wide hips and thick, soft thighs. Silhouette: Puffy romantic top with a full pleated skirt. Length: Skirt below the knee. Sleeves: Long puffed sleeves with ruffled cuffs. Footwear: Pale pink satin ballet flats with ribbons tied around the ankles. Accessories: Large pale pink satin hair bow, pearl stud earrings. Hairstyle: Half updo with a big pale pink bow, very long soft waves. Pose: Side view turning to the viewer, one foot lifted behind on the toes.",
+   "img": "images/i1791369855487-0e6d1042.jpg",
+   "fav": false,
+   "nai": "pink satin blouse, pussy bow, bowtie, puffy long sleeves, frilled cuffs, tucked in shirt, ivory pleated skirt, midi skirt, high-waist skirt, white pantyhose, ballet flats, ribbon ankle ties, hair bow, half updo, pearl earrings, very long hair, wavy hair, from side, leg up, coquette"
+  },
+  {
+   "id": "i1791826524221",
+   "cat": "c1792782402599",
+   "desc": "Main color: Black / pink / white / sage. Outfit: 1950s vintage elegance: a fitted black pencil dress printed with big pink roses and small white flowers, a wide white notched shawl collar with a deep V, a ruched waist, short sleeves and a small front slit, with long glossy black opera gloves. Fabric / transparency: Printed cotton sateen, glossy patent gloves. Cutouts / straps: Deep V collar with cleavage, front hem slit. Figure: Very full, large bust; narrow waist; wide hips and thick, soft thighs. Silhouette: Body-hugging wiggle dress. Length: Knee length. Sleeves: Short sleeves with opera gloves. Footwear: Black patent pointed pumps. Accessories: Pearl necklace, pearl earrings, black opera gloves. Hairstyle: High voluminous curly bun with loose wisps. Pose: Three-quarter view, one gloved hand on the hip.",
+   "img": "images/i1791826524221-43a5b331.jpg",
+   "fav": false,
+   "nai": "black pencil dress, rose print, floral print, white collar, shawl collar, v-neck, cleavage, ruched, side slit, short sleeves, elbow gloves, black gloves, latex gloves, pearl necklace, pearl earrings, black pumps, high bun, updo, curly hair, hand on hip, three-quarter view, 1950s, vintage"
   }
  ]
 }
