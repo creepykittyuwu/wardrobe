@@ -118,6 +118,11 @@
    "char": "ch1"
   },
   {
+   "id": "c1796908816389",
+   "name": "Retro",
+   "char": "ch1"
+  },
+  {
    "id": "c1791813381414",
    "name": "Steampunk",
    "char": "ch1"
@@ -3087,14 +3092,6 @@
    "nai": "grey shirt, pinstripe, collared shirt, open shirt, cleavage, corset belt, patent leather, buckles, suspenders, o-ring, grey skirt, pleated skirt, miniskirt, black pantyhose, platform boots, combat boots, o-ring choker, dark lips, very long hair, wavy hair, center part, hand on hip, grin, alt"
   },
   {
-   "id": "i1796908655356",
-   "cat": "c1791370419407",
-   "desc": "Main color: Mint green / white. Outfit: 1960s mod secretary look: sleeveless pastel mint fitted mini shift dress with a big white pointed collar and white piping. Fabric / transparency: Smooth opaque crepe. Cutouts / straps: Sleeveless. Figure: Very full, large bust; narrow waist; wide hips and thick, soft thighs. Silhouette: Fitted 60s shift. Length: Upper thigh. Sleeves: Sleeveless. Footwear: White glossy knee-high go-go boots. Accessories: Wide white satin headband, white hoop earrings, winged eyeliner. Hairstyle: Smooth 60s bouffant with a rounded top knot and a wide white headband, the rest very long, sleek and straight, with soft side bangs. Pose: Knees together turned inward, one hand at the cheek, other arm out to the side.",
-   "img": "images/i1796908655356-6296f15a.jpg",
-   "fav": false,
-   "nai": "1960s, mod, mint dress, shift dress, sleeveless, white collar, big collar, piping, short dress, white boots, go-go boots, knee boots, white headband, hoop earrings, eyeliner, bouffant, hair bun, very long hair, straight hair, side bangs, knees together, hand on own cheek, retro, office lady"
-  },
-  {
    "id": "i1796908655414",
    "cat": "c1791370419407",
    "desc": "Main color: Oatmeal beige / cream / tan. Outfit: Quiet luxury business casual: fitted oatmeal fine-knit short-sleeve polo with a collar, tucked into high-waisted cream pleated wide-leg trousers with a tan leather belt. Fabric / transparency: Fine opaque knit, fluid crepe. Cutouts / straps: Collar with a short button placket. Figure: Very full, large bust; narrow waist; wide hips and thick, soft thighs. Silhouette: Fitted top with voluminous wide trousers. Length: Floor-length. Sleeves: Short sleeves. Footwear: Brown leather loafers. Accessories: Gold bangle, gold stud earrings, gold hair bar. Hairstyle: Messy high bun with a gold hair bar. Pose: One hand in the pocket, other hand tucking hair behind the ear.",
@@ -3117,6 +3114,14 @@
    "img": "images/i1796908655469-acc15088.jpg",
    "fav": false,
    "nai": "green dress, blazer dress, velvet, emerald, double-breasted, gold lapels, cleavage, short dress, black pantyhose, black pumps, emerald earrings, ring, very long hair, wavy hair, side part, walking, hand in own hair, office lady"
+  },
+  {
+   "id": "i1796908655356",
+   "cat": "c1796908816389",
+   "desc": "Main color: Mint green / white. Outfit: 1960s mod secretary look: sleeveless pastel mint fitted mini shift dress with a big white pointed collar and white piping. Fabric / transparency: Smooth opaque crepe. Cutouts / straps: Sleeveless. Figure: Very full, large bust; narrow waist; wide hips and thick, soft thighs. Silhouette: Fitted 60s shift. Length: Upper thigh. Sleeves: Sleeveless. Footwear: White glossy knee-high go-go boots. Accessories: Wide white satin headband, white hoop earrings, winged eyeliner. Hairstyle: Smooth 60s bouffant with a rounded top knot and a wide white headband, the rest very long, sleek and straight, with soft side bangs. Pose: Knees together turned inward, one hand at the cheek, other arm out to the side.",
+   "img": "images/i1796908655356-6296f15a.jpg",
+   "fav": false,
+   "nai": "1960s, mod, mint dress, shift dress, sleeveless, white collar, big collar, piping, short dress, white boots, go-go boots, knee boots, white headband, hoop earrings, eyeliner, bouffant, hair bun, very long hair, straight hair, side bangs, knees together, hand on own cheek, retro"
   }
  ]
 }
