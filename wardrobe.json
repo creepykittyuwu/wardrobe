@@ -129,11 +129,6 @@
    "char": "ch1"
   },
   {
-   "id": "c1791813381414",
-   "name": "Steampunk",
-   "char": "ch1"
-  },
-  {
    "id": "c1791813571305",
    "name": "Middle Eastern",
    "char": "ch1"
@@ -971,14 +966,6 @@
    "fav": false
   },
   {
-   "id": "i1791533580551",
-   "cat": "c1791813381414",
-   "desc": "Main color: Brown / white / gold / blue. Outfit: Steampunk Victorian adventurer: a white blouse with big puffed sleeves and a black neck ribbon, a brown leather underbust corset with gold buckles and suspender straps, and a dramatic high-low brown skirt over layered white lace petticoats. Fabric / transparency: Cotton blouse, aged leather, layered chiffon and lace, opaque black stockings. Cutouts / straps: Ruffled low neckline with cleavage, leather suspenders, a thigh garter strap, a belt with side pouches and glass vials, a gold chain with pocket watches. Figure: Very full, large bust; narrow waist; wide hips and thick, soft thighs. Silhouette: Corseted waist with a skirt open high at the front and long at the back. Length: Front at the upper thigh, back to the ankles. Sleeves: Long puffed sleeves. Footwear: Brown lace-up heeled boots, black thigh-high stockings. Accessories: Small blue mini top hat with brown feathers, a red rose and gears, gear goggles on the hat, brown leather gloves with buckled cuffs, glass vials on the belt, pocket watches. Hairstyle: Very long ringlet curls with braided sections at the temples. Pose: Three-quarter view, one gloved hand on the hat brim, the other on the belt.",
-   "img": "images/i1791533580551-a4874deb.jpg",
-   "fav": false,
-   "nai": "white blouse, puffy sleeves, neck ribbon, cleavage, brown leather corset, underbust, gold buckles, suspenders, high-low skirt, brown skirt, lace petticoat, belt pouch, vials, pocket watch, thigh strap, black thighhighs, brown boots, lace-up boots, mini top hat, feathers, rose, gears, goggles on headwear, brown gloves, very long hair, ringlets, braids, hand on headwear, three-quarter view, steampunk"
-  },
-  {
    "id": "i1791533596027",
    "cat": "c1791813571305",
    "desc": "Main color: Red / gold / cream / green. Outfit: Chinese-style wedding robe with a high collar and gold phoenix embroidery on the chest, a wide ornate gold waist corset with a knot and tassel, a red brocade open robe, and full cream bloomers. Fabric / transparency: Red damask brocade, sheer red veil, gold metalwork, lace cuffs, soft cotton bloomers with lace. Cutouts / straps: Keyhole cutout at the collar, a gold chain-and-gem bead fringe at the waist, a large gold knot with a long tassel, a gold-trimmed scalloped front panel. Figure: Full bust, narrow waist at the gold belt, soft hips. Silhouette: Regal and layered, a wide-sleeved robe with a long train. Length: Floor-length robe with a long train, ankle-length bloomers. Sleeves: Very wide long sleeves with gold peony embroidery and white lace cuffs. Footwear: Red pointed slippers with gold trim and green gems. Accessories: Red-and-gold crown with red and green gems, a gold coin-bead mask covering the eyes, red veil falling over the head, green drop earrings with gold chains, gold waist belt, jade-and-ruby pendants, gold knot ornament with tassel. Hairstyle: Smooth center-parted straight hair falling under the veil.",
@@ -1019,22 +1006,6 @@
    "desc": "Main color: Black / white / pink / gold. Outfit: Gothic maid dress with a square-neck black bodice, a white apron with black ribbon ties and bow trims, and a tiered black skirt with white stripes and white lace hem. Fabric / transparency: Matte black cotton, crisp white apron, sheer black puffed sleeves, lace petticoat, opaque white tights. Cutouts / straps: Square neckline, black ribbon ties at the waist, ribbon bows on the apron ruffle, white stripe trims on the tiers. Figure: Full bust, narrow waist, soft hips. Silhouette: Cute classic maid, fitted top with a bell-shaped skirt. Length: Knee-length. Sleeves: Long sheer black puffed sleeves with pearl-trimmed lace cuffs. Footwear: Black ankle-strap Mary Janes with black bows, white tights. Accessories: White lace maid headdress with black ribbons, black curved horn-shaped headpieces, a black bow choker with a pink gem and a silver cross pendant, a gold heart-shaped bracelet charm with pearls, black bows on the apron. Hairstyle: Center-parted hair with front ringlet curls and voluminous curls, under the headdress.",
    "img": "images/i1791534023760-cb61cc98.jpg",
    "fav": false
-  },
-  {
-   "id": "i1791534069555",
-   "cat": "c1791813381414",
-   "desc": "Main color: Red / dark grey / purple / teal. Outfit: Steampunk mechanic workwear: a fitted dark grey turtleneck with flame prints on the sleeves, a black buckled chest harness with a round pulse-line badge, a bandage wrap at the waist, baggy dark red harem pants with a flame print at the hem, and a torn red half-apron sash. Fabric / transparency: Stretch jersey, matte cotton, distressed torn apron, knit cuffs. Cutouts / straps: Harness straps across the chest, buckled straps on the belt, a thigh strap with a padlock and a red pouch. Figure: Very full, large bust; narrow waist; wide hips and thick, soft thighs. Silhouette: Fitted top with very baggy trousers. Length: Ankle-length pants with knit cuffs. Sleeves: Long fitted sleeves with flames. Footwear: Dark grey chunky buckled work boots over knit socks. Accessories: Goggles with red flower lenses and small spikes on the head, glowing teal thorned vine armbands, purple gloves, pulse badge, padlock, red thigh pouch. Hairstyle: Very long loose waves, center part, goggles on top. Pose: Wide stance, one fist raised to the shoulder, the other hand on the hip.",
-   "img": "images/i1791534069555-9cf42048.jpg",
-   "fav": false,
-   "nai": "dark grey turtleneck, flame print, chest harness, badge, bandages, red harem pants, baggy pants, flame print, torn apron, thigh strap, padlock, red pouch, purple gloves, thorn armbands, glowing, goggles on head, flower goggles, grey boots, work boots, very long hair, wavy hair, center part, clenched hand, hand on hip, legs apart, steampunk"
-  },
-  {
-   "id": "i1791534083063",
-   "cat": "c1791813381414",
-   "desc": "Main color: Black / purple / silver / gold. Outfit: Punk steampunk: a black glossy leather lace-up corset crop top with a halter harness, black glossy cuffed shorts, an asymmetrical pleated side skirt with purple ruffle edges and metal O-rings, and a fitted black leather and brass mechanical glove with small gears and purple sparks. Fabric / transparency: Glossy leather, pleated chiffon with ruffles, one torn sheer black thigh-high, black lace arm sleeve. Cutouts / straps: Cross-lacing and cleavage, halter straps, bare shoulders and midriff, studded belt with chains. Figure: Very full, large bust; narrow waist; wide hips and thick, soft thighs. Silhouette: Fitted corset with tiny shorts and a long side skirt. Length: Shorts at the upper thigh, side skirt to the knee. Sleeves: None; one black lace sleeve with buckled bands, one fitted mechanical glove on the other hand. Footwear: Black chunky platform lace-up boots. Accessories: Black flat cap with a purple band, gear goggles with glowing purple lenses, studded choker with a purple heart pendant, silver chains, fitted mechanical glove with brass gears and a glowing purple core. Hairstyle: Very long loose waves with a swept front, under the cap. Pose: Slight side view, the gloved hand raised at the shoulder with purple sparks, the other hand on the hip.",
-   "img": "images/i1791534083063-e36245f8.jpg",
-   "fav": false,
-   "nai": "black leather corset, crop top, lace-up, halter harness, cleavage, bare midriff, black shorts, side skirt, asymmetrical skirt, purple ruffles, o-rings, studded belt, chains, torn thighhigh, single thighhigh, lace arm sleeve, mechanical glove, single glove, gears, purple sparks, flat cap, goggles on headwear, glowing lenses, studded choker, heart pendant, platform boots, very long hair, wavy hair, hand on hip, steampunk"
   },
   {
    "id": "i1791536631287",
@@ -1118,14 +1089,6 @@
    "fav": false
   },
   {
-   "id": "i1791809139956",
-   "cat": "c1791813381414",
-   "desc": "Main color: Brown / cream / black / gold. Outfit: Cozy steampunk: a cream ruffled high-neck blouse with huge fluffy feathery puff sleeves, a brown leather underbust corset vest with brass buckles and suspender straps, and a black tiered ruffled tulle mini skirt with a lace hem. Fabric / transparency: Fluffy textured sleeves, matte leather, sheer tulle, striped semi-sheer tights. Cutouts / straps: Suspender straps, buckled corset front, a thigh garter strap. Figure: Very full, large bust; narrow waist; wide hips and thick, soft thighs. Silhouette: Puffed upper half with a cinched waist and a short flared skirt. Length: Upper thigh. Sleeves: Huge fluffy puff sleeves with ribbed knit cuffs. Footwear: Brown lace-up heeled ankle boots with brass toe caps and fur cuffs. Accessories: Cream ruffled mini hat with a black ribbon and gear charm, black bow and brass brooch, gold drop earrings, pocket watches and purple crystal vials on the belt, fingerless brown leather gloves. Hairstyle: High bun with loose side curls and a swept front. Pose: Walking, gloved hands clasped at the waist.",
-   "img": "images/i1791809139956-438876fe.jpg",
-   "fav": false,
-   "nai": "cream blouse, ruffled blouse, high collar, fluffy sleeves, puffy sleeves, black bow, brooch, brown leather corset, underbust, suspenders, buckles, black tulle skirt, ruffled miniskirt, lace hem, striped pantyhose, thigh strap, pocket watch, vials, fingerless gloves, mini hat, gear, drop earrings, brown boots, fur-trimmed boots, high bun, updo, walking, hands together, steampunk"
-  },
-  {
    "id": "i1791810178319",
    "cat": "c1791304657455",
    "desc": "Main color: White / black / gold / silver. Outfit: Race-queen look for the starting line: cropped white satin zip-up racing jacket with gold stripes, worn with a quilted black faux-leather micro mini skirt and a long checkered flag sash tied at the hip. Fabric / transparency: Glossy satin-like racing jacket with gold stripes and cuffs, glossy quilted faux-leather skirt, checkered flag fabric, all opaque. Cutouts / straps: Zipper open low at the front showing cleavage, bare midriff and navel, side slit on the skirt, buckled black thigh garter. Figure: Full, large bust; narrow waist; wide hips and soft thighs. Silhouette: Sporty glam race-queen outfit with a cropped jacket and a short mini skirt. Length: Micro mini skirt; the checkered sash hangs down to the floor. Sleeves: Long white sleeves with gold stripes, ribbed gold cuffs and a checkered patch on the left sleeve. Footwear: White chunky platform lace-up boots with gold buckles and star charms. Accessories: Black chain choker, studded belt with hanging chains, silver rings, two small dark green ribbon bows in the hair. Hairstyle: High braided messy bun on top of the head with two dark green bows, the rest of the long wavy hair left loose down the back.",
@@ -1139,14 +1102,6 @@
    "desc": "Main color: Red / gold / black / white. Outfit: Fitted sleeveless qipao-style long dress with a high collar and a high side slit. Fabric / transparency: Red jacquard silk with gold floral embroidery, black lace collar inset, sheer white lace sleeves and leg lining. Cutouts / straps: Keyhole lace chest panel, bare shoulders under structured shoulder caps, tall side slit with gold chain trim. Figure: Full bust, narrow waist, soft hips, long legs. Silhouette: Sleek, elongated Chinese-style column dress. Length: Ankle-length. Sleeves: Sheer white lace long sleeves ending in black fingerless gloves. Footwear: Black pointed heels with red beaded flowers and chain ankle straps. Accessories: Red tassel earrings, hanging red beaded tassels on the hip, gold floral embroidery with chain details, red-beaded wrist chains on the gloves, red flowers on the shoes, black fingerless gloves with red nails. Hairstyle: Loose long waves with a swept front, a red flower and gold bead hairpin with hanging tassels, a small braid at the side.",
    "img": "images/i1791810204077-3527e393.jpg",
    "fav": false
-  },
-  {
-   "id": "i1791810751478",
-   "cat": "c1791813381414",
-   "desc": "Main color: Black / brown / lilac / white. Outfit: Grunge steampunk: a black leather sleeveless vest with gold star studs over an iridescent lilac turtleneck crop top with torn cutouts, with distressed brown cargo shorts and layered brass-buckle belts. Fabric / transparency: Matte leather, holographic shimmer fabric, distressed cotton, fluffy knit, sheer torn lace sleeves. Cutouts / straps: Torn keyhole cutouts with cleavage, bare midriff, buckled thigh strap. Figure: Very full, large bust; narrow waist; wide hips and thick, soft thighs. Silhouette: Rugged layered top with short cargo shorts and bulky legs. Length: Shorts at the upper thigh. Sleeves: Detached off-white torn lace sleeves with buckled bands. Footwear: Brown chunky lace-up boots with metal toe caps under fluffy white leg warmers. Accessories: Black peaked cap with a brass blue-gem badge and a star charm, leather belt pouch, fingerless black gloves, dark nails. Hairstyle: Very long loose curly waves with a few thin braids, under the cap. Pose: Thumbs hooked into the belts, one boot stepped forward.",
-   "img": "images/i1791810751478-6835ced9.jpg",
-   "fav": false,
-   "nai": "black leather vest, star studs, sleeveless, iridescent top, turtleneck, crop top, torn clothes, cleavage cutout, bare midriff, brown cargo shorts, distressed shorts, layered belts, belt pouch, thigh strap, detached sleeves, lace sleeves, fingerless gloves, peaked cap, badge, fluffy leg warmers, brown boots, very long hair, curly hair, braids, thumbs in belt, steampunk"
   },
   {
    "id": "i1791810879770",
@@ -2135,14 +2090,6 @@
    "img": "images/i1791373735662-65bda188.jpg",
    "fav": false,
    "nai": "light blue bandeau, strapless, cleavage, bare midriff, white wide-leg pants, high-waist pants, gold chain belt, navy robe, open robe, gold trim, off shoulder, wide sleeves, long robe, gold choker, gold sandals, half updo, high ponytail, drill hair, hair ornament, walking, hand on hip"
-  },
-  {
-   "id": "i1796849188805",
-   "cat": "c1791813381414",
-   "desc": "Main color: Black / purple / silver / gold. Outfit: Punk steampunk: a black glossy leather lace-up corset crop top with a halter harness, black glossy cuffed shorts, an asymmetrical pleated side skirt with purple ruffle edges and metal O-rings, and a mechanical brass gauntlet crackling with purple lightning. Fabric / transparency: Glossy leather, pleated chiffon with ruffles, one torn sheer black thigh-high, black lace arm sleeve. Cutouts / straps: Cross-lacing and cleavage, halter straps, bare shoulders and midriff, studded belt with chains. Figure: Very full, large bust; narrow waist; wide hips and thick, soft thighs. Silhouette: Fitted corset with tiny shorts and a long side skirt. Length: Shorts at the upper thigh, side skirt to the knee. Sleeves: None; one black lace sleeve with buckled bands, one mechanical gauntlet. Footwear: Black chunky platform lace-up boots. Accessories: Black flat cap with a purple band, gear goggles with glowing purple lenses, studded choker with a purple heart pendant, silver chains, mechanical glove with purple lightning. Hairstyle: Very long loose waves with a swept front, under the cap. Pose: Slight side view, gauntlet raised in front, other hand on the hip.",
-   "img": "images/i1796849188805-7d272345.jpg",
-   "fav": false,
-   "nai": "black leather corset, crop top, lace-up, halter harness, cleavage, bare midriff, black shorts, side skirt, asymmetrical skirt, purple ruffles, o-rings, studded belt, chains, torn thighhigh, single thighhigh, lace arm sleeve, mechanical gauntlet, purple lightning, flat cap, goggles on headwear, glowing lenses, studded choker, heart pendant, platform boots, very long hair, wavy hair, hand on hip, steampunk"
   },
   {
    "id": "i1792780932325",
@@ -3225,12 +3172,188 @@
    "nai": "alternative fashion, grunge, red camisole, babydoll, halter top, frills, black bow, key, cleavage, midriff, black cardigan, off shoulder, black shorts, frilled shorts, leg warmers, grey leg warmers, platform shoes, mary janes, lace choker, dark lips, very long hair, wavy hair, pigeon-toed"
   },
   {
+   "id": "i1791533580551",
+   "cat": "c1791373394177",
+   "desc": "Main color: Brown / white / brass. Outfit: Steampunk Victorian adventurer: white blouse with big puffed sleeves and a black ribbon tie, brown leather underbust corset with brass buckles, a leather belt with pocket watches and pouches, and a brown bustle skirt hitched up in front over a white ruffled petticoat. Fabric / transparency: Cotton, leather, satin, opaque. Cutouts / straps: Garter strap on one thigh. Figure: Very full, large bust; narrow waist; wide hips and thick, soft thighs. Silhouette: Cinched corset with a high-low bustle skirt. Length: Short front, floor-length back. Sleeves: Long puffed sleeves. Footwear: Brown lace-up heeled boots. Accessories: Tiny brown top hat with brass goggles and a feather, black thigh-high stockings with a leather garter. Makeup: Soft blush, coral lips. Hairstyle: Very long drill curls under a mini top hat. Pose: Striding forward, one hand at the hat, other hand lifting the skirt.",
+   "img": "images/i1791533580551-4089a46f.jpg",
+   "fav": false,
+   "nai": "steampunk, white shirt, puffy long sleeves, neck ribbon, underbust, brown corset, buckle, belt, pocket watch, pouch, brown skirt, bustle, high-low skirt, petticoat, frills, black thighhighs, thigh strap, lace-up boots, mini top hat, goggles on headwear, hat feather, drill hair, very long hair, walking"
+  },
+  {
+   "id": "i1791534069555",
+   "cat": "c1791373394177",
+   "desc": "Main color: Rust red / dark grey / brass. Outfit: Steampunk mechanic: fitted dark grey sleeveless turtleneck, rust red baggy overalls pulled down and tied at the waist, a leather tool belt hung with brass wrenches and gears, and one brass mechanical arm gauntlet with copper pipes. Fabric / transparency: Knit, canvas, leather, metal, opaque. Cutouts / straps: Sleeveless. Figure: Very full, large bust; narrow waist; wide hips and thick, soft thighs. Silhouette: Fitted top over very baggy work trousers. Length: Full length. Sleeves: Sleeveless, one mechanical arm. Footwear: Heavy grey work boots. Accessories: Red bandana headband, brass goggles around the neck. Makeup: Grease smudge on the cheek, nude lips. Hairstyle: Messy very long high ponytail with a bandana. Pose: Wiping the forehead with the wrist, other hand on the hip.",
+   "img": "images/i1791534069555-692e1d65.jpg",
+   "fav": false,
+   "nai": "steampunk, mechanic, grey shirt, sleeveless turtleneck, overalls, red pants, clothes around waist, baggy pants, tool belt, wrench, gears, mechanical arm, gauntlet, goggles around neck, bandana, headband, work boots, dirty face, high ponytail, very long hair, hand on hip, wiping forehead"
+  },
+  {
+   "id": "i1791534083063",
+   "cat": "c1791373394177",
+   "desc": "Main color: Black / purple / brass. Outfit: Punk steampunk: black glossy leather halter lace-up corset crop top, black leather shorts with silver chains, an asymmetric black and purple tiered ruffle bustle overskirt on one side, a brass and black mechanical gauntlet on one arm and torn fishnet tights. Fabric / transparency: Glossy leather, tulle, fishnet. Cutouts / straps: Criss-cross halter straps, cleavage, bare midriff. Figure: Very full, large bust; narrow waist; wide hips and thick, soft thighs. Silhouette: Short shorts with a one-sided ruffle train. Length: Shorts with a floor-length side train. Sleeves: Sleeveless, one mechanical gauntlet. Footwear: Black platform combat boots. Accessories: Black military cap with purple-lens brass goggles, spiked choker. Makeup: Smoky liner, dark purple lips. Hairstyle: Very long loose waves under the cap. Pose: Raising the gauntlet with purple sparks, hand on the hip.",
+   "img": "images/i1791534083063-0620bb12.jpg",
+   "fav": false,
+   "nai": "steampunk, punk, black corset, halter neck, criss-cross halter, crop top, cleavage, midriff, leather shorts, chain, asymmetrical skirt, frilled skirt, purple frills, mechanical hand, gauntlet, sparks, fishnet pantyhose, torn pantyhose, platform boots, combat boots, peaked cap, goggles on headwear, spiked choker, purple lips, very long hair, wavy hair, hand on hip"
+  },
+  {
+   "id": "i1791809139956",
+   "cat": "c1791373394177",
+   "desc": "Main color: Cream / brown / black. Outfit: Cozy steampunk: cream high-neck ruffled blouse with huge fluffy feathery puff sleeves, brown leather corset with brass clasps and a pocket watch on a chain, a black layered ruffle mini skirt and cream-and-brown vertical striped thigh-highs. Fabric / transparency: Cotton, faux feather fur, leather, opaque. Cutouts / straps: None. Figure: Very full, large bust; narrow waist; wide hips and thick, soft thighs. Silhouette: Huge puffy sleeves, cinched waist, short flared skirt. Length: Mini. Sleeves: Long, enormous fluffy puffs. Footwear: Brown lace-up ankle boots. Accessories: Cream lace mini hat with a brass gear, pocket watch. Makeup: Soft blush, rose lips. Hairstyle: Half-up bun with very long loose waves. Pose: Hands clasped at the chest, demure stance.",
+   "img": "images/i1791809139956-db809cfc.jpg",
+   "fav": false,
+   "nai": "steampunk, white shirt, high collar, frilled shirt, fur sleeves, puffy sleeves, brown corset, pocket watch, black skirt, frilled skirt, layered skirt, miniskirt, striped thighhighs, vertical stripes, lace-up boots, mini hat, gears, half updo, very long hair, wavy hair, own hands together"
+  },
+  {
+   "id": "i1791810751478",
+   "cat": "c1791373394177",
+   "desc": "Main color: Black / brown / lilac / white. Outfit: Grunge steampunk: black leather sleeveless vest with gold star studs over a lilac iridescent crop top, distressed brown leather shorts with a brass buckle belt, a leather thigh strap with brass gears and fingerless leather gloves. Fabric / transparency: Leather, iridescent mesh, faux fur. Cutouts / straps: Bare midriff, thigh strap. Figure: Very full, large bust; narrow waist; wide hips and thick, soft thighs. Silhouette: Cropped layers over short shorts. Length: Short shorts. Sleeves: Sleeveless. Footwear: Brown chunky boots under fluffy white leg warmers. Accessories: Black newsboy cap with brass goggles, gloves. Makeup: Smudged liner, mauve lips. Hairstyle: Very long messy waves under the cap. Pose: Walking, thumbs hooked into the shorts.",
+   "img": "images/i1791810751478-b00572c4.jpg",
+   "fav": false,
+   "nai": "steampunk, grunge, black vest, leather vest, star print, studs, purple crop top, iridescent, midriff, brown shorts, short shorts, belt, thigh strap, gears, fingerless gloves, fur leg warmers, white leg warmers, boots, cabbie hat, goggles on headwear, very long hair, wavy hair, messy hair, thumbs in pockets, walking"
+  },
+  {
+   "id": "i1796849188805",
+   "cat": "c1791373394177",
+   "desc": "Main color: Burgundy / copper / black. Outfit: Steampunk Victorian lady: burgundy satin off-shoulder gown with puffed sleeves and a copper clockwork corset covered in gears and pipes, with a layered burgundy and black bustle skirt, a high front slit and a long train. Fabric / transparency: Satin, metal corset, opaque. Cutouts / straps: Off-shoulder with cleavage, high leg slit. Figure: Very full, large bust; narrow waist; wide hips and thick, soft thighs. Silhouette: Metal corset with a huge draped bustle skirt. Length: Floor with a train. Sleeves: Puffed off-shoulder sleeves. Footwear: Black pointed heeled ankle boots. Accessories: Black lace fingerless gloves, copper clockwork hair comb. Makeup: Bronze eyeshadow, deep wine lips. Hairstyle: Elegant high updo with curled side strands. Pose: Hand at the collarbone, lifting the skirt to the side.",
+   "img": "images/i1796849188805-b3133d6b.jpg",
+   "fav": false,
+   "nai": "steampunk, burgundy dress, off shoulder, cleavage, puffy short sleeves, metal corset, gears, clockwork, bustle, layered skirt, side slit, long dress, train, black lace gloves, fingerless gloves, ankle boots, hair ornament, updo, dark red lips, skirt hold, hand on own chest"
+  },
+  {
    "id": "i1791533147692",
-   "cat": "c1796903004594",
+   "cat": "c1791373394177",
    "desc": "Main color: Olive green / black / clear. Outfit: Olive green utility jumpsuit with a front zipper and cargo pockets, black clip belt and chest harness strap, black turtleneck underneath, long clear transparent raincoat with lime green trim, black knee pads and black tactical gloves. Fabric / transparency: Cotton twill, clear vinyl raincoat. Cutouts / straps: Harness straps. Figure: Very full, large bust; narrow waist; wide hips and thick, soft thighs. Silhouette: Fitted jumpsuit under a long open coat. Length: Full length. Sleeves: Long. Footwear: Brown lace-up hiking boots. Accessories: Green hair clip, gloves, knee pads. Makeup: Natural blush, nude pink lips. Hairstyle: Very long wavy high ponytail with a green clip. Pose: Wide stance, hand on the belt, other hand waving.",
    "img": "images/i1791533147692-aa1adaa2.jpg",
    "fav": false,
    "nai": "jumpsuit, green jumpsuit, utility, cargo pockets, zipper, harness, belt, black turtleneck, raincoat, see-through coat, transparent, knee pads, black gloves, brown boots, lace-up boots, hairclip, high ponytail, very long hair, wavy hair, waving, hand on hip, techwear"
+  },
+  {
+   "id": "i1796922537396",
+   "cat": "c1791373394177",
+   "desc": "Main color: Champagne gold / blush rose. Outfit: Fairy queen: sheer champagne gold gown with a plunging neckline edged in gold leaf and vine embroidery, long flowing cape sleeves, a skirt with a high slit and a petal-strewn train, and large translucent golden fairy wings. Fabric / transparency: Sheer shimmering chiffon over a satin slip. Cutouts / straps: Deep plunge to the waist, high leg slit. Figure: Very full, large bust; narrow waist; wide hips and thick, soft thighs. Silhouette: Fitted column with a long sweeping train. Length: Floor with a train. Sleeves: Long sheer cape sleeves. Footwear: Barefoot with gold vine anklets. Accessories: Tall crown of golden branches and peach roses, gold arm cuffs, fairy wings. Makeup: Golden shimmer eyeshadow, soft peach lips. Hairstyle: Very long loose waves with a branch-and-rose crown. Pose: Regal stance, arms open with palms up.",
+   "img": "images/i1796922537396-211bd2de.jpg",
+   "fav": false,
+   "nai": "fairy, fairy queen, fairy wings, gold wings, gold dress, sheer dress, plunging neckline, cleavage, gold leaf, embroidery, side slit, long dress, train, cape sleeves, flower crown, branch crown, roses, armlet, barefoot, anklet, petals, very long hair, wavy hair, open hands, standing"
+  },
+  {
+   "id": "i1796922537397",
+   "cat": "c1791373394177",
+   "desc": "Main color: Black / blood red / silver. Outfit: Dark queen: black velvet gown with a deep V plunging neckline, a huge spiked lace standing collar, long sheer black bell sleeves, a silver chain belt with red gems and a blood red lined skirt with a high slit and train. Fabric / transparency: Velvet, sheer chiffon sleeves, lace collar. Cutouts / straps: Deep plunge, high leg slit. Figure: Very full, large bust; narrow waist; wide hips and thick, soft thighs. Silhouette: Body-hugging gown with a sweeping lined train. Length: Floor with a train. Sleeves: Long sheer bell sleeves. Footwear: Black pointed heels. Accessories: Tall black spiked obsidian crown with red gems, black claw rings. Makeup: Black winged liner, dark blood red lips. Hairstyle: Very long sleek straight hair, center part. Pose: Imperious, one clawed hand raised.",
+   "img": "images/i1796922537397-70e3cb64.jpg",
+   "fav": false,
+   "nai": "evil queen, black dress, velvet, plunging neckline, cleavage, high collar, lace collar, spikes, sheer sleeves, wide sleeves, chain belt, red gems, side slit, long dress, train, red lining, crown, spiked crown, claw ring, black heels, dark red lips, straight hair, very long hair, hand up"
+  },
+  {
+   "id": "i1796922537398",
+   "cat": "c1791373394177",
+   "desc": "Main color: Pink / green / white. Outfit: Flower fairy: mini dress of layered pink rose petals with rose cups at the bust and a green leaf corset, translucent pink-green fairy wings and green vine ribbons wrapped up the calves. Fabric / transparency: Petal-like satin, opaque. Cutouts / straps: Strapless with cleavage. Figure: Very full, large bust; narrow waist; wide hips and thick, soft thighs. Silhouette: Fitted petal bodice with a puffed petal skirt. Length: Mini. Sleeves: Strapless. Footwear: Green ballet slippers with vine lacing. Accessories: Daisy flower crown, fairy wings. Makeup: Glitter freckles, glossy pink lips. Hairstyle: Two space buns with long loose strands. Pose: On tiptoe on one foot, other leg kicked back, hands by the cheek.",
+   "img": "images/i1796922537398-e5c784bc.jpg",
+   "fav": false,
+   "nai": "fairy, flower fairy, fairy wings, pink wings, rose, petal dress, pink dress, strapless, cleavage, leaf corset, vines, miniskirt, ballet slippers, cross-laced legwear, daisy, flower crown, double bun, glitter, freckles, very long hair, standing on one leg, leg up, hands on own cheeks"
+  },
+  {
+   "id": "i1796922537399",
+   "cat": "c1791373394177",
+   "desc": "Main color: Dusty mauve / beige / cream. Outfit: Night moth fairy: dusty mauve sheer slip dress to the ankle with a fluffy feathered hem, a cream fur stole and large soft beige moth wings with eye-spot patterns. Fabric / transparency: Semi-sheer satin slip, faux fur. Cutouts / straps: Thin straps, low back, cleavage. Figure: Very full, large bust; narrow waist; wide hips and thick, soft thighs. Silhouette: Clinging slip with a furry hem. Length: Ankle. Sleeves: Sleeveless with a fur stole. Footwear: Barefoot with pearl anklets. Accessories: Feathery moth antenna headpiece with pearls, pearl body chain, moth wings. Makeup: Dusty mauve eyeshadow, mauve lips. Hairstyle: Very long loose waves. Pose: Three-quarter back view looking over the shoulder, finger at the chin.",
+   "img": "images/i1796922537399-f7e65ecd.jpg",
+   "fav": false,
+   "nai": "moth girl, moth wings, insect wings, antennae, feather headpiece, slip dress, mauve dress, see-through, spaghetti strap, cleavage, fur stole, fur trim, pearl, body chain, barefoot, anklet, looking back, from side, very long hair, wavy hair, finger to chin"
+  },
+  {
+   "id": "i1796922537400",
+   "cat": "c1791373394177",
+   "desc": "Main color: Moss green / brown / cream. Outfit: Forest elf ranger: moss green hooded short cape with leaf-cut edges, brown leather laced corset over a cream linen blouse, a long forest green split tunic skirt over brown leather leggings and leather bracers with leaf engravings. Fabric / transparency: Linen, leather, wool, opaque. Cutouts / straps: Low blouse neckline with cleavage. Figure: Very full, large bust; narrow waist; wide hips and thick, soft thighs. Silhouette: Corseted top with a long split skirt over leggings. Length: Calf-length skirt, full-length leggings. Sleeves: Long puffed sleeves with bracers. Footwear: Tall brown suede boots. Accessories: Pointed elf ears, autumn leaf hair pin. Makeup: Earthy brown liner, natural rose lips. Hairstyle: Side braid with beads and leaves among very long loose hair. Pose: Walking light-footed, one hand touching the ear.",
+   "img": "images/i1796922537400-1fa75bba.jpg",
+   "fav": false,
+   "nai": "elf, pointy ears, ranger, hooded capelet, green cape, leaf trim, brown corset, lace-up, white shirt, puffy sleeves, cleavage, green skirt, side slit, brown leggings, bracer, knee boots, brown boots, leaf hair ornament, side braid, very long hair, hand to ear, walking"
+  },
+  {
+   "id": "i1796922537401",
+   "cat": "c1791373394177",
+   "desc": "Main color: Ivory / pale mint / silver. Outfit: High elf noble: ivory silk gown with a deep V neckline and a silver pendant, silver filigree leaf belt, a high slit, and a sheer pale mint overdress with long angel sleeves trailing to the floor. Fabric / transparency: Glossy silk, sheer chiffon overlay. Cutouts / straps: Deep plunge, high leg slit. Figure: Very full, large bust; narrow waist; wide hips and thick, soft thighs. Silhouette: Fitted gown with sweeping sheer sleeves and train. Length: Floor with a train. Sleeves: Long angel sleeves to the floor. Footwear: Silver leaf sandals. Accessories: Silver leaf circlet with a moonstone, long elf ears, silver pendant. Makeup: Silver shimmer eyeshadow, pale pink lips. Hairstyle: Very long sleek straight hair. Pose: Holding the sleeve edges out, calm gaze.",
+   "img": "images/i1796922537401-d6c4550c.jpg",
+   "fav": false,
+   "nai": "elf, pointy ears, high elf, white dress, silk, plunging neckline, cleavage, pendant, silver belt, side slit, sheer overdress, green overdress, wide sleeves, long sleeves, long dress, train, circlet, silver sandals, straight hair, very long hair, sleeve grab"
+  },
+  {
+   "id": "i1796922537402",
+   "cat": "c1791373394177",
+   "desc": "Main color: Black / purple / silver. Outfit: Classic witch: black glossy corset dress with a sweetheart neckline, long black skirt with a high slit and a ragged hem, sheer black bell sleeves and a hooded black cloak with a purple lining. Fabric / transparency: Satin, sheer chiffon, opaque cloak. Cutouts / straps: Sweetheart neckline with cleavage, high leg slit. Figure: Very full, large bust; narrow waist; wide hips and thick, soft thighs. Silhouette: Cinched corset with a long ragged skirt and cloak. Length: Floor. Sleeves: Sheer bell sleeves. Footwear: Black lace-up heeled boots. Accessories: Huge black pointed witch hat with a purple ribbon and dangling silver moon charms, crystal pendant necklaces, silver rings. Makeup: Smoky plum eyeshadow, deep plum lips. Hairstyle: Very long voluminous curls under the hat. Pose: Tilting the hat brim, hand on the hip, leg through the slit.",
+   "img": "images/i1796922537402-3ccef447.jpg",
+   "fav": false,
+   "nai": "witch, witch hat, crescent, black dress, corset, sweetheart neckline, cleavage, sheer sleeves, wide sleeves, side slit, torn clothes, long dress, black cloak, purple lining, necklace, crystal, ring, lace-up boots, purple lips, very long hair, curly hair, hand on headwear, hand on hip"
+  },
+  {
+   "id": "i1796922537403",
+   "cat": "c1791373394177",
+   "desc": "Main color: Lavender / black / white. Outfit: Cute witch: lavender puffy-sleeve mini dress with a black corset bodice, a white sailor collar and a ribbon bow, a frilly star-print skirt over a cream petticoat, and white thigh-highs with star prints and bows. Fabric / transparency: Cotton and tulle, opaque. Cutouts / straps: None. Figure: Very full, large bust; narrow waist; wide hips and thick, soft thighs. Silhouette: Puffy sleeves and a fluffy short skirt. Length: Mini. Sleeves: Long puffed sleeves. Footwear: Lavender platform mary janes. Accessories: Small lavender witch hat with a gold star brooch, star earrings. Makeup: Star glitter under the eyes, glossy cherry lips. Hairstyle: Low twin tails with lavender ribbons and bangs. Pose: Knees together, hands making a heart at the chest.",
+   "img": "images/i1796922537403-fa5fefe9.jpg",
+   "fav": false,
+   "nai": "witch, mini witch hat, purple headwear, star brooch, purple dress, sailor collar, bow, puffy long sleeves, black corset, star print, frilled skirt, petticoat, white thighhighs, star print legwear, leg ribbon, platform shoes, mary janes, star earrings, glitter, low twintails, hair ribbon, bangs, very long hair, heart hands"
+  },
+  {
+   "id": "i1796922537404",
+   "cat": "c1791373394177",
+   "desc": "Main color: Crimson / black / gold. Outfit: Battle mage: crimson and black wrap battle robe with long sleeves and a long split front panel, a gold engraved pauldron on one shoulder, a black corset with glowing orange runes, black fitted leggings and gold arm bracers. Fabric / transparency: Heavy cotton, leather, metal, opaque. Cutouts / straps: None. Figure: Very full, large bust; narrow waist; wide hips and thick, soft thighs. Silhouette: Fitted robe over leggings with long tabard panels. Length: Ankle panels, full-length leggings. Sleeves: Long puffed sleeves with bracers. Footwear: Black armored knee-high boots. Accessories: Gold pauldron, gold hair cuff, fire magic in hand. Makeup: Dark red winged liner, red-brown lips. Hairstyle: High braided very long ponytail with a gold cuff. Pose: Wide casting stance, palm thrust forward with swirling fire.",
+   "img": "images/i1796922537404-5807b784.jpg",
+   "fav": false,
+   "nai": "battle mage, mage, red robe, black robe, pauldron, gold armor, black corset, glowing runes, tabard, black leggings, bracer, knee boots, armored boots, fire, magic, outstretched hand, hand on hip, braided ponytail, very long hair, fighting stance, legs apart"
+  },
+  {
+   "id": "i1796922537405",
+   "cat": "c1791373394177",
+   "desc": "Main color: Midnight navy / gold. Outfit: Celestial star mage: midnight navy strapless gown with a high gold collar and crescent clasp, a gold chain belt, a high slit and a sheer star-spangled navy cape and wide sleeves trimmed with gold stars. Fabric / transparency: Satin with sheer chiffon overlay. Cutouts / straps: Cleavage, high leg slit. Figure: Very full, large bust; narrow waist; wide hips and thick, soft thighs. Silhouette: Fitted gown with a flowing sheer overlay. Length: Floor with a train. Sleeves: Wide sheer flowing sleeves. Footwear: Gold star sandals. Accessories: Gold crescent moon and star hair ornaments, floating constellation magic. Makeup: Gold star dots on the cheekbones, gold glitter liner, soft nude lips. Hairstyle: Very long loose waves with a crescent ornament. Pose: Both hands raised above the head, looking up at glowing constellations.",
+   "img": "images/i1796922537405-0d294bf0.jpg",
+   "fav": false,
+   "nai": "mage, star mage, celestial, blue dress, navy dress, gold collar, crescent, star, constellation, chain belt, side slit, sheer cape, wide sleeves, long dress, train, gold sandals, hair ornament, facial mark, glitter, very long hair, wavy hair, arms up, looking up, magic"
+  },
+  {
+   "id": "i1796922537406",
+   "cat": "c1791373394177",
+   "desc": "Main color: White / black / neon pink / cyan. Outfit: Cyberpunk: oversized cropped glossy white puffer jacket with neon pink LED strips, black glossy high-neck techwear bodysuit with harness straps, a holographic transparent pleated mini skirt over black shorts and a glowing circuit tattoo on one thigh. Fabric / transparency: Glossy nylon, latex, clear holographic vinyl. Cutouts / straps: Harness straps. Figure: Very full, large bust; narrow waist; wide hips and thick, soft thighs. Silhouette: Puffy cropped jacket over a tiny flared skirt. Length: Mini. Sleeves: Long puffy sleeves. Footwear: White chunky platform sneakers with neon soles. Accessories: Neon cyan hair cuff, glowing ear implant. Makeup: Neon pink graphic eyeliner, glossy lilac lips. Hairstyle: Very long high ponytail with blunt bangs. Pose: Hand in the jacket, other hand at the ear implant, hip popped.",
+   "img": "images/i1796922537406-c7a6c5fc.jpg",
+   "fav": false,
+   "nai": "cyberpunk, white jacket, puffer jacket, cropped jacket, led, black bodysuit, latex, harness, holographic, transparent skirt, pleated skirt, miniskirt, black shorts, circuit tattoo, thigh tattoo, platform sneakers, white footwear, cyborg, ear implant, neon eyeliner, high ponytail, bangs, very long hair, hand to ear"
+  },
+  {
+   "id": "i1796922537407",
+   "cat": "c1791373394177",
+   "desc": "Main color: White / pastel orange / grey. Outfit: Sci-fi space pilot: fitted white and pastel orange flight suit with grey armored panels, mission patches, a mock-neck collar ring, a utility belt with capsules and white padded gloves. Fabric / transparency: Padded technical fabric with armor plates, opaque. Cutouts / straps: None. Figure: Very full, large bust; narrow waist; wide hips and thick, soft thighs. Silhouette: Body-hugging jumpsuit. Length: Full length. Sleeves: Long. Footwear: White and orange magnetic space boots. Accessories: Small headset with a mic, gloves, patches. Makeup: Clean soft makeup, peachy lips. Hairstyle: Very long low ponytail with a tech band. Pose: Salute with one hand, feet together.",
+   "img": "images/i1796922537407-92e6d79a.jpg",
+   "fav": false,
+   "nai": "space suit, pilot suit, bodysuit, white bodysuit, orange trim, armor, patch, utility belt, white gloves, space boots, white boots, headset, low ponytail, very long hair, salute, standing, science fiction"
+  },
+  {
+   "id": "i1796922537408",
+   "cat": "c1791373394177",
+   "desc": "Main color: Pearl white / pink / silver. Outfit: Android gynoid: glossy pearl white bodysuit with segmented armor plates, transparent panels showing soft pink glowing circuits at the waist and thighs, mechanical joints at the shoulders, elbows and knees and a white choker with a glowing pink core. Fabric / transparency: Glossy synthetic plating, transparent panels. Cutouts / straps: None. Figure: Very full, large bust; narrow waist; wide hips and thick, soft thighs. Silhouette: Sleek full-body plating. Length: Full length. Sleeves: Long mechanical arms. Footwear: White armored heeled boots. Accessories: White ear pieces, glowing core choker. Makeup: Silver seam lines on the face, glossy pale pink lips. Hairstyle: Very long sleek straight hair with blunt bangs. Pose: Doll-like stance, arms slightly away from the body, feet together.",
+   "img": "images/i1796922537408-c9590d0f.jpg",
+   "fav": false,
+   "nai": "android, robot girl, gynoid, mechanical parts, robot joints, white bodysuit, armor, glowing, circuit, pink light, choker, mechanical arms, white boots, high heel boots, headphones, bangs, straight hair, very long hair, standing, arms at sides, science fiction"
+  },
+  {
+   "id": "i1796922537409",
+   "cat": "c1791373394177",
+   "desc": "Main color: Khaki / olive / white / red. Outfit: Archaeologist explorer: khaki short-sleeve safari shirt tied at the waist over a white tank top, high-waisted olive cargo shorts, a brown leather utility belt with pouches and a red neckerchief. Fabric / transparency: Cotton twill and leather, opaque. Cutouts / straps: Bare midriff, cleavage. Figure: Very full, large bust; narrow waist; wide hips and thick, soft thighs. Silhouette: Tied shirt over short shorts. Length: Short shorts. Sleeves: Short rolled sleeves. Footwear: Brown leather lace-up hiking boots with rolled cream socks. Accessories: Khaki explorer hat, brass compass pendant, neckerchief. Makeup: Sun-kissed blush, natural tinted lips. Hairstyle: Very long loose hair under the explorer hat. Pose: Shading the eyes with one hand, other hand on the belt.",
+   "img": "images/i1796922537409-50e7083b.jpg",
+   "fav": false,
+   "nai": "explorer, archaeologist, safari, khaki shirt, tied shirt, short sleeves, white tank top, cleavage, midriff, green shorts, cargo shorts, belt, pouch, neckerchief, red neckerchief, compass, pendant, bucket hat, sun hat, socks, hiking boots, lace-up boots, very long hair, shading eyes, hand on hip"
+  },
+  {
+   "id": "i1796922537410",
+   "cat": "c1791370419407",
+   "desc": "Main color: Camel / black. Outfit: Detective look: long double-breasted camel trench coat worn open, a black ribbed turtleneck sweater, high-waisted black tailored trousers with a pressed crease and black leather gloves. Fabric / transparency: Gabardine, knit, wool suiting, opaque. Cutouts / straps: None. Figure: Very full, large bust; narrow waist; wide hips and thick, soft thighs. Silhouette: Long open coat over a sleek fitted base. Length: Full-length trousers, calf-length coat. Sleeves: Long. Footwear: Black pointed ankle boots. Accessories: Thin gold watch, leather gloves. Makeup: Soft brown smoky eye, classic red lips. Hairstyle: Very long soft waves with a deep side part. Pose: Turning up the coat collar with one hand, other hand in the pocket, mid-stride.",
+   "img": "images/i1796922537410-8b7909fb.jpg",
+   "fav": false,
+   "nai": "detective, trench coat, brown coat, long coat, open coat, black sweater, turtleneck, ribbed sweater, black pants, high-waist pants, black gloves, ankle boots, watch, red lips, side part, very long hair, wavy hair, hand in pocket, adjusting collar, walking"
+  },
+  {
+   "id": "i1796922537411",
+   "cat": "c1791370419407",
+   "desc": "Main color: Charcoal grey / white / black. Outfit: Criminal profiler look: fitted charcoal blazer, crisp white button-up shirt tucked in, a charcoal high-waisted pencil skirt to the knee, a black belt with a clipped ID badge and a lanyard badge. Fabric / transparency: Wool suiting and cotton, sheer nude tights. Cutouts / straps: None. Figure: Very full, large bust; narrow waist; wide hips and thick, soft thighs. Silhouette: Sharp tailored blazer and pencil skirt. Length: Knee. Sleeves: Long. Footwear: Black pointed pumps. Accessories: Thin black rectangular glasses, ID badges. Makeup: Clean neutral makeup, muted rose lips. Hairstyle: Very long sleek low ponytail. Pose: Thinking, one arm across the waist, fingers at the chin.",
+   "img": "images/i1796922537411-552e5191.jpg",
+   "fav": false,
+   "nai": "office lady, grey jacket, blazer, white shirt, collared shirt, grey skirt, pencil skirt, belt, id card, lanyard, glasses, pantyhose, black heels, pumps, low ponytail, very long hair, hand on own chin, thinking, standing"
   }
  ]
 }
