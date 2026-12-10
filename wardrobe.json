@@ -218,9 +218,10 @@
   {
    "id": "i1791305114316",
    "cat": "c1791305909846",
-   "desc": "Main color: Cream / light grey / white. Outfit: Oversized cream cable-knit sweater worn off one shoulder, with baggy light grey wide-leg sweatpants and a white drawstring waist. Silhouette: Loose, cozy and relaxed with an exposed shoulder. Length: Sweater reaches the hips, full-length pants pooling at the feet. Sleeves: Very long sweater sleeves covering the hands, arms folded in front of the chest. Footwear: White chunky sneakers. Accessories: White canvas tote bag with a teddy bear charm with a green bow. Hairstyle: Long loose wavy hair, swept to one side, center part.",
-   "img": "images/i1791305114316-148f529c.jpg",
-   "fav": false
+   "desc": "Main color: Cream / light grey / white. Outfit: Cozy winter home look: an oversized cream cable-knit off-shoulder sweater, cropped to show a sliver of waist, with baggy light grey drawstring sweatpants. Fabric / transparency: Chunky opaque wool knit, soft fleece. Cutouts / straps: Wide off-shoulder neckline, bare shoulders, sliver of midriff. Figure: Very full, large bust; narrow waist; wide hips and thick, soft thighs. Silhouette: Slouchy and relaxed. Length: Full-length pants pooling at the feet. Sleeves: Long knit sleeves. Footwear: Fluffy cream socks peeking out and white chunky sneakers. Accessories: Pearl stud earrings. Hairstyle: Very long loose wavy curls, center part. Pose: Arms crossed hugging herself, walking forward slowly.",
+   "img": "images/i1791305114316-580ad88a.jpg",
+   "fav": false,
+   "nai": "cream sweater, cable knit, off-shoulder sweater, bare shoulders, midriff, grey sweatpants, drawstring, baggy pants, fluffy socks, white sneakers, pearl earrings, very long hair, wavy hair, center part, crossed arms, cozy"
   },
   {
    "id": "i1791305804100",
@@ -257,16 +258,18 @@
   {
    "id": "i1791305922675",
    "cat": "c1791305909846",
-   "desc": "Main color: Ivory / cream / pale pink. Outfit: Fluffy cream sherpa jacket with puffy sleeves, worn over a cream cable-knit sweater mini dress and a pink plaid fringe scarf. Silhouette: Soft, rounded and cozy with a short fitted knit dress. Length: Mini dress, bare thighs. Sleeves: Very puffy fluffy sleeves, one hand raised near the scarf. Footwear: Cream platform lace-up boots with pom-poms, worn with cream knit leg warmers with pom-pom ties. Accessories: White fluffy beret with a small bow, pink shoulder bag with pom-pom and small character keychain charms. Hairstyle: Long loose wavy hair worn under the beret, with soft face-framing strands.",
-   "img": "images/i1791305922675-e60d06a8.jpg",
-   "fav": false
+   "desc": "Main color: Cream / pink plaid. Outfit: Fluffy cream sherpa teddy jacket with huge fuzzy sleeves worn open over a fitted cream cable-knit sweater mini dress, with a big pink plaid fringed scarf. Fabric / transparency: Plush faux shearling, chunky knit. Cutouts / straps: None. Figure: Very full, large bust; narrow waist; wide hips and thick, soft thighs. Silhouette: Puffy fluffy top over a fitted short knit dress. Length: Upper thigh. Sleeves: Long puffy shearling sleeves. Footwear: Cream chunky knit leg warmers with pompom ties over cream lace-up platform boots. Accessories: Cream knit beanie, pink plaid scarf. Hairstyle: Very long loose waves under a beanie. Pose: Walking forward, one hand pulling the scarf up to the chin.",
+   "img": "images/i1791305922675-0b954747.jpg",
+   "fav": false,
+   "nai": "sherpa jacket, fur jacket, cream jacket, open jacket, cable-knit dress, sweater dress, cream dress, short dress, plaid scarf, pink scarf, fringe, leg warmers, pompom, platform boots, beanie, very long hair, wavy hair, walking, hand on scarf, winter"
   },
   {
    "id": "i1791305970944",
    "cat": "c1791305909846",
-   "desc": "Main color: Ivory / cream / off-white. Outfit: Fluffy sherpa-style oversized jacket with puffed sleeves over a cream cable-knit sweater mini dress, worn with dark opaque tights. Silhouette: Soft, rounded and cozy, with voluminous sleeves and a fitted knit dress underneath. Length: Mini knit dress, tights to the boots. Sleeves: Long, puffed fluffy sleeves ending in white fuzzy mittens. Footwear: Brown leather buckle boots with chunky platform heels and white fur trim at the cuffs. Accessories: Chunky knit fringed scarf, white beret, white fluffy mittens. Hairstyle: Extremely long loose wavy hair worn down under the beret, falling in long soft waves.",
-   "img": "images/i1791305970944-7dec864a.jpg",
-   "fav": false
+   "desc": "Main color: Camel / cream / brown. Outfit: Elegant winter look: long camel wrap coat with a huge cream faux fur shawl collar and fur cuffs, belted at the waist, worn over a fitted cream ribbed turtleneck knit midi dress. Fabric / transparency: Smooth wool coat, faux fur, opaque ribbed knit. Cutouts / straps: None. Figure: Very full, large bust; narrow waist; wide hips and thick, soft thighs. Silhouette: Long open coat over a body-hugging knit dress. Length: Coat and dress below the knee. Sleeves: Long coat sleeves with fur cuffs. Footwear: Brown glossy leather knee-high heeled boots. Accessories: Cream faux fur hat, gold hoop earrings. Hairstyle: Very long loose waves with a side part. Pose: Standing straight, both hands in the coat pockets.",
+   "img": "images/i1791305970944-bb3394a3.jpg",
+   "fav": false,
+   "nai": "camel coat, long coat, fur collar, fur trim, belt, white turtleneck, ribbed dress, sweater dress, midi dress, brown boots, knee boots, high heels, fur hat, hoop earrings, very long hair, wavy hair, side part, hands in pockets, elegant, winter"
   },
   {
    "id": "i1791305996156",
@@ -279,30 +282,34 @@
   {
    "id": "i1791369475354",
    "cat": "c1791305909846",
-   "desc": "Main color: Cream / ivory / pale blue / white. Outfit: Short fluffy cream faux-fur bolero jacket worn open over a fitted cream ribbed turtleneck sweater, paired with light blue baggy wide-leg jeans with a low-rise waistband, a white waistband and a front button. Figure: Full, rounded bust that the fitted ribbed knit clearly shows; narrow, defined waist visible between the sweater hem and the jeans; soft hourglass shape; slim shoulders and thin arms under the fur sleeves; hips and legs are hidden by the loose jeans. Silhouette: Fitted, snug top against loose, voluminous bottom, with an oversized fluffy bolero adding volume on the arms. Length: Bolero ends at the ribcage, sweater ends at the waist, jeans full-length, hems pooling over the shoes. Sleeves: Long, wide, very fluffy fur sleeves, cuffs reaching the knuckles. Footwear: White chunky platform sneakers. Accessories: White ribbed knit beanie, cream leather shoulder bag with a thin belt strap, small white bunny plush charm hanging from the strap. Hairstyle: Long loose wavy hair falling past the knees, soft curls at the ends, center part, worn under the beanie.",
-   "img": "images/i1791369475354-19d035ca.jpg",
-   "fav": false
+   "desc": "Main color: Cream / light blue / white. Outfit: Short fluffy cream faux fur cropped jacket worn open over a cropped cream ribbed turtleneck sweater, with baggy light blue wide-leg jeans and a white belt. Fabric / transparency: Shaggy faux fur, ribbed knit, washed denim. Cutouts / straps: Bare midriff. Figure: Very full, large bust; narrow waist; wide hips and thick, soft thighs. Silhouette: Fluffy cropped top with wide baggy jeans. Length: Full-length jeans. Sleeves: Long fluffy sleeves. Footwear: White chunky sneakers. Accessories: Cream chunky knit beanie, small silver earrings. Hairstyle: Very long loose waves under a beanie. Pose: One hand at the beanie, the other in the jeans pocket.",
+   "img": "images/i1791369475354-140ca8c9.jpg",
+   "fav": false,
+   "nai": "fur jacket, cropped jacket, cream jacket, white turtleneck, cropped sweater, ribbed sweater, midriff, light blue jeans, wide-leg jeans, baggy jeans, white belt, white sneakers, beanie, very long hair, wavy hair, hand on headwear, hand in pocket, winter"
   },
   {
    "id": "i1791369498207",
    "cat": "c1791305909846",
-   "desc": "Main color: Dark brown / black / charcoal grey. Outfit: Knee-length dark brown fitted coat with a wide belt cinched at the waist, large front toggle clasps, patch pockets and grey faux-fur cuffs, worn over a long layered sheer skirt with black lace trim along each tier, and a chunky grey knit scarf with fringe ends worn up to the chin. Figure: Full, high bust, clearly rounded under the buttoned coat; the belt marks a very narrow waist, which gives a strong hourglass shape; slim arms; the long skirt hides the legs completely. Silhouette: Fitted waist coat flaring slightly at the hips over a voluminous, tiered maxi skirt that widens toward the hem. Length: Coat to the knees, tiered lace skirt reaching the ankles. Sleeves: Long fitted sleeves with fluffy grey fur cuffs, black gloves. Footwear: Black chunky platform lace-up combat boots with buckle details. Accessories: Black fur ushanka hat with a silver and blue gem brooch, black leather satchel with two buckle straps worn crossbody, black gloves, chunky grey fringe scarf. Hairstyle: Long loose wavy hair, falling past the knees, center part, worn down under the hat.",
-   "img": "images/i1791369498207-189715b0.jpg",
-   "fav": false
+   "desc": "Main color: Chocolate brown / black / charcoal. Outfit: Knee-length fitted chocolate brown coat with a wide belt, black frog toggle clasps and grey faux fur cuffs, over a long tiered black lace skirt with an opaque lining, with a chunky charcoal knit fringe scarf wrapped up to the chin. Fabric / transparency: Smooth wool coat, layered lace over lining, chunky knit. Cutouts / straps: None. Figure: Very full, large bust; narrow waist; wide hips and thick, soft thighs. Silhouette: Cinched coat flaring into a long ruffled lace skirt. Length: Skirt to the ankle. Sleeves: Long coat sleeves with fur cuffs. Footwear: Black lace-up heeled ankle boots. Accessories: Black shaggy fur hat, black leather gloves. Hairstyle: Very long loose waves under a fur hat. Pose: Standing, both gloved hands tucked into the scarf at the chin.",
+   "img": "images/i1791369498207-98818b81.jpg",
+   "fav": false,
+   "nai": "brown coat, belted coat, toggles, fur cuffs, black lace skirt, tiered skirt, long skirt, grey scarf, fringe, scarf over mouth, fur hat, black gloves, lace-up boots, ankle boots, very long hair, wavy hair, hands on scarf, winter"
   },
   {
    "id": "i1791369518000",
    "cat": "c1791305909846",
-   "desc": "Main color: White / cream / dusty rose / pale grey. Outfit: Short oversized white puffer jacket with a high collar, ribbon bows and adjustable straps at the sides, unzipped over a fitted cream ribbed knit sweater, with white baggy wide-leg cargo pants with large flap pockets on the thighs and a thick dusty rose knit scarf with tassels worn over the chin. Figure: Full, round bust that stands out under the fitted ribbed sweater; the puffer jacket hides the waist and hips; thin arms in the puffy sleeves; legs hidden by the loose cargo pants; a soft, petite hourglass in the visible area. Silhouette: Boxy, rounded oversized jacket over a fitted base, loose straight wide pants. Length: Puffer ends at the hips, sweater at the waist, cargo pants full-length, hems covering the tops of the shoes. Sleeves: Long, very puffy quilted sleeves with ribbed cuffs, hands near the collar. Footwear: White chunky lace-up sneakers. Accessories: White faux-fur-trimmed hood worn up over the head, dusty rose knit tassel scarf, white backpack with ribbon bows on the straps. Hairstyle: Long wavy hair, mostly hidden under the hood, with soft curled strands framing the face and the rest falling over the shoulders and back.",
-   "img": "images/i1791369518000-f4784159.jpg",
-   "fav": false
+   "desc": "Main color: White / cream / dusty rose. Outfit: Short glossy white puffer jacket with a fur-trimmed hood up and dusty rose ribbon bows tied on the sleeves, over a fitted cream ribbed sweater, with white baggy cargo pants and a chunky dusty rose fringed scarf. Fabric / transparency: Shiny padded nylon, faux fur, ribbed knit, cotton twill. Cutouts / straps: None. Figure: Very full, large bust; narrow waist; wide hips and thick, soft thighs. Silhouette: Puffy cropped jacket over wide cargo pants. Length: Full length. Sleeves: Long puffy sleeves with bows. Footwear: White fluffy snow boots. Accessories: Dusty rose knit scarf. Hairstyle: Very long loose waves under the hood. Pose: Hopping on one foot with the other kicked up, hands at the hood, laughing.",
+   "img": "images/i1791369518000-4329c6fb.jpg",
+   "fav": false,
+   "nai": "white puffer jacket, fur-trimmed hood, hood up, sleeve bows, pink ribbon, cream sweater, ribbed sweater, white cargo pants, baggy pants, pink scarf, fringe, snow boots, fur boots, very long hair, wavy hair, standing on one leg, leg up, hands on hood, laughing, winter"
   },
   {
    "id": "i1791369543613",
    "cat": "c1791305909846",
-   "desc": "Main color: Cream / ivory / pink / brown. Outfit: Cream cable-knit sleeveless mini sweater dress with a scoop neckline and a tiered ruffled hem, worn under an open oversized cream puffer jacket, with a pink plaid fringe scarf worn around the neck. Figure: Very full, rounded bust that the fitted cable-knit shows clearly; narrow waist; wide hips and soft, thick thighs fully visible between the dress hem and the leg warmers; slim shoulders and thin arms; a soft, curvy hourglass shape. Silhouette: Fitted, snug knit dress with a ruffled flared hem, wide puffy jacket opening around it. Length: Mini dress ending at the upper thigh, bare thighs, knee-high leg warmers. Sleeves: Very puffy quilted jacket sleeves, wide and rounded with gathered cuffs, hands hidden. Footwear: Cream platform shoes with a rounded toe, worn with cream ribbed knit leg warmers fastened with two tan buckle straps at the calf. Accessories: Pink plaid fringe scarf, brown leather satchel with a buckle strap and a teddy bear charm. Hairstyle: Long loose wavy hair falling past the knees, center part, soft curled strands in front of the shoulders.",
-   "img": "images/i1791369543613-fdb92ca6.jpg",
-   "fav": false
+   "desc": "Main color: Red tartan / white / black. Outfit: Holiday look: red tartan wool cape coat trimmed with thick white faux fur at the collar, edges and hem, over a fitted black ribbed turtleneck knit mini dress. Fabric / transparency: Wool tartan, faux fur, opaque knit, opaque tights. Cutouts / straps: None. Figure: Very full, large bust; narrow waist; wide hips and thick, soft thighs. Silhouette: Wide flowing cape over a body-hugging mini dress. Length: Dress to the upper thigh, cape to the knee. Sleeves: Cape with arm openings, long dress sleeves. Footwear: Black opaque tights, black glossy knee-high pointed boots. Accessories: Red beret, red leather gloves, gold bow earrings, red lips. Hairstyle: Very long loose curls with a red beret. Pose: Holding the cape edges open wide like a curtsy.",
+   "img": "images/i1791369543613-fb126564.jpg",
+   "fav": false,
+   "nai": "red cape, tartan, plaid cape, fur trim, black dress, turtleneck dress, sweater dress, short dress, black pantyhose, knee boots, black boots, red beret, red gloves, bow earrings, red lips, very long hair, curly hair, cape lift, christmas, winter"
   },
   {
    "id": "i1791369812603",
@@ -932,16 +939,18 @@
   {
    "id": "i1791533192453",
    "cat": "c1791305909846",
-   "desc": "Main color: White / green / pink / brown. Outfit: Oversized white hooded jacket with green lining, black-and-white round patches and zipper pulls, over a white ribbed turtleneck sweater, olive cuffed shorts, and black tights. Fabric / transparency: Smooth technical nylon jacket, thick ribbed knit sweater, cotton shorts, opaque matte tights. Cutouts / straps: Utility belt with a holster pouch, ID card on a lanyard, jacket drawstring cords with green ties, large pocket flaps. Figure: Full bust, narrow waist, soft hips, slim legs. Silhouette: Layered and oversized on top, fitted on the legs. Length: Mini shorts, hip-length jacket. Sleeves: Long, wide jacket sleeves with patches on the upper arm. Footwear: Brown lace-up hiking boots with bright green soles and laces, striped black-and-white crew socks. Accessories: White knit beanie with a round patch and leaf sprigs, green ribbon ties on the braids, black wristwatch, utility belt with a black holster pouch, ID badge. Hairstyle: Two long loose braids tied with green ribbons, beneath the beanie, with straight bangs.",
-   "img": "images/i1791533192453-9740a2a2.jpg",
-   "fav": false
+   "desc": "Main color: White / sage green / olive / black. Outfit: Gorpcore streetwear: oversized white technical jacket with sage green lining and toggles, slipping off one shoulder, over a cropped white ribbed turtleneck, with olive green cuffed shorts and a black utility belt with pouches. Fabric / transparency: Technical nylon, ribbed knit, cotton twill, opaque tights. Cutouts / straps: Bare midriff. Figure: Very full, large bust; narrow waist; wide hips and thick, soft thighs. Silhouette: Big jacket over short shorts and legs. Length: Short shorts. Sleeves: Long puffy jacket sleeves. Footwear: Black opaque tights, white crew socks, brown hiking boots with green details. Accessories: White knit beanie. Hairstyle: Two very long loose braids with soft bangs. Pose: Hand on the hip, other hand pulling the jacket open.",
+   "img": "images/i1791533192453-b6ffda49.jpg",
+   "fav": false,
+   "nai": "white jacket, oversized jacket, green lining, white turtleneck, cropped sweater, midriff, olive shorts, cargo shorts, utility belt, pouch, black pantyhose, white socks, hiking boots, beanie, twin braids, bangs, very long hair, hand on hip, streetwear"
   },
   {
    "id": "i1791533233220",
    "cat": "c1791305909846",
-   "desc": "Main color: Lavender / white / black / purple. Outfit: Oversized white zip jacket with lavender collar, cuffs and lettering on the sleeve, a cropped white graphic tee with a pink print over a black tank, a black cargo denim mini skirt, and a purple belt. Fabric / transparency: Smooth cotton-nylon jacket, thin jersey tee, washed black denim. Cutouts / straps: Off-the-shoulder jacket and neckline, bare midriff, ring pulls on the jacket cords, thigh strap with an O-ring and star charm, patch pockets on the skirt. Figure: Full bust, narrow waist with exposed navel, soft hips, long legs. Silhouette: Casual street style with an oversized top and a short skirt. Length: Mini skirt. Sleeves: Long, wide sleeves with lavender ribbed cuffs. Footwear: Black platform combat boots with purple buckle straps and purple laces, gray-and-lavender striped slouchy leg warmers. Accessories: Lavender knit beanie with a small red-black patch, long lanyard with a small device charm, thin necklace, purple belt with a star charm and key-like tags, thigh garter with a star charm, small stud earrings. Hairstyle: Soft wavy shoulder-length layers with face-framing strands, partially under the beanie.",
-   "img": "images/i1791533233220-4c49b8bf.jpg",
-   "fav": false
+   "desc": "Main color: White / lavender / black / pink. Outfit: Y2K streetwear: oversized white zip jacket with lavender collar, cuffs and sleeve lettering, worn off the shoulders over a cropped white graphic tee with a pink print and a black tank, with a black denim cargo mini skirt and a purple belt. Fabric / transparency: Cotton-nylon jacket, jersey tee, washed denim. Cutouts / straps: Off-shoulder jacket, bare midriff, purple thigh strap. Figure: Very full, large bust; narrow waist; wide hips and thick, soft thighs. Silhouette: Oversized top over a tiny skirt. Length: Upper thigh. Sleeves: Long loose jacket sleeves. Footwear: Grey slouchy leg warmers over black chunky lace-up combat boots. Accessories: Lavender beanie, silver chain necklace, purple thigh garter. Hairstyle: Very long loose waves under a beanie. Pose: Three-quarter view, hand in the jacket pocket, glancing at the viewer.",
+   "img": "images/i1791533233220-577138c9.jpg",
+   "fav": false,
+   "nai": "white jacket, lavender trim, sleeve text, off shoulder, graphic shirt, crop top, black tank top, midriff, denim skirt, black skirt, cargo skirt, miniskirt, purple belt, thigh strap, leg warmers, combat boots, beanie, chain necklace, very long hair, wavy hair, hand in pocket, y2k, streetwear"
   },
   {
    "id": "i1791533270474",
@@ -1104,16 +1113,18 @@
   {
    "id": "i1791539055999",
    "cat": "c1791305909846",
-   "desc": "Main color: Icy blue / white / silver. Outfit: Fluffy off-shoulder cropped top with voluminous fur sleeves, a fitted silver corset with front buckles, white ruffled shorts and a double icy-blue belt with dangling chains. Fabric / transparency: Soft faux fur, opaque satin and glossy metallic leather. Cutouts / straps: Bare shoulders, sweetheart neckline and exposed midriff. Figure: Full bust, defined waist, rounded hips and fitted shorts. Silhouette: Fluffy oversized sleeves contrasted with a structured corset and short bottoms. Length: Cropped top and high-waisted shorts. Footwear: Icy-blue pointed heels with fluffy fur leg warmers, metallic buckles and straps. Accessories: Silver heart choker, layered chains, heart pendant, dangling earrings and matching wrist cuffs. Hairstyle: High side ponytail with a black scrunchie, long flowing pastel-pink waves and thick side-swept bangs.",
-   "img": "images/i1791539055999-602442a0.jpg",
-   "fav": false
+   "desc": "Main color: Icy white / pale blue / silver. Outfit: Ice princess look: huge fluffy white faux fur off-shoulder shrug with giant puffy sleeves and crystal cuffs, a silver metallic buckled corset, white ruffled shorts and two icy blue studded belts crossed at the hips with dangling silver chains. Fabric / transparency: Faux fur, metallic leather, satin. Cutouts / straps: Strapless corset with cleavage, bare shoulders and midriff. Figure: Very full, large bust; narrow waist; wide hips and thick, soft thighs. Silhouette: Enormous fluffy sleeves around a fitted corset and tiny shorts. Length: Short shorts. Sleeves: Huge fur sleeves. Footwear: White fluffy fur leg warmers over clear pointed boots. Accessories: Ice crystal hair ornament, snowflake earrings, crystal cuffs. Hairstyle: Very long high side ponytail with an ice crystal clip. Pose: One arm raised as if casting frost, hand on the hip.",
+   "img": "images/i1791539055999-4d48f660.jpg",
+   "fav": false,
+   "nai": "ice queen, white fur, fur shrug, off shoulder, huge sleeves, silver corset, buckles, strapless, cleavage, midriff, white shorts, frilled shorts, blue belt, crossed belts, chains, fur leg warmers, clear boots, crystal hair ornament, snowflake earrings, side ponytail, very long hair, arm up, hand on hip, fantasy"
   },
   {
    "id": "i1791539077221",
    "cat": "c1791305909846",
-   "desc": "Main color: Cream / ivory / pale pink. Outfit: Oversized cream knitted sweater dress with a thick cable-knit turtleneck, braided front details, voluminous sleeves and a softly fitted body. Fabric / transparency: Thick opaque cable-knit wool with fluffy faux-fur sleeve accents. Cutouts / straps: Bare shoulders with decorative braided straps framing the neckline. Figure: Full bust, softly defined waist, rounded hips and bare upper thighs. Silhouette: Cozy oversized sweater with a short, gently fitted hem. Length: Upper-thigh mini dress. Footwear: Glossy pink platform combat boots with front lacing, chunky soles and decorative buckles. Accessories: Small pink rose hair clip and delicate dangling earrings. Hairstyle: Very long, loose pastel-pink hair with soft waves, curled ends and face-framing locks.",
-   "img": "images/i1791539077221-2d7b39ed.jpg",
-   "fav": false
+   "desc": "Main color: Cream / dusty pink / white. Outfit: Chunky cream cable-knit turtleneck sweater dress with cut-out bare shoulders and fluffy faux fur cuffs on the long sleeves. Fabric / transparency: Thick opaque wool knit, faux fur. Cutouts / straps: Cold-shoulder cutouts. Figure: Very full, large bust; narrow waist; wide hips and thick, soft thighs. Silhouette: Snug oversized knit dress. Length: Upper thigh. Sleeves: Long voluminous sleeves with fur cuffs. Footwear: White opaque tights, dusty pink suede boots with fur trim. Accessories: Pearl earrings, cream lace ribbon in the hair. Hairstyle: Very long loose waves, half-up with a cream lace ribbon, soft bangs. Pose: Three-quarter view, hands at the cheeks, one knee bent.",
+   "img": "images/i1791539077221-5064cd36.jpg",
+   "fav": false,
+   "nai": "sweater dress, cable knit, turtleneck, cream dress, shoulder cutout, fur cuffs, white pantyhose, pink boots, fur-trimmed boots, pearl earrings, hair ribbon, half updo, bangs, very long hair, wavy hair, hands on own cheeks, knee up, winter"
   },
   {
    "id": "i1791539092135",
@@ -1459,9 +1470,10 @@
   {
    "id": "i1791826556028",
    "cat": "c1791305909846",
-   "desc": "Main color: Charcoal grey / graphite black / silver. Outfit: A cropped grey buttoned jacket with a large fold-over collar and a shaggy grey faux-fur neck trim under a short capelet, high-waisted shiny grey latex trousers with a belt and buckle, and slit flared hems ending in dramatic kick-flares, with a black patent military-style cap. Fabric / transparency: Matte wool-felt capelet, soft faux fur, high-gloss latex trousers, patent leather cap and gloves. Nothing sheer except the soft sleeve liners. Cutouts / straps: None; high closed collar. Figure: Very full bust, narrow waist, curved hips, long legs. Silhouette: Short caped top over a fitted waist, long trousers flaring from the knee with pleated slit hems. Length: Cape to the ribs, trousers to the floor. Sleeves: Long fitted grey sleeves with fluffy fur cuffs. Footwear: Pointed black patent pumps with red soles. Accessories: Black leather gloves, buckled belt, glossy military cap, large black buttons. Hairstyle: Short-to-medium pink-blond wavy hair pinned up under the cap with loose curls at the neck. Face: Pale skin, light grey-blue eyes, muted pink lips, a soft calm look.",
-   "img": "images/i1791826556028-32077988.jpg",
-   "fav": false
+   "desc": "Main color: Charcoal / silver grey / black. Outfit: Dark avant-garde look: cropped charcoal fuzzy capelet top with a shaggy grey fur collar, over high-waisted glossy silver-grey latex trousers with a belt and dramatic front-slit kick-flare hems. Fabric / transparency: Fuzzy wool, faux fur, shiny latex. Cutouts / straps: Sliver of midriff, slits on the trousers. Figure: Very full, large bust; narrow waist; wide hips and thick, soft thighs. Silhouette: Short boxy top over skin-tight flared trousers. Length: Floor-length flares. Sleeves: Capelet with long black gloves. Footwear: Black glossy pointed stiletto ankle boots with red soles. Accessories: Black patent military peaked cap, black leather gloves, silver drop earrings. Hairstyle: Very long sleek straight hair. Pose: Chin up, hands clasped behind the back, looking down at the viewer.",
+   "img": "images/i1791826556028-d2214a53.jpg",
+   "fav": false,
+   "nai": "capelet, fur collar, grey top, cropped, midriff, latex pants, grey pants, flared pants, slit pants, belt, black gloves, ankle boots, high heels, military hat, peaked cap, earrings, very long hair, straight hair, arms behind back, looking down, avant-garde, alt"
   },
   {
    "id": "i1791826578307",
@@ -1473,9 +1485,10 @@
   {
    "id": "i1791826624497",
    "cat": "c1791305909846",
-   "desc": "Main color: Black / bronze gold, with pastel pink. Outfit: A fitted black ribbed-knit jacket with a shaggy black fur collar and cuffs, toggle clasps and a wide black belt with a gold buckle, a black turtleneck under it, a matching ribbed knit mini skirt, sheer black thigh-high stockings, fur-topped black suede boots, and a black velvet beret with gold star pins. Fabric / transparency: Ribbed wool knit, long faux fur, suede boots, sheer nylon stockings, soft velvet beret. Cutouts / straps: None; the turtleneck is closed, and thigh-highs leave a band of bare thigh. Figure: Very full bust, narrow waist, rounded hips, long legs. Silhouette: Peplum jacket over a mini skirt, long stockinged legs, fluffy fur at the collar, cuffs and boots. Length: Jacket to the hips, skirt mid-thigh, stockings to the upper thigh. Sleeves: Long fitted knit sleeves with big fur cuffs, black gloves underneath. Footwear: Black suede pointed high-heeled boots with gold buttons and fur tops. Accessories: Fine gold pendant necklace, gold dangling earrings, black gloves, gold star pins on the beret, pink floral hair clip. Hairstyle: Very long pastel-pink hair in voluminous spiral curls with side-swept bangs. Face: Pale skin, light-blue eyes, soft pink lips, rosy cheeks, a gentle calm expression.",
-   "img": "images/i1791826624497-583e7b2a.jpg",
-   "fav": false
+   "desc": "Main color: Black / gold. Outfit: Chic winter look: fitted black ribbed knit jacket dress with a shaggy black faux fur collar and cuffs, black frog toggle clasps and a wide black belt with a gold buckle. Fabric / transparency: Ribbed wool knit, faux fur, sheer stockings. Cutouts / straps: None. Figure: Very full, large bust; narrow waist; wide hips and thick, soft thighs. Silhouette: Cinched fitted mini silhouette. Length: Upper thigh. Sleeves: Long sleeves with fur cuffs. Footwear: Sheer black thigh-high stockings, black pointed boots with fur tops. Accessories: Black beret with gold star pins, black leather gloves, gold earrings, dark red lips. Hairstyle: Very long loose curls with a beret. Pose: Walking with crossing steps, one hand touching the beret.",
+   "img": "images/i1791826624497-6929a953.jpg",
+   "fav": false,
+   "nai": "black jacket, ribbed, fur collar, fur cuffs, toggles, black belt, gold buckle, black dress, short dress, black thighhighs, fur-trimmed boots, black boots, black beret, star pin, black gloves, gold earrings, dark lips, very long hair, curly hair, walking, hand on headwear, winter"
   },
   {
    "id": "i1791826637884",
@@ -1741,9 +1754,10 @@
   {
    "id": "i1792782165711",
    "cat": "c1791305909846",
-   "desc": "Main color: Gray / white / black. Outfit: Gray cable-knit oversized V-neck sweater over a white collared shirt with the collar and hem showing, with low-rise black faded wide-leg jeans with side slits and a cuffed hem. Figure: Full bust; wide hips; narrow waist hidden under the loose sweater. Silhouette: Oversized layered top with relaxed wide-leg jeans. Length: Sweater ends at the hips; jeans are full-length, with cuffs at the ankles. Sleeves: Long, loose, gathered sleeves with ribbed cuffs. Footwear: White-silver chunky lace-up sneakers. Accessories: Gold ball stud earrings, a thin gold chain necklace with a small cross pendant, a brown leather satchel with buckle details on a shoulder strap. Hairstyle: Loose voluminous curls, no hair accessories.",
-   "img": "images/i1792782165711-34a63305.jpg",
-   "fav": false
+   "desc": "Main color: Grey / white / black. Outfit: Oversized grey cable-knit V-neck sweater over a white collared shirt with the collar and hem peeking out, with low-rise faded black wide-leg jeans with side slits at the hem. Fabric / transparency: Chunky knit, crisp cotton, washed denim. Cutouts / straps: V-neck, sliver of midriff. Figure: Very full, large bust; narrow waist; wide hips and thick, soft thighs. Silhouette: Layered cropped top with relaxed wide jeans. Length: Full-length jeans. Sleeves: Long sweater sleeves. Footwear: White chunky sneakers. Accessories: Thin silver necklace. Hairstyle: Very long loose wavy curls, center part. Pose: Walking forward, hands tucked in the back pockets.",
+   "img": "images/i1792782165711-d5b13623.jpg",
+   "fav": false,
+   "nai": "grey sweater, v-neck sweater, cable knit, white shirt, collared shirt, layered, midriff, black jeans, wide-leg jeans, low-rise, slit, white sneakers, necklace, very long hair, wavy hair, center part, hands in pockets, walking, autumn"
   },
   {
    "id": "i1793006291558",
