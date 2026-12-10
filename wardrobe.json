@@ -92,6 +92,11 @@
    "char": "ch1"
   },
   {
+   "id": "c1796905458462",
+   "name": "Roleplay",
+   "char": "ch1"
+  },
+  {
    "id": "c1791370419407",
    "name": "Office",
    "char": "ch1",
@@ -2768,14 +2773,6 @@
    "nai": "strawberry print, gingham, red gingham bra, strapless, bandeau, frills, cleavage, midriff, gingham panties, bloomers, frilled panties, green bow, white thighhighs, frilled thighhighs, red mary janes, strawberry earrings, freckles, double bun, hair ribbon, bangs, very long hair, wavy hair, grin, hands on own cheeks, cute lingerie"
   },
   {
-   "id": "i1796905008832",
-   "cat": "c1796904538370",
-   "desc": "Main color: Black / white. Outfit: Maid lingerie: glossy black satin bra with white frilly lace trim and a big white bow, a tiny white frilled half apron over black ruffled panties, frilly white shoulder ruffles and a white lace collar with a black ribbon. Fabric / transparency: Glossy satin, cotton frills, lace. Cutouts / straps: Deep cleavage, bare midriff. Figure: Very full, large bust; narrow waist; wide hips and thick, soft thighs. Silhouette: Frilly two-piece with a mini apron. Length: Apron to the upper thigh. Sleeves: Frilled shoulder ruffles, frilly wrist cuffs. Footwear: White lace-top thigh-high stockings with black bows, black patent platform mary janes. Accessories: Frilly white maid headdress, black ribbons in the pigtails, lace collar. Hairstyle: Very long wavy twin pigtails tied with black ribbons, soft bangs, maid headdress. Pose: Shy curtsy, lifting the apron edges, knees together.",
-   "img": "images/i1796905008832-81646db1.jpg",
-   "fav": false,
-   "nai": "maid headdress, maid lingerie, black bra, frills, white bow, cleavage, midriff, waist apron, frilled apron, black panties, frilled panties, wrist cuffs, frilled collar, neck ribbon, white thighhighs, lace-top thighhighs, thighhighs bows, platform mary janes, twintails, hair ribbon, bangs, very long hair, wavy hair, apron lift, curtsy, blush"
-  },
-  {
    "id": "i1796905008902",
    "cat": "c1796904538370",
    "desc": "Main color: Holographic silver-pink / clear. Outfit: Futuristic Y2K lingerie: iridescent holographic vinyl bra with sharp angular cups and matching high-cut holographic panties under a long clear transparent PVC trench coat worn open. Fabric / transparency: Glossy holographic vinyl, clear PVC coat. Cutouts / straps: Deep cleavage, bare midriff, high-cut legs. Figure: Very full, large bust; narrow waist; wide hips and thick, soft thighs. Silhouette: Minimal metallic set under a long open trench. Length: Coat to the calves. Sleeves: Long clear coat sleeves. Footwear: Holographic thigh-high platform boots. Accessories: Chrome heart choker, chrome hoop earrings, tinted sunglasses pushed up on the head. Hairstyle: Sleek high ponytail. Pose: Runway stride, both hands on the hips.",
@@ -2886,6 +2883,62 @@
    "img": "images/i1796905317912-ebd6c5fe.jpg",
    "fav": false,
    "nai": "iridescent, pearlescent, corset, shell bra, seashell, strapless, cleavage, midriff, iridescent panties, pearl chains, pearls, lace sleeves, shrug, sheer cape, train, iridescent thighhighs, pearl heels, pearl choker, pearl hair ornament, very long hair, wavy hair, hand in own hair, three-quarter view, lingerie"
+  },
+  {
+   "id": "i1796905008832",
+   "cat": "c1796905458462",
+   "desc": "Main color: Black / white. Outfit: Maid lingerie: glossy black satin bra with white frilly lace trim and a big white bow, a tiny white frilled half apron over black ruffled panties, frilly white shoulder ruffles and a white lace collar with a black ribbon. Fabric / transparency: Glossy satin, cotton frills, lace. Cutouts / straps: Deep cleavage, bare midriff. Figure: Very full, large bust; narrow waist; wide hips and thick, soft thighs. Silhouette: Frilly two-piece with a mini apron. Length: Apron to the upper thigh. Sleeves: Frilled shoulder ruffles, frilly wrist cuffs. Footwear: White lace-top thigh-high stockings with black bows, black patent platform mary janes. Accessories: Frilly white maid headdress, black ribbons in the pigtails, lace collar. Hairstyle: Very long wavy twin pigtails tied with black ribbons, soft bangs, maid headdress. Pose: Shy curtsy, lifting the apron edges, knees together.",
+   "img": "images/i1796905008832-81646db1.jpg",
+   "fav": false,
+   "nai": "maid headdress, maid lingerie, black bra, frills, white bow, cleavage, midriff, waist apron, frilled apron, black panties, frilled panties, wrist cuffs, frilled collar, neck ribbon, white thighhighs, lace-top thighhighs, thighhighs bows, platform mary janes, twintails, hair ribbon, bangs, very long hair, wavy hair, apron lift, curtsy, blush"
+  },
+  {
+   "id": "i1796905458462",
+   "cat": "c1796905458462",
+   "desc": "Main color: White / red. Outfit: Nurse roleplay costume: a tight glossy white mini dress with a zip front unzipped low, red piping, a red cross patch on the chest and puffed short sleeves, with a white garter belt. Fabric / transparency: Glossy opaque vinyl-like fabric, sheer stockings. Cutouts / straps: Deep zip-front neckline with cleavage. Figure: Very full, large bust; narrow waist; wide hips and thick, soft thighs. Silhouette: Bodycon mini dress. Length: Upper thigh. Sleeves: Short puffed sleeves with red cuffs. Footwear: Sheer white thigh-high stockings with red lace tops and bows, white patent pumps. Accessories: White nurse cap with a red cross, long white latex gloves, red lips. Hairstyle: Very long loose wavy curls, center part. Pose: Leaning forward, wagging one finger, other hand on the hip.",
+   "img": "images/i1796905458462-c4176162.jpg",
+   "fav": false,
+   "nai": "nurse, nurse cap, white nurse dress, latex dress, zipper, unzipped, cleavage, red cross, puffy short sleeves, miniskirt, garter straps, white thighhighs, red lace-top thighhighs, thighhighs bows, white pumps, white gloves, latex gloves, red lips, very long hair, wavy hair, center part, leaning forward, index finger raised, hand on hip, roleplay"
+  },
+  {
+   "id": "i1796905458562",
+   "cat": "c1796905458462",
+   "desc": "Main color: Navy blue / black / silver. Outfit: Police roleplay costume: a navy uniform shirt unbuttoned and tied in a knot under the bust, with a silver badge, epaulettes and a loose navy tie, a tiny pleated navy micro skirt and a black leather belt with a big buckle. Fabric / transparency: Opaque cotton, leather, sheer stockings. Cutouts / straps: Open shirt with cleavage, bare midriff. Figure: Very full, large bust; narrow waist; wide hips and thick, soft thighs. Silhouette: Cropped tied shirt over a flared micro skirt. Length: Micro skirt. Sleeves: Short sleeves. Footwear: Sheer black thigh-high stockings, black glossy knee-high platform boots. Accessories: Navy peaked police cap with a silver badge, aviator sunglasses, red lips. Hairstyle: Very long loose wavy curls, center part. Pose: Power stance with legs apart, hands on the hips.",
+   "img": "images/i1796905458562-dcefc60c.jpg",
+   "fav": false,
+   "nai": "police, police uniform, policewoman, police hat, badge, navy shirt, tied shirt, open shirt, cleavage, midriff, necktie, loose necktie, epaulettes, pleated skirt, microskirt, belt, black thighhighs, knee boots, platform boots, aviator sunglasses, red lips, very long hair, wavy hair, hands on hips, legs apart, smug, roleplay"
+  },
+  {
+   "id": "i1796905458609",
+   "cat": "c1796905458462",
+   "desc": "Main color: Ivory / black. Outfit: Strict teacher roleplay costume: a sheer ivory chiffon blouse with ruffled collar and balloon sleeves, unbuttoned to show a black lace bra, tucked into a tight black satin high-waisted pencil skirt with a bow at the waist and a high side slit. Fabric / transparency: Sheer chiffon, glossy satin, lace, sheer stockings. Cutouts / straps: Open blouse with deep cleavage, side slit. Figure: Very full, large bust; narrow waist; wide hips and thick, soft thighs. Silhouette: Fitted pencil skirt with a billowy blouse. Length: Above the knee. Sleeves: Long balloon sleeves with cuffs. Footwear: Sheer black back-seam stockings with lace tops and garters showing in the slit, black patent pointed stilettos. Accessories: Thin black rectangular glasses, pearl earrings, dark red lips. Hairstyle: Tight high bun with a pencil stuck through it. Pose: Pushing the glasses down with one hand, the other hand on the hip.",
+   "img": "images/i1796905458609-9280a42a.jpg",
+   "fav": false,
+   "nai": "teacher, glasses, adjusting eyewear, see-through blouse, ruffled collar, puffy sleeves, open shirt, black bra, lace bra, cleavage, pencil skirt, black skirt, high-waist skirt, side slit, bow, garter straps, black thighhighs, seamed legwear, black high heels, pearl earrings, dark lips, hair bun, hair stick, hand on hip, roleplay"
+  },
+  {
+   "id": "i1796905458651",
+   "cat": "c1796905458462",
+   "desc": "Main color: Red / white. Outfit: Retro flight attendant roleplay costume: a fitted red uniform jacket with gold buttons and a gold wing pin, open over a white lace bra, a printed silk neck scarf tied to the side and a very short tight red pencil skirt with garters. Fabric / transparency: Glossy satin-finish suiting, lace, sheer stockings. Cutouts / straps: Open jacket with deep cleavage. Figure: Very full, large bust; narrow waist; wide hips and thick, soft thighs. Silhouette: Cinched jacket with a bodycon mini skirt. Length: Upper thigh. Sleeves: Long sleeves with cuffs. Footwear: Sheer white thigh-high stockings with red garter bows, red patent pointed pumps. Accessories: Red pillbox hat with a gold button, white gloves, silk scarf, red lips. Hairstyle: Neat low chignon with soft strands. Pose: Wink, one arm gesturing to the side palm up, ankles crossed.",
+   "img": "images/i1796905458651-69047a75.jpg",
+   "fav": false,
+   "nai": "flight attendant, stewardess, red uniform, red jacket, gold buttons, wing pin, white bra, lace bra, cleavage, neck scarf, pencil skirt, red skirt, miniskirt, garter straps, white thighhighs, red pumps, pillbox hat, white gloves, red lips, low bun, one eye closed, crossed ankles, gesturing, roleplay"
+  },
+  {
+   "id": "i1796905458688",
+   "cat": "c1796905458462",
+   "desc": "Main color: Black / white. Outfit: Classic bunny girl costume: black glossy strapless high-cut leotard with a small white fluffy tail at the back, a white detached wing collar with a black bow tie and white wrist cuffs with cufflinks. Fabric / transparency: Glossy satin, sheer pantyhose. Cutouts / straps: Strapless with deep cleavage, high-cut legs. Figure: Very full, large bust; narrow waist; wide hips and thick, soft thighs. Silhouette: Sleek corseted leotard. Length: High-cut. Sleeves: Strapless, wrist cuffs. Footwear: Sheer black pantyhose, black patent stiletto pumps. Accessories: Black glossy bunny ears headband, bow tie collar, red lips. Hairstyle: Very long loose wavy curls, center part. Pose: Three-quarter view, hand on the hip, other arm raised by the ears, legs crossing.",
+   "img": "images/i1796905458688-5da27ea9.jpg",
+   "fav": false,
+   "nai": "playboy bunny, bunny girl, fake animal ears, rabbit ears, black leotard, strapless leotard, highleg leotard, rabbit tail, detached collar, bowtie, wrist cuffs, cleavage, black pantyhose, black high heels, red lips, very long hair, wavy hair, center part, hand on hip, arm up, roleplay"
+  },
+  {
+   "id": "i1796905458735",
+   "cat": "c1796905458462",
+   "desc": "Main color: Red / black. Outfit: Little devil costume: glossy red vinyl strapless corset with black lace trim and lace-up front, a red vinyl mini skirt with a black lace ruffled hem, a red devil tail with a heart tip and small black bat-like wings. Fabric / transparency: Glossy opaque vinyl, lace, sheer stockings. Cutouts / straps: Strapless with cleavage. Figure: Very full, large bust; narrow waist; wide hips and thick, soft thighs. Silhouette: Cinched corset with a short flared skirt. Length: Upper thigh. Sleeves: Long red vinyl opera gloves. Footwear: Sheer black thigh-high stockings with big red bows, red patent pointed heels. Accessories: Red devil horns headband, black lace choker, dark red lips. Hairstyle: Very long loose wavy curls, center part. Pose: Cheeky grin with the tongue out, beckoning with one finger, other hand on the hip.",
+   "img": "images/i1796905458735-ae70461f.jpg",
+   "fav": false,
+   "nai": "devil, demon girl, devil horns, fake horns, demon tail, demon wings, red corset, latex, vinyl, strapless, cleavage, lace trim, red skirt, miniskirt, frilled skirt, red elbow gloves, black thighhighs, thighhighs bows, red heels, lace choker, dark lips, tongue out, grin, beckoning, hand on hip, very long hair, wavy hair, roleplay"
   }
  ]
 }
