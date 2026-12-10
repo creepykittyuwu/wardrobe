@@ -98,6 +98,11 @@
    "img": "images/c1791370419407.jpg"
   },
   {
+   "id": "c1796906909928",
+   "name": "Academia",
+   "char": "ch1"
+  },
+  {
    "id": "c1791370427205",
    "name": "GALA",
    "char": "ch1"
@@ -431,13 +436,6 @@
    "nai": "brown blazer, oversized blazer, open blazer, white camisole, satin, sweetheart neckline, cleavage, midriff, grey pants, wide-leg pants, pleated pants, high-waist pants, brown belt, black heels, hoop earrings, low ponytail, very long hair, hands in pockets, office lady"
   },
   {
-   "id": "i1791371602172",
-   "cat": "c1791370419407",
-   "desc": "Main color: Pink / white / brown plaid. Outfit: Oversized pink cable-knit cardigan, buttoned, over a crisp white collared button-up shirt, with a brown plaid pleated mini skirt and sheer dark tights. Figure: Full, round bust that fills the cardigan; narrow waist hidden under the loose knit; soft thighs and slim legs shown through the tights. Silhouette: Cozy, cute and preppy, with a bulky top half and a short, flared skirt. Length: Cardigan ends at the hips, skirt ends at the upper thigh, tights are full-length. Sleeves: Very long, loose knit sleeves that cover the hands. Footwear: Black patent platform loafers with gold buckles. Accessories: Thin round gold-rimmed glasses, brown leather shoulder bag with a gold clasp. Hairstyle: Extremely long, floor-length hair with a center part, soft waves on top and thick spiral curls at the ends.",
-   "img": "images/i1791371602172-937a9b50.jpg",
-   "fav": false
-  },
-  {
    "id": "i1791371623993",
    "cat": "c1791305756137",
    "desc": "Main color: Cream / beige / oatmeal. Outfit: Minimal neutral autumn look: a fitted cream ribbed mock-neck sweater tucked into high-waisted beige wide-leg trousers with pleats, under a long oversized oatmeal knit cardigan coat worn open. Fabric / transparency: Soft opaque knits, smooth trouser twill. Cutouts / straps: None. Figure: Very full, large bust; narrow waist; wide hips and thick, soft thighs. Silhouette: Long relaxed layers with wide flowing trousers. Length: Trousers to the floor, cardigan to the knee. Sleeves: Long loose cardigan sleeves. Footwear: Nude pointed-toe flats. Accessories: Small pearl stud earrings. Hairstyle: Very long soft waves with thick spiral curls at the ends, center part. Pose: Three-quarter view, hands at the trouser pockets, weight on one leg.",
@@ -642,14 +640,6 @@
    "img": "images/i1791374287081-b80e2a39.jpg",
    "fav": false,
    "nai": "burgundy satin nightgown, slip dress, black lace trim, cleavage, burgundy robe, midi dress, black pointed shoes, very long hair, wavy hair, center part, from side, hand on own chest"
-  },
-  {
-   "id": "i1791374561519",
-   "cat": "c1796833105799",
-   "desc": "Main color: Black / white / silver. Outfit: Gothic schoolgirl: a fitted black long-sleeve knit mini dress with a white Peter Pan collar, white cuffs, a small black neck bow and a pleated flared skirt. Fabric / transparency: Opaque soft knit, crisp white cotton collar. Cutouts / straps: Closed neckline. Figure: Very full, large bust; narrow waist; wide hips and thick, soft thighs. Silhouette: Fitted bodice with a short flared skirt. Length: Upper thigh. Sleeves: Long fitted sleeves with white cuffs. Footwear: Black patent platform Mary Janes with buckles over white knee-high socks. Accessories: Small silver cross earrings, black ribbons on the braids. Hairstyle: Two long thick braids with black ribbon ends, center part, no bangs. Pose: Standing very straight, arms at the sides, deadpan.",
-   "img": "images/i1791374561519-c67aee72.jpg",
-   "fav": false,
-   "nai": "black dress, long sleeves, knit dress, white collar, peter pan collar, white cuffs, neck bow, pleated skirt, mini dress, white kneehighs, black mary janes, platform shoes, cross earrings, twin braids, hair ribbons, center part, no bangs, standing straight, arms at sides, expressionless"
   },
   {
    "id": "i1791374600864",
@@ -1835,14 +1825,6 @@
    "nai": "light blue sundress, spaghetti straps, square neckline, fitted bodice, a-line skirt, knee-length dress, white lace trim on hem, cropped denim jacket, light wash denim, open jacket, jacket off shoulders, sleeves rolled up, tan leather sandals, block heels, ankle strap sandals, pearl stud earrings, thin gold anklet, half updo, white satin hair bow, wavy hair, curly ends, face-framing curls, casual summer outfit"
   },
   {
-   "id": "i1796832595117",
-   "cat": "c1796832595115",
-   "desc": "Main color: White / cream / navy / brown. Outfit: White oxford button-down shirt with a pointed collar, worn under a cream and navy argyle V-neck sweater vest, with a navy knee-length pleated skirt. Fabric / transparency: Crisp cotton shirt, soft knit vest, structured pleated skirt, all opaque. Cutouts / straps: No cutouts or straps; shirt hem slightly visible under the vest. Figure: Full, large bust; narrow waist; wide hips and soft thighs. Silhouette: Fitted vest over a loose shirt, A-line pleated skirt with crisp pleats. Length: Skirt ends at the knee. Sleeves: Long shirt sleeves rolled up to the elbows. Footwear: Brown leather penny loafers with white crew socks. Accessories: Navy velvet headband, navy grosgrain ribbon bow on the ponytail, small gold hoop earrings, wristwatch with a thin brown leather strap. Hairstyle: Very long knee-length hair with soft waves and big curly ends, pulled back from the forehead with a headband and gathered into a low ponytail tied with a ribbon bow.",
-   "img": "images/i1796832595117-41caaff4.jpg",
-   "fav": false,
-   "nai": "white oxford shirt, collared shirt, sleeves rolled up, argyle sweater vest, cream and navy argyle, v-neck vest, navy pleated skirt, knee-length skirt, brown penny loafers, white crew socks, navy velvet headband, navy grosgrain ribbon, hair bow, low ponytail, small gold hoop earrings, wristwatch, thin brown leather watch strap, preppy style"
-  },
-  {
    "id": "i1796832808865",
    "cat": "c1796832595115",
    "desc": "Main color: Cream / dark denim / cherry red / brown. Outfit: Fitted cream fine-knit crew-neck sweater tucked into a dark blue denim midi skirt with a button front and a front slit, cinched with a thin cherry red leather belt. Fabric / transparency: Soft ribbed fine knit sweater and sturdy denim skirt, both opaque. Cutouts / straps: No cutouts or straps; front slit on the skirt up to the knee. Figure: Full, large bust; narrow waist; wide hips and soft thighs. Silhouette: Fitted sweater and a straight, figure-hugging pencil-like midi skirt. Length: Skirt ends at mid-calf, slit opens to the knee. Sleeves: Long fitted knit sleeves. Footwear: Dark brown leather ankle boots with a pointed toe and low heel. Accessories: Cherry drop earrings, cherry hairpin in the bun, thin gold chain bracelet, cherry red nail polish. Hairstyle: Very long knee-length hair with soft waves and big curly ends, the top section gathered into a high bun on the crown with a cherry hairpin, the rest left loose down the back.",
@@ -2185,14 +2167,6 @@
    "nai": "black open-knit sweater, mesh sweater, crochet, oversized sweater, off shoulder, cleavage, balloon sleeves, sleeves past wrists, sweater paws, black faux leather pants, flared pants, shiny pants, white platform sneakers, velvet choker, cross necklace, layered necklaces, very long hair, messy hair, curtain bangs, hands up"
   },
   {
-   "id": "i1793006277052",
-   "cat": "c1791370419407",
-   "desc": "Main color: Black / white / silver. Outfit: Dark academia office look: a white blouse buttoned up to a ruffled high collar with big puffed sleeves, under a fitted black buttoned waistcoat, with a black pencil mini skirt with a front slit and sheer black tights with an outlined bow pattern. Fabric / transparency: Soft opaque cotton blouse, matte black waistcoat and skirt, sheer patterned tights. Cutouts / straps: Closed neckline, a small slit at the skirt hem. Figure: Very full, large bust; narrow waist; wide hips and thick, soft thighs. Silhouette: Fitted waistcoat and pencil skirt with voluminous sleeves. Length: Skirt at mid-thigh. Sleeves: Long puffed sleeves with ruffled cuffs. Footwear: Black patent pointed loafers with silver horsebit buckles. Accessories: Thin round wire-rimmed glasses, silver flower hair clip, silver cross necklace over the collar, drop earrings. Hairstyle: Very long loose curls swept to one side with a silver flower clip. Pose: Three-quarter view, pushing up the glasses with one hand.",
-   "img": "images/i1793006277052-92666075.jpg",
-   "fav": false,
-   "nai": "white blouse, buttoned blouse, high collar, frilled collar, puffy long sleeves, frilled cuffs, black waistcoat, black pencil skirt, miniskirt, side slit, black pantyhose, bow print legwear, black loafers, horsebit, round eyewear, adjusting eyewear, flower hair clip, cross necklace, drop earrings, very long hair, curly hair, hair over shoulder, three-quarter view, dark academia, office lady"
-  },
-  {
    "id": "i1791826687065",
    "cat": "c1796848221172",
    "desc": "Main color: Burgundy / ivory / black. Outfit: Gothic doll look: a strapless burgundy pinstriped velvet corset with side lacing and long black ribbons, a huge fluffy ivory off-shoulder shrug, ivory ruffled lace bloomers with embroidery, burgundy fishnet tights and long burgundy opera gloves. Fabric / transparency: Pinstriped velvet, fluffy ivory trim, cotton lace ruffles, fishnet, glossy gloves. Cutouts / straps: Strapless neckline with bare shoulders and cleavage, side lacing. Figure: Very full, large bust; narrow waist; wide hips and thick, soft thighs. Silhouette: Corseted body, a wide fluffy cloud around the arms, short puffed bloomers, long mesh legs. Length: Corset to the hips, bloomers at the upper thigh. Sleeves: Fluffy off-shoulder shrug with opera gloves. Footwear: Burgundy patent platform Mary Janes with ruffled lace socks tied with black ribbons. Accessories: Ivory lace choker with a gold-and-pearl cross, ivory lace and pearl hair bow, pearl drop earrings, long black ribbons. Hairstyle: Very long soft waves, center part, lace bow on one side. Pose: Gloved hands folded in front, knees together, toes turned in.",
@@ -2215,14 +2189,6 @@
    "img": "images/i1791826718838-ea99db3b.jpg",
    "fav": false,
    "nai": "black see-through blouse, mesh, high collar, burgundy lace, lace bust, wide sleeves, bell sleeves, shoulder bows, spider brooch, black corset, burgundy lacing, burgundy satin skirt, tiered skirt, ruffled miniskirt, garter straps, black thighhighs, lace-trimmed legwear, platform boots, lace-up boots, pearl earrings, hair bow, half updo, very long hair, curly hair, hand on own chest, three-quarter view, victorian goth"
-  },
-  {
-   "id": "i1796848264299",
-   "cat": "c1791370419407",
-   "desc": "Main color: Black / white / silver. Outfit: Dark academia: an oversized white blouse with a wide collar open at the neck under a black waistcoat top tied in a knot at the front, with a black pleated mini skirt and sheer black tights with an outlined bow pattern. Fabric / transparency: Soft opaque cotton, matte black waistcoat, sheer patterned tights. Cutouts / straps: Open collar with deep cleavage, a small gap of midriff under the knot. Figure: Very full, large bust; narrow waist; wide hips and thick, soft thighs. Silhouette: Fitted waistcoat over a loose blouse with a flared skirt. Length: Upper thigh. Sleeves: Long loose sleeves gathered with ruffled cuffs. Footwear: Black patent pointed loafers with silver horsebit buckles. Accessories: Thin round wire-rimmed glasses, silver flower hair clip, silver cross necklace, drop earrings. Hairstyle: Very long loose curls swept to one side with a silver flower clip. Pose: Pushing up the glasses with one hand.",
-   "img": "images/i1796848264299-3d89d58e.jpg",
-   "fav": false,
-   "nai": "white blouse, oversized blouse, open collar, cleavage, puffy sleeves, black waistcoat, tied front, black pleated skirt, miniskirt, black pantyhose, bow print legwear, black loafers, horsebit, round eyewear, adjusting eyewear, flower hair clip, cross necklace, drop earrings, very long hair, curly hair, hair over shoulder, dark academia"
   },
   {
    "id": "i1791373735662",
@@ -3071,6 +3037,45 @@
    "img": "images/i1791305114316-7fbd6c7f.jpg",
    "fav": false,
    "nai": "cream sweater, cable knit, oversized sweater, off-shoulder sweater, single bare shoulder, grey sweatpants, drawstring, baggy pants, wide-leg pants, white sneakers, pearl earrings, very long hair, wavy hair, center part, crossed arms, head tilt, walking, cozy, casual"
+  },
+  {
+   "id": "i1791371602172",
+   "cat": "c1796906909928",
+   "desc": "Main color: Pink / white / brown plaid. Outfit: Oversized pink cable-knit cardigan, buttoned, over a crisp white collared button-up shirt, with a brown plaid pleated mini skirt and sheer dark tights. Figure: Full, round bust that fills the cardigan; narrow waist hidden under the loose knit; soft thighs and slim legs shown through the tights. Silhouette: Cozy, cute and preppy, with a bulky top half and a short, flared skirt. Length: Cardigan ends at the hips, skirt ends at the upper thigh, tights are full-length. Sleeves: Very long, loose knit sleeves that cover the hands. Footwear: Black patent platform loafers with gold buckles. Accessories: Thin round gold-rimmed glasses, brown leather shoulder bag with a gold clasp. Hairstyle: Extremely long, floor-length hair with a center part, soft waves on top and thick spiral curls at the ends.",
+   "img": "images/i1791371602172-937a9b50.jpg",
+   "fav": false
+  },
+  {
+   "id": "i1793006277052",
+   "cat": "c1796906909928",
+   "desc": "Main color: Black / white / silver. Outfit: Dark academia office look: a white blouse buttoned up to a ruffled high collar with big puffed sleeves, under a fitted black buttoned waistcoat, with a black pencil mini skirt with a front slit and sheer black tights with an outlined bow pattern. Fabric / transparency: Soft opaque cotton blouse, matte black waistcoat and skirt, sheer patterned tights. Cutouts / straps: Closed neckline, a small slit at the skirt hem. Figure: Very full, large bust; narrow waist; wide hips and thick, soft thighs. Silhouette: Fitted waistcoat and pencil skirt with voluminous sleeves. Length: Skirt at mid-thigh. Sleeves: Long puffed sleeves with ruffled cuffs. Footwear: Black patent pointed loafers with silver horsebit buckles. Accessories: Thin round wire-rimmed glasses, silver flower hair clip, silver cross necklace over the collar, drop earrings. Hairstyle: Very long loose curls swept to one side with a silver flower clip. Pose: Three-quarter view, pushing up the glasses with one hand.",
+   "img": "images/i1793006277052-92666075.jpg",
+   "fav": false,
+   "nai": "white blouse, buttoned blouse, high collar, frilled collar, puffy long sleeves, frilled cuffs, black waistcoat, black pencil skirt, miniskirt, side slit, black pantyhose, bow print legwear, black loafers, horsebit, round eyewear, adjusting eyewear, flower hair clip, cross necklace, drop earrings, very long hair, curly hair, hair over shoulder, three-quarter view, dark academia, office lady"
+  },
+  {
+   "id": "i1796848264299",
+   "cat": "c1796906909928",
+   "desc": "Main color: Black / white / silver. Outfit: Dark academia: an oversized white blouse with a wide collar open at the neck under a black waistcoat top tied in a knot at the front, with a black pleated mini skirt and sheer black tights with an outlined bow pattern. Fabric / transparency: Soft opaque cotton, matte black waistcoat, sheer patterned tights. Cutouts / straps: Open collar with deep cleavage, a small gap of midriff under the knot. Figure: Very full, large bust; narrow waist; wide hips and thick, soft thighs. Silhouette: Fitted waistcoat over a loose blouse with a flared skirt. Length: Upper thigh. Sleeves: Long loose sleeves gathered with ruffled cuffs. Footwear: Black patent pointed loafers with silver horsebit buckles. Accessories: Thin round wire-rimmed glasses, silver flower hair clip, silver cross necklace, drop earrings. Hairstyle: Very long loose curls swept to one side with a silver flower clip. Pose: Pushing up the glasses with one hand.",
+   "img": "images/i1796848264299-3d89d58e.jpg",
+   "fav": false,
+   "nai": "white blouse, oversized blouse, open collar, cleavage, puffy sleeves, black waistcoat, tied front, black pleated skirt, miniskirt, black pantyhose, bow print legwear, black loafers, horsebit, round eyewear, adjusting eyewear, flower hair clip, cross necklace, drop earrings, very long hair, curly hair, hair over shoulder, dark academia"
+  },
+  {
+   "id": "i1791374561519",
+   "cat": "c1796906909928",
+   "desc": "Main color: Black / white / silver. Outfit: Gothic schoolgirl: a fitted black long-sleeve knit mini dress with a white Peter Pan collar, white cuffs, a small black neck bow and a pleated flared skirt. Fabric / transparency: Opaque soft knit, crisp white cotton collar. Cutouts / straps: Closed neckline. Figure: Very full, large bust; narrow waist; wide hips and thick, soft thighs. Silhouette: Fitted bodice with a short flared skirt. Length: Upper thigh. Sleeves: Long fitted sleeves with white cuffs. Footwear: Black patent platform Mary Janes with buckles over white knee-high socks. Accessories: Small silver cross earrings, black ribbons on the braids. Hairstyle: Two long thick braids with black ribbon ends, center part, no bangs. Pose: Standing very straight, arms at the sides, deadpan.",
+   "img": "images/i1791374561519-c67aee72.jpg",
+   "fav": false,
+   "nai": "black dress, long sleeves, knit dress, white collar, peter pan collar, white cuffs, neck bow, pleated skirt, mini dress, white kneehighs, black mary janes, platform shoes, cross earrings, twin braids, hair ribbons, center part, no bangs, standing straight, arms at sides, expressionless"
+  },
+  {
+   "id": "i1796832595117",
+   "cat": "c1796906909928",
+   "desc": "Main color: White / cream / navy / brown. Outfit: White oxford button-down shirt with a pointed collar, worn under a cream and navy argyle V-neck sweater vest, with a navy knee-length pleated skirt. Fabric / transparency: Crisp cotton shirt, soft knit vest, structured pleated skirt, all opaque. Cutouts / straps: No cutouts or straps; shirt hem slightly visible under the vest. Figure: Full, large bust; narrow waist; wide hips and soft thighs. Silhouette: Fitted vest over a loose shirt, A-line pleated skirt with crisp pleats. Length: Skirt ends at the knee. Sleeves: Long shirt sleeves rolled up to the elbows. Footwear: Brown leather penny loafers with white crew socks. Accessories: Navy velvet headband, navy grosgrain ribbon bow on the ponytail, small gold hoop earrings, wristwatch with a thin brown leather strap. Hairstyle: Very long knee-length hair with soft waves and big curly ends, pulled back from the forehead with a headband and gathered into a low ponytail tied with a ribbon bow.",
+   "img": "images/i1796832595117-41caaff4.jpg",
+   "fav": false,
+   "nai": "white oxford shirt, collared shirt, sleeves rolled up, argyle sweater vest, cream and navy argyle, v-neck vest, navy pleated skirt, knee-length skirt, brown penny loafers, white crew socks, navy velvet headband, navy grosgrain ribbon, hair bow, low ponytail, small gold hoop earrings, wristwatch, thin brown leather watch strap, preppy style"
   }
  ]
 }
