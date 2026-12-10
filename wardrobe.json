@@ -3049,10 +3049,10 @@
   {
    "id": "i1791374561519",
    "cat": "c1796906909928",
-   "desc": "Main color: Black / white. Outfit: Gothic academia look: fitted black ribbed long-sleeve mini dress with a full flared skirt, a big white collar with a thin black ribbon tie and white cuffs. Fabric / transparency: Opaque ribbed knit, crisp cotton collar. Cutouts / straps: None. Figure: Very full, large bust; narrow waist; wide hips and thick, soft thighs. Silhouette: Fitted bodice with a flared short skirt. Length: Upper thigh. Sleeves: Long sleeves with white cuffs. Footwear: White knee-high socks, black patent buckled mary janes. Accessories: Black neck ribbon, black ribbons on the braids, dark plum lips. Hairstyle: Two very long braids tied with black ribbons. Pose: Standing stiffly like a doll, feet together, hands folded in front, deadpan stare.",
-   "img": "images/i1791374561519-a9805ed6.jpg",
+   "desc": "Main color: Black / white / pearl. Outfit: Elegant gothic academia dress: black long-sleeve dress with a fitted bodice, small pearl buttons down the front and a full flared knee-length skirt with a ruffled hem, with a big white lace-trimmed collar, a glossy black satin ribbon bow at the neck and white lace cuffs. Fabric / transparency: Soft opaque fabric, cotton lace, satin. Cutouts / straps: Closed collar. Figure: Very full, large bust; narrow waist; wide hips and thick, soft thighs. Silhouette: Fitted bodice with a swishy full skirt. Length: Knee. Sleeves: Long sleeves with lace cuffs. Footwear: Sheer black tights, black patent ankle-strap mary jane heels. Accessories: Pearl stud earrings, satin neck bow. Hairstyle: Very long soft loose waves, half-up with a huge black satin bow. Pose: Walking gracefully, one hand lifting the skirt, other hand at the collar, gentle smile.",
+   "img": "images/i1791374561519-13e323f9.jpg",
    "fav": false,
-   "nai": "black dress, ribbed dress, long sleeves, white collar, collared dress, neck ribbon, white cuffs, flared skirt, short dress, white kneehighs, mary janes, black shoes, twin braids, hair ribbon, dark lips, hands together, expressionless, gothic, academia"
+   "nai": "black dress, long sleeves, white collar, lace collar, neck bow, black bow, pearl buttons, flared skirt, knee-length dress, lace cuffs, black pantyhose, mary janes, high heels, pearl earrings, hair bow, half updo, very long hair, wavy hair, skirt hold, walking, gentle smile, gothic, academia"
   },
   {
    "id": "i1796832595117",
@@ -3141,6 +3141,38 @@
    "img": "images/i1796909015428-ba375f8c.jpg",
    "fav": false,
    "nai": "light academia, tweed blazer, elbow patches, open jacket, ruffled blouse, high collar, frills, pleated skirt, long skirt, beige skirt, ankle socks, mary janes, brown shoes, round eyewear, glasses, locket, hair ribbon, low bun, from side, arms behind back, looking back, office lady"
+  },
+  {
+   "id": "i1796910594456",
+   "cat": "c1796906909928",
+   "desc": "Main color: White / navy / red. Outfit: Japanese summer sailor uniform: white short-sleeve serafuku blouse with a navy sailor collar and cuffs with white stripes, a red neckerchief, and a navy pleated knee-length skirt. Fabric / transparency: Crisp opaque cotton, wool pleats. Cutouts / straps: None. Figure: Very full, large bust; narrow waist; wide hips and thick, soft thighs. Silhouette: Boxy blouse over a full pleated skirt. Length: Knee. Sleeves: Short sleeves with striped cuffs. Footwear: White crew socks, brown loafers. Accessories: Red neckerchief. Hairstyle: Very long loose wavy curls, center part. Pose: Walking forward, waving with a bright smile.",
+   "img": "images/i1796910594456-bb3cdff7.jpg",
+   "fav": false,
+   "nai": "serafuku, sailor collar, school uniform, white shirt, short sleeves, red neckerchief, blue skirt, pleated skirt, knee-length skirt, white socks, loafers, very long hair, wavy hair, center part, waving, smile, walking, academia"
+  },
+  {
+   "id": "i1796910594521",
+   "cat": "c1796906909928",
+   "desc": "Main color: Black / white. Outfit: Japanese winter sailor uniform: black long-sleeve serafuku top with a black sailor collar and cuffs trimmed with white stripes, a long white neckerchief, and a black pleated skirt below the knee. Fabric / transparency: Opaque wool, crisp pleats, opaque tights. Cutouts / straps: None. Figure: Very full, large bust; narrow waist; wide hips and thick, soft thighs. Silhouette: Classic sailor top over a long pleated skirt. Length: Below the knee. Sleeves: Long sleeves with striped cuffs. Footwear: Black opaque tights, black loafers. Accessories: White neckerchief. Hairstyle: Very long sleek straight hair with blunt bangs. Pose: Side view, hands clasped in front, looking back over the shoulder.",
+   "img": "images/i1796910594521-a9835ad5.jpg",
+   "fav": false,
+   "nai": "serafuku, black serafuku, winter uniform, sailor collar, school uniform, long sleeves, white neckerchief, black skirt, pleated skirt, long skirt, black pantyhose, loafers, very long hair, straight hair, blunt bangs, from side, looking back, own hands together, academia"
+  },
+  {
+   "id": "i1796910594561",
+   "cat": "c1796906909928",
+   "desc": "Main color: Navy / red / white. Outfit: Japanese blazer school uniform: buttoned navy blazer with gold buttons and a crest emblem on the chest pocket, a white collared shirt with a thin red ribbon tie, and a red and navy tartan pleated knee-length skirt. Fabric / transparency: Wool blazer, cotton shirt, plaid wool. Cutouts / straps: None. Figure: Very full, large bust; narrow waist; wide hips and thick, soft thighs. Silhouette: Fitted blazer over a full pleated skirt. Length: Knee. Sleeves: Long sleeves with shirt cuffs. Footwear: Navy knee-high socks, brown loafers. Accessories: Red ribbon tie, red hair ribbon. Hairstyle: Very long curly high ponytail with a red ribbon. Pose: Walking, one hand at the ribbon tie, smiling.",
+   "img": "images/i1796910594561-3bf98e20.jpg",
+   "fav": false,
+   "nai": "school uniform, blazer, navy blazer, emblem, gold buttons, white shirt, neck ribbon, red ribbon, plaid skirt, tartan, pleated skirt, knee-length skirt, kneehighs, navy socks, loafers, hair ribbon, high ponytail, very long hair, curly hair, walking, smile, academia"
+  },
+  {
+   "id": "i1796910594604",
+   "cat": "c1796906909928",
+   "desc": "Main color: Beige / white / brown. Outfit: Japanese school uniform: oversized beige knit sweater vest over a white long-sleeve collared shirt with the cuffs covering the hands, a loosened brown striped necktie, and a brown and beige plaid pleated knee-length skirt. Fabric / transparency: Soft knit, cotton, plaid wool. Cutouts / straps: None. Figure: Very full, large bust; narrow waist; wide hips and thick, soft thighs. Silhouette: Slouchy layered top over a pleated skirt. Length: Knee. Sleeves: Long shirt sleeves over the hands. Footwear: White crew socks, brown loafers. Accessories: Striped necktie, beige scrunchies. Hairstyle: Two very long low loose pigtails with beige scrunchies and soft bangs. Pose: Sleeve-covered hands at the cheeks, sleepy smile.",
+   "img": "images/i1796910594604-cde6fb86.jpg",
+   "fav": false,
+   "nai": "school uniform, sweater vest, beige vest, white shirt, sleeves past fingers, necktie, striped necktie, loose necktie, plaid skirt, brown skirt, pleated skirt, knee-length skirt, white socks, loafers, scrunchie, low twintails, bangs, very long hair, hands on own cheeks, sleepy, academia"
   }
  ]
 }
