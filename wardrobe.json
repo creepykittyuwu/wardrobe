@@ -1556,20 +1556,6 @@
    "fav": false
   },
   {
-   "id": "i1792780274327",
-   "cat": "c1791370419407",
-   "desc": "Main color: Black / white / gold. Outfit: Cropped black pinstripe blazer with gold-piped lapels and gold buttons, over a white collared button-up shirt with a large black satin bow at the neck. Black pleated mini skirt with a wide black belt with a gold buckle and layered gold chains hanging at the hip with crystal pendants. Black sheer tights with a floral lace pattern. Figure: Full bust; narrow waist; wide hips; long slim legs. Silhouette: Cropped structured jacket with a pleated, flared mini skirt. Length: Jacket ends at the waist; skirt ends at upper thigh. Sleeves: Long fitted blazer sleeves with gold buttoned cuffs and white shirt cuffs peeking out. Footwear: Black patent pointed flats with small gold bows on the toes. Accessories: Gold drop earrings, a gold chain necklace under the collar, pearl bracelets at both wrists, layered gold waist chains with hanging crystal charms, a pearl hair clip. Hairstyle: Side-parted loose voluminous curls, with a pearl clip on one side.",
-   "img": "images/i1792780274327-9b51f2fb.jpg",
-   "fav": false
-  },
-  {
-   "id": "i1792780425660",
-   "cat": "c1791370419407",
-   "desc": "Main color: Black / white / gold. Outfit: Cropped black pinstripe blazer with gold-piped lapels and gold buttons, worn over a white button-up shirt left open at the collar with a deep V neckline. Black pleated mini skirt with a black belt with a gold buckle and draped gold chains with crystal charms hanging at the hip. Black sheer tights with a subtle floral lace pattern. Figure: Full bust with deep cleavage; narrow waist; wide hips; long slim legs. Silhouette: Cropped structured jacket with a pleated, flared mini skirt. Length: Jacket ends at the waist; skirt ends at upper thigh. Sleeves: Long fitted blazer sleeves with gold-trimmed buttoned cuffs. Footwear: Black patent pointed pumps with small gold bows. Accessories: Layered gold chain necklaces, gold drop earrings, pearl bracelets on both wrists, draped gold waist chains with hanging crystal charms, a pearl bar hair clip. Hairstyle: Side-parted loose voluminous curls, with a pearl bar clip on one side.",
-   "img": "images/i1792780425660-7fc59f2b.jpg",
-   "fav": false
-  },
-  {
    "id": "i1792780442326",
    "cat": "c1791370427205",
    "desc": "Main color: Champagne / white / pearl. Outfit: Strapless champagne satin gown with a ruched sweetheart bodice, a high thigh slit and a long flowing train. A fluffy white faux-fur stole is draped over the arms. White satin wrist-length gloves. A thin pearl-and-gold thigh garter chain on one leg. Figure: Full bust with deep cleavage; narrow waist; wide hips; one long leg exposed through the slit. Silhouette: Fitted, draped column gown with a dramatic train and a voluminous fur wrap. Length: Floor-length with a long train. Sleeves: Strapless, bare shoulders, with the fur stole over the arms. Footwear: Champagne pointed stiletto pumps embellished with pearls and crystals, with thin gold ankle chains. Accessories: Pearl drop earrings, a delicate pearl-and-gold pendant necklace, white satin gloves, a pearl thigh chain, a pearl-and-gold floral hair clip. Hairstyle: Voluminous loose curls, with a pearl floral clip on one side.",
@@ -3076,6 +3062,20 @@
    "img": "images/i1796832595117-41caaff4.jpg",
    "fav": false,
    "nai": "white oxford shirt, collared shirt, sleeves rolled up, argyle sweater vest, cream and navy argyle, v-neck vest, navy pleated skirt, knee-length skirt, brown penny loafers, white crew socks, navy velvet headband, navy grosgrain ribbon, hair bow, low ponytail, small gold hoop earrings, wristwatch, thin brown leather watch strap, preppy style"
+  },
+  {
+   "id": "i1792780274327",
+   "cat": "c1796906909928",
+   "desc": "Main color: Black / white / gold. Outfit: Cropped black pinstripe blazer with gold-piped lapels and gold buttons, over a white collared button-up shirt with a large black satin bow at the neck. Black pleated mini skirt with a wide black belt with a gold buckle and layered gold chains hanging at the hip with crystal pendants. Black sheer tights with a floral lace pattern. Figure: Full bust; narrow waist; wide hips; long slim legs. Silhouette: Cropped structured jacket with a pleated, flared mini skirt. Length: Jacket ends at the waist; skirt ends at upper thigh. Sleeves: Long fitted blazer sleeves with gold buttoned cuffs and white shirt cuffs peeking out. Footwear: Black patent pointed flats with small gold bows on the toes. Accessories: Gold drop earrings, a gold chain necklace under the collar, pearl bracelets at both wrists, layered gold waist chains with hanging crystal charms, a pearl hair clip. Hairstyle: Side-parted loose voluminous curls, with a pearl clip on one side.",
+   "img": "images/i1792780274327-9b51f2fb.jpg",
+   "fav": false
+  },
+  {
+   "id": "i1792780425660",
+   "cat": "c1796906909928",
+   "desc": "Main color: Black / white / gold. Outfit: Cropped black pinstripe blazer with gold-piped lapels and gold buttons, worn over a white button-up shirt left open at the collar with a deep V neckline. Black pleated mini skirt with a black belt with a gold buckle and draped gold chains with crystal charms hanging at the hip. Black sheer tights with a subtle floral lace pattern. Figure: Full bust with deep cleavage; narrow waist; wide hips; long slim legs. Silhouette: Cropped structured jacket with a pleated, flared mini skirt. Length: Jacket ends at the waist; skirt ends at upper thigh. Sleeves: Long fitted blazer sleeves with gold-trimmed buttoned cuffs. Footwear: Black patent pointed pumps with small gold bows. Accessories: Layered gold chain necklaces, gold drop earrings, pearl bracelets on both wrists, draped gold waist chains with hanging crystal charms, a pearl bar hair clip. Hairstyle: Side-parted loose voluminous curls, with a pearl bar clip on one side.",
+   "img": "images/i1792780425660-7fc59f2b.jpg",
+   "fav": false
   }
  ]
 }
