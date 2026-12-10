@@ -45,8 +45,8 @@
    "img": "images/c1791304657455.jpg"
   },
   {
-   "id": "c1791305205183",
-   "name": "summer",
+   "id": "c1796903484847",
+   "name": "Resort",
    "char": "ch1"
   },
   {
@@ -216,38 +216,6 @@
    "desc": "Main color: Cream / light grey / white. Outfit: Oversized cream cable-knit sweater worn off one shoulder, with baggy light grey wide-leg sweatpants and a white drawstring waist. Silhouette: Loose, cozy and relaxed with an exposed shoulder. Length: Sweater reaches the hips, full-length pants pooling at the feet. Sleeves: Very long sweater sleeves covering the hands, arms folded in front of the chest. Footwear: White chunky sneakers. Accessories: White canvas tote bag with a teddy bear charm with a green bow. Hairstyle: Long loose wavy hair, swept to one side, center part.",
    "img": "images/i1791305114316-148f529c.jpg",
    "fav": false
-  },
-  {
-   "id": "i1791305157379",
-   "cat": "c1791305205183",
-   "desc": "Main color: Pale pink / cream / white. Outfit: Pale pink floral babydoll dress with a plunging front-tie bodice, an empire waist and a dramatic high-low skirt, with a ribbon bow tied at the neck. Fabric / transparency: Light chiffon with a small pink floral embroidery; the long back layers are sheer. Cutouts / straps: Plunging neckline with cleavage, ribbon-tie shoulder straps with bows. Figure: Very full, large bust; narrow waist; wide hips and thick, soft thighs. Silhouette: Airy empire babydoll with a flowing train. Length: Upper thigh in front; long layered back panels trailing on the floor. Sleeves: None, ribbon straps. Footwear: White platform sandals with long ribbon ankle ties. Accessories: Ribbon choker bow at the neck. Hairstyle: Very long loose wavy hair, center part, soft strands framing the face.",
-   "img": "images/i1791305157379-98b8005c.jpg",
-   "fav": false,
-   "nai": "pale pink babydoll dress, floral embroidery, chiffon, plunging neckline, front tie, cleavage, ribbon shoulder straps, bow, ribbon choker, empire waist, high-low skirt, short front, long sheer train, lace-trimmed hem, white platform sandals, ankle ribbon ties, very long hair, wavy hair, center part"
-  },
-  {
-   "id": "i1791305170448",
-   "cat": "c1791305205183",
-   "desc": "Main color: Navy / white / red / gold. Outfit: Seaside sailor look: a navy and white striped off-shoulder crop top with puffed short sleeves and a red ribbon bow at the neckline, with high-waisted white sailor shorts with a double row of gold buttons. Fabric / transparency: Opaque cotton jersey top, crisp white cotton twill shorts. Cutouts / straps: Wide off-shoulder boat neckline, bare shoulders and midriff. Figure: Very full, large bust; narrow waist; wide hips and thick, soft thighs. Silhouette: Cropped fitted top with high-waisted short shorts. Length: Top ends under the bust; shorts end at the upper thigh. Sleeves: Short puffed off-shoulder sleeves. Footwear: White chunky platform sneakers with white frilly ankle socks. Accessories: Small gold anchor earrings, red ribbon bow. Hairstyle: High ponytail tied with a white fluffy scrunchie, long curly ponytail, no bangs.",
-   "img": "images/i1791305170448-b86c4ddd.jpg",
-   "fav": false,
-   "nai": "navy and white striped crop top, off shoulder, puffy short sleeves, red ribbon bow, bare midriff, white high-waisted sailor shorts, gold buttons, short shorts, white platform sneakers, frilly socks, anchor earrings, high ponytail, white scrunchie, no bangs"
-  },
-  {
-   "id": "i1791305262714",
-   "cat": "c1791305205183",
-   "desc": "Main color: White / cream / straw beige. Outfit: White cotton sundress with a square neckline, a lace-up corset bodice, a ribbon bow at the bust and a tiered ruffle mini skirt, with a wide straw hat. Fabric / transparency: Opaque cotton. Cutouts / straps: Square neckline with cleavage, bow-tied shoulder straps. Figure: Very full, large bust; narrow waist; wide hips and thick, soft thighs. Silhouette: Fitted corset waist with a flared, layered skirt. Length: Mini skirt, bare legs. Sleeves: None, bow straps. Footwear: White platform sandals with bows and ribbon ankle ties. Accessories: Wide-brim straw hat with a white ribbon. Hairstyle: Very long loose wavy hair, center part, under the hat.",
-   "img": "images/i1791305262714-556eb6f6.jpg",
-   "fav": false,
-   "nai": "white sundress, square neckline, lace-up corset bodice, ribbon bow, cleavage, bow shoulder straps, tiered ruffle skirt, miniskirt, straw hat, wide brim, white platform sandals, ankle ribbons, very long hair, wavy hair, center part"
-  },
-  {
-   "id": "i1791305289493",
-   "cat": "c1791305205183",
-   "desc": "Main color: Pale blue / white. Outfit: Picnic look: a pale blue gingham milkmaid mini dress with a sweetheart neckline, a front tie, puffed short sleeves and layered white lace trim at the hem. Fabric / transparency: Opaque cotton gingham with white lace. Cutouts / straps: Sweetheart neckline with cleavage. Figure: Very full, large bust; narrow waist; wide hips and thick, soft thighs. Silhouette: Fitted bodice with a full, flared skirt. Length: Mid-thigh. Sleeves: Short puffed sleeves with small bows. Footwear: White platform Mary Janes with white frilly ankle socks. Accessories: Small white ribbons at the braid ends. Hairstyle: Two long loose braids over the shoulders, center part, no bangs.",
-   "img": "images/i1791305289493-4ff66944.jpg",
-   "fav": false,
-   "nai": "pale blue gingham dress, milkmaid dress, sweetheart neckline, cleavage, front tie, puffy short sleeves, white lace trim, flared skirt, mini dress, white mary janes, platform shoes, frilled socks, twin braids, hair ribbons, center part, no bangs"
   },
   {
    "id": "i1791305804100",
@@ -483,14 +451,6 @@
    "fav": false
   },
   {
-   "id": "i1791372020621",
-   "cat": "c1791305205183",
-   "desc": "Main color: White / red. Outfit: White off-shoulder peasant blouse with puffed short sleeves, tucked into a high-waisted white ruffled mini skirt with a red cherry print. Fabric / transparency: Opaque soft cotton. Cutouts / straps: Elastic off-shoulder neckline with cleavage, bare shoulders. Figure: Very full, large bust; narrow waist; wide hips and thick, soft thighs. Silhouette: Soft fitted blouse with a short flared skirt. Length: Mid-thigh. Sleeves: Short puffed off-shoulder sleeves. Footwear: Red patent platform Mary Janes with white lace ankle socks. Accessories: Big red satin hair bow, small cherry earrings. Hairstyle: Very long loose wavy hair, center part, red bow on top.",
-   "img": "images/i1791372020621-b924fe3f.jpg",
-   "fav": false,
-   "nai": "white peasant blouse, off shoulder, puffy short sleeves, cleavage, white ruffled skirt, cherry print, high-waist skirt, miniskirt, red mary janes, platform shoes, lace socks, red hair bow, cherry earrings, very long hair, wavy hair, center part"
-  },
-  {
    "id": "i1791372048417",
    "cat": "c1791370427205",
    "desc": "Main color: Lavender / lilac / pale blue. Outfit: Strapless lilac corset mini dress with a long sheer pleated overskirt, butterfly decorations and ribbon arm bands. Fabric / transparency: The corset bodice is glossy satin with a structured, boned look. A short opaque lilac underskirt covers the hips and upper thighs. Over it is a long pleated chiffon overskirt, fully transparent below the hips, so the bare legs are clearly visible through it. It has a high open slit at the front and a long train with a scalloped hem. Cutouts / straps: No straps, strapless sweetheart neckline. Decorative silver butterflies are attached down the front of the corset as a closure motif. Lilac ribbon bows with small blue flowers sit on both upper arms with trailing ribbon tails. Figure: Full, round bust pushed up by the corset; narrow waist; round hips; long bare legs. Silhouette: Ethereal, fairy-like, fitted corset on top with a flowing transparent skirt. Length: Opaque skirt layer ends at the upper thigh, sheer overskirt falls to the floor and trails behind. Sleeves: None, strapless, with ribbon arm bands. Footwear: Translucent lilac platform sandals with a butterfly ankle strap. Accessories: Delicate necklace with a scalloped pendant, butterfly ankle straps, butterfly hairpins, ribbon arm bands with blue flowers. Hairstyle: Very long, loose voluminous hair with a center part, soft waves on top and thick spiral curls at the ends, small blue butterfly clips on the left side at the top.",
@@ -553,22 +513,6 @@
    "desc": "Main color: Red / white / black. Outfit: Red ribbed-knit bodycon mini dress with a halter-style neckline, detached long ribbed sleeves, an open back, and big white fur leg warmers. Fabric / transparency: Thick ribbed stretch knit, opaque and very tight on the hips. The leg warmers are long fluffy white faux fur. Cutouts / straps: A very thin spaghetti strap on one side and a tied ribbon on the other. The long sleeves are separate and attached to the shoulders with red ribbon ties, so the shoulders are bare. The back is open with criss-cross lacing down to the lower back. Figure: Full, round bust; narrow waist; round, wide hips and soft thighs. Silhouette: Tight bodycon with bare shoulders, plus a bulky fluffy lower leg. Length: Dress ends at the upper thigh, leg warmers cover the calves to just below the knee. Sleeves: Long, fitted, ribbed detached sleeves with thumb-style open cuffs. Footwear: Glossy red pointed pumps under the fluffy leg warmers. Accessories: Black choker, thin gold chain necklace, red ribbons at the shoulders. Hairstyle: Very long, loose wavy hair with a center part and big curls, no hair accessories.",
    "img": "images/i1791373419865-63da81f7.jpg",
    "fav": false
-  },
-  {
-   "id": "i1791373456458",
-   "cat": "c1791305205183",
-   "desc": "Main color: Ivory / white / mint. Outfit: Ivory strapless ruched satin bandeau top with a pleated center, with an ivory satin draped wrap maxi skirt gathered at the hip with white roses, and a large white sun hat. Fabric / transparency: Glossy opaque satin. Cutouts / straps: Strapless, bare midriff between the top and skirt, a high slit up one leg. Figure: Very full, large bust; narrow waist; wide hips and thick, soft thighs. Silhouette: Elegant resort column with a long trailing hem. Length: Floor-length with a train. Sleeves: None. Footwear: Silver strappy heeled sandals. Accessories: Large white wide-brim hat with a white rose and a mint ribbon, thin pendant necklace, white roses at the hip. Hairstyle: Very long loose hair with spiral curls at the front, center part, under the hat.",
-   "img": "images/i1791373456458-c5a267f3.jpg",
-   "fav": false,
-   "nai": "ivory strapless bandeau, ruched satin, cleavage, bare midriff, ivory satin wrap maxi skirt, draped skirt, high slit, white roses at hip, train, white sun hat, wide brim, mint ribbon, pendant necklace, silver strappy heels, very long hair, spiral curls, center part"
-  },
-  {
-   "id": "i1791373489368",
-   "cat": "c1791305205183",
-   "desc": "Main color: White / pearl / gold. Outfit: White glossy satin camisole crop top with chiffon ruffle trim, with a high-waisted white satin maxi pencil skirt with a side slit and a ruffled hem. Fabric / transparency: Smooth opaque satin, light chiffon ruffles. Cutouts / straps: Thin spaghetti straps, sweetheart ruffled neckline with cleavage, a band of bare midriff, a slit up one side. Figure: Very full, large bust; narrow waist; wide hips and thick, soft thighs. Silhouette: Cropped top with a sleek fitted long skirt. Length: Ankle-length. Sleeves: None. Footwear: White platform sandals with jeweled straps and chain anklets. Accessories: Gold seashell pendant necklace. Hairstyle: Very long loose curly hair, center part.",
-   "img": "images/i1791373489368-c444a29b.jpg",
-   "fav": false,
-   "nai": "white satin crop top, camisole, ruffle trim, sweetheart neckline, spaghetti straps, cleavage, bare midriff, white satin pencil skirt, maxi skirt, side slit, ruffled hem, seashell necklace, white platform sandals, jeweled straps, chain anklets, very long hair, curly hair, center part"
   },
   {
    "id": "i1791373533384",
@@ -1639,22 +1583,6 @@
    "fav": false
   },
   {
-   "id": "i1792780122274",
-   "cat": "c1791305205183",
-   "desc": "Main color: Lime yellow / white / pink / orange. Outfit: White strapless lace-trim bandeau top with a pink hibiscus print, with a lime-yellow asymmetrical sarong wrap skirt with long beaded tassel fringe and a cluster of orange hibiscus flowers at the hip. Fabric / transparency: Opaque cotton top, light satin sarong. Cutouts / straps: Strapless, bare midriff, the sarong opens up one leg. Figure: Very full, large bust; narrow waist; wide hips and thick, soft thighs. Silhouette: Fitted bandeau with a short, uneven fringed wrap skirt. Length: Skirt at the knee, fringe falling to the calf. Sleeves: None. Footwear: Lime-yellow platform sandals with yellow lace-up ankle straps and pearl strands. Accessories: Large yellow hibiscus in the hair, layered pearl necklaces, orange flower bracelets. Hairstyle: Very long loose spiral curls, center part.",
-   "img": "images/i1792780122274-45a1a31f.jpg",
-   "fav": false,
-   "nai": "white bandeau, hibiscus print, lace trim, strapless, cleavage, bare midriff, lime yellow sarong, wrap skirt, tassel fringe, orange hibiscus at hip, pearl necklaces, flower bracelets, hibiscus hair flower, yellow platform sandals, lace-up ankle straps, very long hair, spiral curls, center part"
-  },
-  {
-   "id": "i1792780142046",
-   "cat": "c1791305205183",
-   "desc": "Main color: Teal / hot pink / multicolor. Outfit: Teal tropical-leaf print bandeau top knotted at the front with a ruffle edge, with a hot-pink three-tier ruffled mini skirt, a pink hibiscus at the waist and pearl chains draped across the hips. Fabric / transparency: Opaque cotton. Cutouts / straps: Strapless, bare midriff. Figure: Very full, large bust; narrow waist; wide hips and thick, soft thighs. Silhouette: Fitted knotted top with a short, bouncy tiered skirt. Length: Upper thigh. Sleeves: None. Footwear: Hot-pink platform sandals with rainbow soles, pink flowers and beaded ankle wraps. Accessories: Pink hibiscus in the hair, layered colorful beaded necklaces, beaded bracelets, pearl hip chains. Hairstyle: Very long loose curls, center part.",
-   "img": "images/i1792780142046-b37eee0a.jpg",
-   "fav": false,
-   "nai": "teal bandeau, tropical print, knotted top, ruffles, strapless, cleavage, bare midriff, hot pink tiered skirt, ruffled miniskirt, hibiscus, pearl waist chain, beaded necklaces, beaded bracelets, hibiscus hair flower, rainbow platform sandals, very long hair, curly hair, center part"
-  },
-  {
    "id": "i1792780176914",
    "cat": "c1792782402599",
    "desc": "Main color: Black / ivory / gold. Outfit: Black halter-neck vest-style top with a deep plunging neckline and front button placket, with a gold metallic scarf hanging from the neck down the front. High-waisted black pinstripe flared wide-leg trousers with a front slit and floor-length trailing hems. A white oversized shirt-jacket is pulled off the shoulders and slipped down to the elbows. Black belt with a gold buckle and draped gold chains. Figure: Full bust with deep cleavage; narrow waist; wide hips; slim shoulders and arms. Silhouette: Fitted top with long, flowing flared trousers and a loose off-shoulder layer. Length: Top ends at the waist; trousers full-length with a trailing hem. Sleeves: Long, loose white sleeves with gold buttoned cuffs, pushed down off the shoulders. Footwear: Black patent pointed stiletto pumps. Accessories: Gold pendant necklace, long gold drop earrings, thin gold bangles, a large glossy black bow hair accessory. Hairstyle: Side-swept loose voluminous curls, with a large black bow on one side.",
@@ -1748,30 +1676,6 @@
    "nai": "black babydoll dress, square neckline, cleavage, puffy short sleeves, magenta bow, empire waist, ruffled hem, hot pink pantyhose, heart print legwear, black mary janes, platform shoes, ankle bows, heart choker, hair bows, very long hair, curly hair, heart hands, leg up, pastel goth"
   },
   {
-   "id": "i1792781000632",
-   "cat": "c1791305205183",
-   "desc": "Main color: White / gold / teal. Outfit: White ribbed scoop-neck tank with round sunglasses hooked at the neckline, with a low-slung white denim micro mini skirt with a charm belt of gold coins and stars. Fabric / transparency: Opaque ribbed cotton, white denim. Cutouts / straps: Scoop neckline with cleavage, a sliver of bare midriff. Figure: Very full, large bust; narrow waist; wide hips and thick, soft thighs. Silhouette: Fitted top with a very short skirt. Length: Upper thigh. Sleeves: None, tank straps. Footwear: White platform sandals with ribbons tied around the ankles. Accessories: Teal paisley bandana tied on top of the head, big gold hoops, layered gold necklaces, stacked gold and silver bangles, rings. Hairstyle: Very long loose spiral curls under the bandana.",
-   "img": "images/i1792781000632-0b10a5c2.jpg",
-   "fav": false,
-   "nai": "white tank top, ribbed, scoop neck, cleavage, sunglasses on shirt, white denim miniskirt, charm belt, gold coins, teal bandana, paisley, hoop earrings, layered necklaces, bangles, rings, white platform sandals, ankle ribbons, very long hair, spiral curls"
-  },
-  {
-   "id": "i1792781040026",
-   "cat": "c1791305205183",
-   "desc": "Main color: Tan / white / brown / turquoise. Outfit: Festival boho cowgirl: a tan suede fringe halter crop top with a white crochet mini skirt and a silver concho belt. Fabric / transparency: Soft suede with long fringe, lined white crochet. Cutouts / straps: Halter neck, V neckline with cleavage, bare midriff. Figure: Very full, large bust; narrow waist; wide hips and thick, soft thighs. Silhouette: Short fringed top with a short scalloped skirt and tall boots. Length: Upper thigh. Sleeves: None. Footwear: Brown embroidered western cowboy boots. Accessories: Turquoise stone necklace, turquoise rings, silver concho belt, white daisy hair clips. Hairstyle: Very long loose wavy hair, center part, daisies on both sides.",
-   "img": "images/i1792781040026-6aa4ed62.jpg",
-   "fav": false,
-   "nai": "tan suede top, fringe, halter, crop top, cleavage, bare midriff, white crochet skirt, miniskirt, concho belt, turquoise necklace, turquoise rings, daisy hair ornament, cowboy boots, brown boots, festival, boho, very long hair, wavy hair, center part"
-  },
-  {
-   "id": "i1792781057644",
-   "cat": "c1791305205183",
-   "desc": "Main color: Butter yellow / gold / white. Outfit: Mediterranean summer: a butter-yellow halter midi dress with a deep V neckline, small side cutouts at the waist and a softly flared skirt. Fabric / transparency: Smooth opaque linen-satin with a soft sheen. Cutouts / straps: Halter neck, deep V with cleavage, side waist cutouts. Figure: Very full, large bust; narrow waist; wide hips and thick, soft thighs. Silhouette: Fitted bodice with a skirt that skims the hips and flares slightly. Length: Mid-calf. Sleeves: None. Footwear: White strappy platform sandals. Accessories: Tortoiseshell sunglasses on the head, large gold hoops, thin gold bangle. Hairstyle: Very long loose wavy hair, center part.",
-   "img": "images/i1792781057644-5ce803b2.jpg",
-   "fav": false,
-   "nai": "yellow halter dress, midi dress, deep v-neck, cleavage, side cutouts, flared skirt, tortoiseshell sunglasses, eyewear on head, hoop earrings, gold bangle, white platform sandals, strappy sandals, very long hair, wavy hair, center part"
-  },
-  {
    "id": "i1792781125189",
    "cat": "c1791814494130",
    "desc": "Main color: Sage green / cream / gold. Outfit: Sage-green lace-up corset bodice over a cream lace underlayer with a scooped neckline and front ties, with a sheer sage tulle high-low skirt with layered lace trims and floral embroidery, short in front and with a long trailing train in back. Small cream flowers are scattered along the hem. Figure: Full bust with deep cleavage; narrow cinched waist; wide hips; bare legs visible at the front. Silhouette: Fitted corset with a flowing, sheer, high-low skirt and wide fairy-like sleeves. Length: Front ends at upper thigh; the back train trails along the floor. Sleeves: Long, sheer, wide bell sleeves with embroidered lace edges and ribbon ties at the upper arm. Footwear: Sage-green platform sandals with ribbon ankle wraps and white flowers at the toes and ankles. Accessories: Layered gold necklaces with leaf-like pendants, thin gold bracelets, cream flower clusters with sage ribbons on both sides of the head, sage ribbons woven into the hair. Hairstyle: Loose voluminous curls with thin braids at the sides, with flower clusters and ribbons on each side.",
@@ -1791,30 +1695,6 @@
    "desc": "Main color: Pink / cream / blush. Outfit: Pink lace off-shoulder corset with a sweetheart neckline and pink satin ribbon front lacing, with detached sheer pink bell sleeves, and an asymmetrical tiered cream-pink lace high-low skirt with a high slit on one side and small pink ribbon bows scattered over it. Figure: Full bust with deep cleavage; narrow waist; wide hips; one long bare leg visible through the slit. Silhouette: Fitted corset with a flowing asymmetrical skirt, short on one side and long at the back. Length: Corset ends at the waist; skirt reaches upper thigh at the front and trails to the floor on the sides. Sleeves: Detached sheer bell sleeves with lace cuffs, bare shoulders. Footwear: Pink satin platform sandals with pink ribbon ankle wraps and small flowers. Accessories: Thin layered gold necklaces, thin gold bracelets, pink satin ribbons and small flowers woven into the hair, pink bows on the skirt. Hairstyle: Loose voluminous curls with thin braids at the sides, with pink ribbon bows and small flowers on each side.",
    "img": "images/i1792781168081-feb0d8a6.jpg",
    "fav": false
-  },
-  {
-   "id": "i1792781203860",
-   "cat": "c1791305205183",
-   "desc": "Main color: White / lemon yellow / green / tan. Outfit: Amalfi coast summer: a white linen button-front mini sundress with a lemon and leaf print, a square neckline, wide straps and a tie belt at the waist. Fabric / transparency: Opaque light linen. Cutouts / straps: Square neckline with cleavage, wide shoulder straps. Figure: Very full, large bust; narrow waist; wide hips and thick, soft thighs. Silhouette: Fitted bodice with a flared skirt. Length: Mid-thigh. Sleeves: None. Footwear: Tan rope lace-up heeled sandals. Accessories: White headscarf, small lemon earrings. Hairstyle: Very long loose wavy hair, center part, under the scarf.",
-   "img": "images/i1792781203860-0f49f831.jpg",
-   "fav": false,
-   "nai": "white sundress, lemon print, button-front dress, square neckline, cleavage, wide straps, tie belt, flared skirt, mini dress, white headscarf, lemon earrings, lace-up sandals, rope sandals, very long hair, wavy hair, center part"
-  },
-  {
-   "id": "i1792781220643",
-   "cat": "c1791305205183",
-   "desc": "Main color: Denim blue / pink / white. Outfit: Light-wash denim shortalls with a bib pocket and a small strawberry pin, over a pink and white striped bandeau top. Fabric / transparency: Opaque denim, cotton jersey. Cutouts / straps: Overall straps with metal buckles, bare shoulders, cleavage above the bib. Figure: Very full, large bust; narrow waist; wide hips and thick, soft thighs. Silhouette: Cute boxy bib over a fitted waist with short shorts. Length: Shorts end at the upper thigh, rolled hems. Sleeves: None. Footwear: White canvas sneakers with white socks. Accessories: Pink gingham hair ribbons, strawberry pin. Hairstyle: High twin pigtails with long curls, center part, no bangs.",
-   "img": "images/i1792781220643-26db7e57.jpg",
-   "fav": false,
-   "nai": "denim overalls, shortalls, bib pocket, strawberry pin, striped bandeau, pink stripes, cleavage, bare shoulders, short shorts, rolled hems, white sneakers, white socks, twintails, gingham hair ribbons, curly hair, center part, no bangs"
-  },
-  {
-   "id": "i1792781271421",
-   "cat": "c1791305205183",
-   "desc": "Main color: Yellow / white / orange / red. Outfit: Yellow floral off-shoulder ruffled crop blouse with a front tie, with a high-waisted white eyelet-lace mermaid maxi skirt that flares into wide lace tiers, and an orange beaded tassel belt. Fabric / transparency: Opaque cotton blouse, white eyelet lace. Cutouts / straps: Off-shoulder neckline with cleavage, bare midriff. Figure: Very full, large bust; narrow waist; wide hips and thick, soft thighs. Silhouette: Cropped blouse with a hip-hugging skirt flaring at the knees. Length: Floor-length. Sleeves: Short ruffled puffed sleeves. Footwear: Orange platform sandals with large orange flowers. Accessories: Red hibiscus in the hair, orange beaded necklace, orange flower scrunchie cuffs, beaded tassel belt. Hairstyle: Very long loose waves swept to one side.",
-   "img": "images/i1792781271421-45175826.jpg",
-   "fav": false,
-   "nai": "yellow off-shoulder blouse, floral print, ruffles, puffy short sleeves, front tie, cleavage, bare midriff, white lace skirt, mermaid skirt, tiered skirt, maxi skirt, beaded tassel belt, orange necklace, flower wristband, red hibiscus hair flower, orange platform sandals, very long hair, wavy hair, hair over one shoulder"
   },
   {
    "id": "i1792781884124",
@@ -2636,6 +2516,126 @@
    "img": "images/i1796903342613-af723f81.jpg",
    "fav": false,
    "nai": "red cardigan, cable-knit, oversized cardigan, open cardigan, white camisole, crop top, lace trim, tie-front, cleavage, bare midriff, denim shorts, frayed shorts, heart charm, red beret, hair bow, heart necklace, red mary janes, platform shoes, very long hair, curly hair, walking, hand on headwear, smile, valentine"
+  },
+  {
+   "id": "i1791305170448",
+   "cat": "c1796903484847",
+   "desc": "Main color: Navy / white / red / gold. Outfit: Seaside sailor look: a navy and white striped off-shoulder crop top with puffed short sleeves and a red ribbon bow at the neckline, with high-waisted white sailor shorts with a double row of gold buttons. Fabric / transparency: Opaque cotton jersey top, crisp white cotton twill shorts. Cutouts / straps: Wide off-shoulder boat neckline, bare shoulders and midriff. Figure: Very full, large bust; narrow waist; wide hips and thick, soft thighs. Silhouette: Cropped fitted top with high-waisted short shorts. Length: Top ends under the bust; shorts end at the upper thigh. Sleeves: Short puffed off-shoulder sleeves. Footwear: White chunky platform sneakers with white frilly ankle socks. Accessories: Small gold anchor earrings, red ribbon bow. Hairstyle: High ponytail tied with a white fluffy scrunchie, long curly ponytail, no bangs.",
+   "img": "images/i1791305170448-b86c4ddd.jpg",
+   "fav": false,
+   "nai": "navy and white striped crop top, off shoulder, puffy short sleeves, red ribbon bow, bare midriff, white high-waisted sailor shorts, gold buttons, short shorts, white platform sneakers, frilly socks, anchor earrings, high ponytail, white scrunchie, no bangs"
+  },
+  {
+   "id": "i1791373456458",
+   "cat": "c1796903484847",
+   "desc": "Main color: Ivory / white / mint. Outfit: Ivory strapless ruched satin bandeau top with a pleated center, with an ivory satin draped wrap maxi skirt gathered at the hip with white roses, and a large white sun hat. Fabric / transparency: Glossy opaque satin. Cutouts / straps: Strapless, bare midriff between the top and skirt, a high slit up one leg. Figure: Very full, large bust; narrow waist; wide hips and thick, soft thighs. Silhouette: Elegant resort column with a long trailing hem. Length: Floor-length with a train. Sleeves: None. Footwear: Silver strappy heeled sandals. Accessories: Large white wide-brim hat with a white rose and a mint ribbon, thin pendant necklace, white roses at the hip. Hairstyle: Very long loose hair with spiral curls at the front, center part, under the hat.",
+   "img": "images/i1791373456458-c5a267f3.jpg",
+   "fav": false,
+   "nai": "ivory strapless bandeau, ruched satin, cleavage, bare midriff, ivory satin wrap maxi skirt, draped skirt, high slit, white roses at hip, train, white sun hat, wide brim, mint ribbon, pendant necklace, silver strappy heels, very long hair, spiral curls, center part"
+  },
+  {
+   "id": "i1791373489368",
+   "cat": "c1796903484847",
+   "desc": "Main color: White / pearl / gold. Outfit: White glossy satin camisole crop top with chiffon ruffle trim, with a high-waisted white satin maxi pencil skirt with a side slit and a ruffled hem. Fabric / transparency: Smooth opaque satin, light chiffon ruffles. Cutouts / straps: Thin spaghetti straps, sweetheart ruffled neckline with cleavage, a band of bare midriff, a slit up one side. Figure: Very full, large bust; narrow waist; wide hips and thick, soft thighs. Silhouette: Cropped top with a sleek fitted long skirt. Length: Ankle-length. Sleeves: None. Footwear: White platform sandals with jeweled straps and chain anklets. Accessories: Gold seashell pendant necklace. Hairstyle: Very long loose curly hair, center part.",
+   "img": "images/i1791373489368-c444a29b.jpg",
+   "fav": false,
+   "nai": "white satin crop top, camisole, ruffle trim, sweetheart neckline, spaghetti straps, cleavage, bare midriff, white satin pencil skirt, maxi skirt, side slit, ruffled hem, seashell necklace, white platform sandals, jeweled straps, chain anklets, very long hair, curly hair, center part"
+  },
+  {
+   "id": "i1792780122274",
+   "cat": "c1796903484847",
+   "desc": "Main color: Lime yellow / white / pink / orange. Outfit: White strapless lace-trim bandeau top with a pink hibiscus print, with a lime-yellow asymmetrical sarong wrap skirt with long beaded tassel fringe and a cluster of orange hibiscus flowers at the hip. Fabric / transparency: Opaque cotton top, light satin sarong. Cutouts / straps: Strapless, bare midriff, the sarong opens up one leg. Figure: Very full, large bust; narrow waist; wide hips and thick, soft thighs. Silhouette: Fitted bandeau with a short, uneven fringed wrap skirt. Length: Skirt at the knee, fringe falling to the calf. Sleeves: None. Footwear: Lime-yellow platform sandals with yellow lace-up ankle straps and pearl strands. Accessories: Large yellow hibiscus in the hair, layered pearl necklaces, orange flower bracelets. Hairstyle: Very long loose spiral curls, center part.",
+   "img": "images/i1792780122274-45a1a31f.jpg",
+   "fav": false,
+   "nai": "white bandeau, hibiscus print, lace trim, strapless, cleavage, bare midriff, lime yellow sarong, wrap skirt, tassel fringe, orange hibiscus at hip, pearl necklaces, flower bracelets, hibiscus hair flower, yellow platform sandals, lace-up ankle straps, very long hair, spiral curls, center part"
+  },
+  {
+   "id": "i1792780142046",
+   "cat": "c1796903484847",
+   "desc": "Main color: Teal / hot pink / multicolor. Outfit: Teal tropical-leaf print bandeau top knotted at the front with a ruffle edge, with a hot-pink three-tier ruffled mini skirt, a pink hibiscus at the waist and pearl chains draped across the hips. Fabric / transparency: Opaque cotton. Cutouts / straps: Strapless, bare midriff. Figure: Very full, large bust; narrow waist; wide hips and thick, soft thighs. Silhouette: Fitted knotted top with a short, bouncy tiered skirt. Length: Upper thigh. Sleeves: None. Footwear: Hot-pink platform sandals with rainbow soles, pink flowers and beaded ankle wraps. Accessories: Pink hibiscus in the hair, layered colorful beaded necklaces, beaded bracelets, pearl hip chains. Hairstyle: Very long loose curls, center part.",
+   "img": "images/i1792780142046-b37eee0a.jpg",
+   "fav": false,
+   "nai": "teal bandeau, tropical print, knotted top, ruffles, strapless, cleavage, bare midriff, hot pink tiered skirt, ruffled miniskirt, hibiscus, pearl waist chain, beaded necklaces, beaded bracelets, hibiscus hair flower, rainbow platform sandals, very long hair, curly hair, center part"
+  },
+  {
+   "id": "i1792781057644",
+   "cat": "c1796903484847",
+   "desc": "Main color: Butter yellow / gold / white. Outfit: Mediterranean summer: a butter-yellow halter midi dress with a deep V neckline, small side cutouts at the waist and a softly flared skirt. Fabric / transparency: Smooth opaque linen-satin with a soft sheen. Cutouts / straps: Halter neck, deep V with cleavage, side waist cutouts. Figure: Very full, large bust; narrow waist; wide hips and thick, soft thighs. Silhouette: Fitted bodice with a skirt that skims the hips and flares slightly. Length: Mid-calf. Sleeves: None. Footwear: White strappy platform sandals. Accessories: Tortoiseshell sunglasses on the head, large gold hoops, thin gold bangle. Hairstyle: Very long loose wavy hair, center part.",
+   "img": "images/i1792781057644-5ce803b2.jpg",
+   "fav": false,
+   "nai": "yellow halter dress, midi dress, deep v-neck, cleavage, side cutouts, flared skirt, tortoiseshell sunglasses, eyewear on head, hoop earrings, gold bangle, white platform sandals, strappy sandals, very long hair, wavy hair, center part"
+  },
+  {
+   "id": "i1792781203860",
+   "cat": "c1796903484847",
+   "desc": "Main color: White / lemon yellow / green / tan. Outfit: Amalfi coast summer: a white linen button-front mini sundress with a lemon and leaf print, a square neckline, wide straps and a tie belt at the waist. Fabric / transparency: Opaque light linen. Cutouts / straps: Square neckline with cleavage, wide shoulder straps. Figure: Very full, large bust; narrow waist; wide hips and thick, soft thighs. Silhouette: Fitted bodice with a flared skirt. Length: Mid-thigh. Sleeves: None. Footwear: Tan rope lace-up heeled sandals. Accessories: White headscarf, small lemon earrings. Hairstyle: Very long loose wavy hair, center part, under the scarf.",
+   "img": "images/i1792781203860-0f49f831.jpg",
+   "fav": false,
+   "nai": "white sundress, lemon print, button-front dress, square neckline, cleavage, wide straps, tie belt, flared skirt, mini dress, white headscarf, lemon earrings, lace-up sandals, rope sandals, very long hair, wavy hair, center part"
+  },
+  {
+   "id": "i1792781271421",
+   "cat": "c1796903484847",
+   "desc": "Main color: Yellow / white / orange / red. Outfit: Yellow floral off-shoulder ruffled crop blouse with a front tie, with a high-waisted white eyelet-lace mermaid maxi skirt that flares into wide lace tiers, and an orange beaded tassel belt. Fabric / transparency: Opaque cotton blouse, white eyelet lace. Cutouts / straps: Off-shoulder neckline with cleavage, bare midriff. Figure: Very full, large bust; narrow waist; wide hips and thick, soft thighs. Silhouette: Cropped blouse with a hip-hugging skirt flaring at the knees. Length: Floor-length. Sleeves: Short ruffled puffed sleeves. Footwear: Orange platform sandals with large orange flowers. Accessories: Red hibiscus in the hair, orange beaded necklace, orange flower scrunchie cuffs, beaded tassel belt. Hairstyle: Very long loose waves swept to one side.",
+   "img": "images/i1792781271421-45175826.jpg",
+   "fav": false,
+   "nai": "yellow off-shoulder blouse, floral print, ruffles, puffy short sleeves, front tie, cleavage, bare midriff, white lace skirt, mermaid skirt, tiered skirt, maxi skirt, beaded tassel belt, orange necklace, flower wristband, red hibiscus hair flower, orange platform sandals, very long hair, wavy hair, hair over one shoulder"
+  },
+  {
+   "id": "i1791305262714",
+   "cat": "c1796903004595",
+   "desc": "Main color: White / cream / straw beige. Outfit: White cotton sundress with a square neckline, a lace-up corset bodice, a ribbon bow at the bust and a tiered ruffle mini skirt, with a wide straw hat. Fabric / transparency: Opaque cotton. Cutouts / straps: Square neckline with cleavage, bow-tied shoulder straps. Figure: Very full, large bust; narrow waist; wide hips and thick, soft thighs. Silhouette: Fitted corset waist with a flared, layered skirt. Length: Mini skirt, bare legs. Sleeves: None, bow straps. Footwear: White platform sandals with bows and ribbon ankle ties. Accessories: Wide-brim straw hat with a white ribbon. Hairstyle: Very long loose wavy hair, center part, under the hat.",
+   "img": "images/i1791305262714-556eb6f6.jpg",
+   "fav": false,
+   "nai": "white sundress, square neckline, lace-up corset bodice, ribbon bow, cleavage, bow shoulder straps, tiered ruffle skirt, miniskirt, straw hat, wide brim, white platform sandals, ankle ribbons, very long hair, wavy hair, center part"
+  },
+  {
+   "id": "i1791305289493",
+   "cat": "c1796903004595",
+   "desc": "Main color: Pale blue / white. Outfit: Picnic look: a pale blue gingham milkmaid mini dress with a sweetheart neckline, a front tie, puffed short sleeves and layered white lace trim at the hem. Fabric / transparency: Opaque cotton gingham with white lace. Cutouts / straps: Sweetheart neckline with cleavage. Figure: Very full, large bust; narrow waist; wide hips and thick, soft thighs. Silhouette: Fitted bodice with a full, flared skirt. Length: Mid-thigh. Sleeves: Short puffed sleeves with small bows. Footwear: White platform Mary Janes with white frilly ankle socks. Accessories: Small white ribbons at the braid ends. Hairstyle: Two long loose braids over the shoulders, center part, no bangs.",
+   "img": "images/i1791305289493-4ff66944.jpg",
+   "fav": false,
+   "nai": "pale blue gingham dress, milkmaid dress, sweetheart neckline, cleavage, front tie, puffy short sleeves, white lace trim, flared skirt, mini dress, white mary janes, platform shoes, frilled socks, twin braids, hair ribbons, center part, no bangs"
+  },
+  {
+   "id": "i1791372020621",
+   "cat": "c1796903004595",
+   "desc": "Main color: White / red. Outfit: White off-shoulder peasant blouse with puffed short sleeves, tucked into a high-waisted white ruffled mini skirt with a red cherry print. Fabric / transparency: Opaque soft cotton. Cutouts / straps: Elastic off-shoulder neckline with cleavage, bare shoulders. Figure: Very full, large bust; narrow waist; wide hips and thick, soft thighs. Silhouette: Soft fitted blouse with a short flared skirt. Length: Mid-thigh. Sleeves: Short puffed off-shoulder sleeves. Footwear: Red patent platform Mary Janes with white lace ankle socks. Accessories: Big red satin hair bow, small cherry earrings. Hairstyle: Very long loose wavy hair, center part, red bow on top.",
+   "img": "images/i1791372020621-b924fe3f.jpg",
+   "fav": false,
+   "nai": "white peasant blouse, off shoulder, puffy short sleeves, cleavage, white ruffled skirt, cherry print, high-waist skirt, miniskirt, red mary janes, platform shoes, lace socks, red hair bow, cherry earrings, very long hair, wavy hair, center part"
+  },
+  {
+   "id": "i1791305157379",
+   "cat": "c1796847999395",
+   "desc": "Main color: Pale pink / cream / white. Outfit: Pale pink floral babydoll dress with a plunging front-tie bodice, an empire waist and a dramatic high-low skirt, with a ribbon bow tied at the neck. Fabric / transparency: Light chiffon with a small pink floral embroidery; the long back layers are sheer. Cutouts / straps: Plunging neckline with cleavage, ribbon-tie shoulder straps with bows. Figure: Very full, large bust; narrow waist; wide hips and thick, soft thighs. Silhouette: Airy empire babydoll with a flowing train. Length: Upper thigh in front; long layered back panels trailing on the floor. Sleeves: None, ribbon straps. Footwear: White platform sandals with long ribbon ankle ties. Accessories: Ribbon choker bow at the neck. Hairstyle: Very long loose wavy hair, center part, soft strands framing the face.",
+   "img": "images/i1791305157379-98b8005c.jpg",
+   "fav": false,
+   "nai": "pale pink babydoll dress, floral embroidery, chiffon, plunging neckline, front tie, cleavage, ribbon shoulder straps, bow, ribbon choker, empire waist, high-low skirt, short front, long sheer train, lace-trimmed hem, white platform sandals, ankle ribbon ties, very long hair, wavy hair, center part"
+  },
+  {
+   "id": "i1792781000632",
+   "cat": "c1796903004594",
+   "desc": "Main color: White / gold / teal. Outfit: White ribbed scoop-neck tank with round sunglasses hooked at the neckline, with a low-slung white denim micro mini skirt with a charm belt of gold coins and stars. Fabric / transparency: Opaque ribbed cotton, white denim. Cutouts / straps: Scoop neckline with cleavage, a sliver of bare midriff. Figure: Very full, large bust; narrow waist; wide hips and thick, soft thighs. Silhouette: Fitted top with a very short skirt. Length: Upper thigh. Sleeves: None, tank straps. Footwear: White platform sandals with ribbons tied around the ankles. Accessories: Teal paisley bandana tied on top of the head, big gold hoops, layered gold necklaces, stacked gold and silver bangles, rings. Hairstyle: Very long loose spiral curls under the bandana.",
+   "img": "images/i1792781000632-0b10a5c2.jpg",
+   "fav": false,
+   "nai": "white tank top, ribbed, scoop neck, cleavage, sunglasses on shirt, white denim miniskirt, charm belt, gold coins, teal bandana, paisley, hoop earrings, layered necklaces, bangles, rings, white platform sandals, ankle ribbons, very long hair, spiral curls"
+  },
+  {
+   "id": "i1792781040026",
+   "cat": "c1796832595115",
+   "desc": "Main color: Tan / white / brown / turquoise. Outfit: Festival boho cowgirl: a tan suede fringe halter crop top with a white crochet mini skirt and a silver concho belt. Fabric / transparency: Soft suede with long fringe, lined white crochet. Cutouts / straps: Halter neck, V neckline with cleavage, bare midriff. Figure: Very full, large bust; narrow waist; wide hips and thick, soft thighs. Silhouette: Short fringed top with a short scalloped skirt and tall boots. Length: Upper thigh. Sleeves: None. Footwear: Brown embroidered western cowboy boots. Accessories: Turquoise stone necklace, turquoise rings, silver concho belt, white daisy hair clips. Hairstyle: Very long loose wavy hair, center part, daisies on both sides.",
+   "img": "images/i1792781040026-6aa4ed62.jpg",
+   "fav": false,
+   "nai": "tan suede top, fringe, halter, crop top, cleavage, bare midriff, white crochet skirt, miniskirt, concho belt, turquoise necklace, turquoise rings, daisy hair ornament, cowboy boots, brown boots, festival, boho, very long hair, wavy hair, center part"
+  },
+  {
+   "id": "i1792781220643",
+   "cat": "c1796832595115",
+   "desc": "Main color: Denim blue / pink / white. Outfit: Light-wash denim shortalls with a bib pocket and a small strawberry pin, over a pink and white striped bandeau top. Fabric / transparency: Opaque denim, cotton jersey. Cutouts / straps: Overall straps with metal buckles, bare shoulders, cleavage above the bib. Figure: Very full, large bust; narrow waist; wide hips and thick, soft thighs. Silhouette: Cute boxy bib over a fitted waist with short shorts. Length: Shorts end at the upper thigh, rolled hems. Sleeves: None. Footwear: White canvas sneakers with white socks. Accessories: Pink gingham hair ribbons, strawberry pin. Hairstyle: High twin pigtails with long curls, center part, no bangs.",
+   "img": "images/i1792781220643-26db7e57.jpg",
+   "fav": false,
+   "nai": "denim overalls, shortalls, bib pocket, strawberry pin, striped bandeau, pink stripes, cleavage, bare shoulders, short shorts, rolled hems, white sneakers, white socks, twintails, gingham hair ribbons, curly hair, center part, no bangs"
   }
  ]
 }
