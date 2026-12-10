@@ -3038,14 +3038,6 @@
    "nai": "capelet, fur collar, grey top, cropped, midriff, latex pants, grey pants, flared pants, slit pants, belt, black gloves, ankle boots, high heels, military hat, peaked cap, earrings, very long hair, straight hair, arms behind back, looking down, avant-garde, alt"
   },
   {
-   "id": "i1792782165711",
-   "cat": "c1791305756137",
-   "desc": "Main color: Grey / white / black. Outfit: Oversized grey cable-knit V-neck sweater over a white collared shirt with the collar and hem peeking out, with low-rise faded black wide-leg jeans with side slits at the hem. Fabric / transparency: Chunky knit, crisp cotton, washed denim. Cutouts / straps: V-neck, sliver of midriff. Figure: Very full, large bust; narrow waist; wide hips and thick, soft thighs. Silhouette: Layered cropped top with relaxed wide jeans. Length: Full-length jeans. Sleeves: Long sweater sleeves. Footwear: White chunky sneakers. Accessories: Thin silver necklace. Hairstyle: Very long loose wavy curls, center part. Pose: Walking forward, hands tucked in the back pockets.",
-   "img": "images/i1792782165711-d5b13623.jpg",
-   "fav": false,
-   "nai": "grey sweater, v-neck sweater, cable knit, white shirt, collared shirt, layered, midriff, black jeans, wide-leg jeans, low-rise, slit, white sneakers, necklace, very long hair, wavy hair, center part, hands in pockets, walking, autumn"
-  },
-  {
    "id": "i1796905979490",
    "cat": "c1791305909846",
    "desc": "Main color: Lilac / mint / white. Outfit: Snowboard outfit: cropped oversized lilac and mint color-block anorak with a front zip and elastic hem, and baggy white snowboard cargo pants with lilac buckle straps and big side pockets. Fabric / transparency: Opaque water-resistant nylon. Cutouts / straps: Cropped jacket showing the midriff. Figure: Very full, large bust; narrow waist; wide hips and thick, soft thighs. Silhouette: Puffy cropped top with huge baggy pants. Length: Full-length baggy pants. Sleeves: Long puffy sleeves with elastic cuffs. Footwear: Chunky white snowboard boots. Accessories: Lilac chunky knit beanie with a big pompom, lilac neck gaiter, iridescent goggles around the neck. Hairstyle: Two very long loose braids with soft bangs. Pose: Peace sign by the face, other hand in the pocket, cheeky grin.",
@@ -3068,6 +3060,14 @@
    "img": "images/i1796905979542-07074296.jpg",
    "fav": false,
    "nai": "apres-ski, black puffer jacket, cropped jacket, fur-trimmed hood, white turtleneck, cable knit, black leggings, ski pants, tight pants, fur boots, snow boots, sunglasses, black gloves, headband, hoop earrings, red lips, very long hair, wavy hair, adjusting eyewear, hand on hip, smirk, winter sportswear"
+  },
+  {
+   "id": "i1792782165711",
+   "cat": "c1796832595115",
+   "desc": "Main color: Grey / white / black. Outfit: Long oversized grey cable-knit V-neck sweater covering the waist and hips, layered over a white collared shirt with the collar and long shirttail hem peeking out below, with faded black high-waisted wide-leg jeans with side slits at the hem. Fabric / transparency: Chunky opaque knit, crisp cotton, washed denim. Cutouts / straps: V-neck, stomach fully covered. Figure: Very full, large bust; narrow waist; wide hips and thick, soft thighs. Silhouette: Relaxed layered top over wide jeans. Length: Sweater to the hips, shirt hem below, full-length jeans. Sleeves: Long sweater sleeves. Footwear: White chunky sneakers. Accessories: Thin silver necklace. Hairstyle: Very long loose wavy curls, center part. Pose: Walking forward, hands tucked into the sweater.",
+   "img": "images/i1792782165711-5ba2eb01.jpg",
+   "fav": false,
+   "nai": "grey sweater, v-neck sweater, cable knit, oversized sweater, white shirt, collared shirt, layered, shirt hem, black jeans, wide-leg jeans, high-waist jeans, slit, white sneakers, necklace, very long hair, wavy hair, center part, hands in pockets, walking, casual"
   }
  ]
 }
