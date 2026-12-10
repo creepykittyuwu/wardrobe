@@ -927,7 +927,7 @@ async function put(path,content64,msg){
 async function push(){
   if(!G.u||!G.r||!G.t){openGh();return toast('Сначала заполни настройки GitHub')}
   try{
-    try{if(mergeNai(await fetchRemote()))save()}catch(e){}
+    {const R=await fetchRemote();const n=merge3(R);mergeNai(R);migrate();clean();save();render();if(n)toast('Подтянуто свежих изменений с GitHub: '+n)}
     const out={chars:[],cats:[],items:[]},paths={},cpaths={},kpaths={};let n=0;
     for(const c of S.cats){
       let img=c.img||'';
@@ -951,7 +951,7 @@ async function push(){
     S.items.forEach(i=>{if(paths[i.id])i.img=paths[i.id]});
     S.chars.forEach(c=>{if(cpaths[c.id])c.img=cpaths[c.id]});
     S.cats.forEach(c=>{if(kpaths[c.id])c.img=kpaths[c.id]});
-    lastPush=Date.now();try{localStorage.setItem('wdp',lastPush)}catch(e){}
+    setBase(out);lastPush=Date.now();try{localStorage.setItem('wdp',lastPush)}catch(e){}
     save();mark(false);render();toast('Всё сохранено на GitHub')
   }catch(e){toast('Ошибка GitHub: '+e.message)}
 }
@@ -959,6 +959,29 @@ async function fetchRemote(){
   if(G.u&&G.r&&G.t){const r=await fetch(api('wardrobe.json')+(api('wardrobe.json').includes('?')?'&':'?')+'t='+Date.now(),{headers:hd(),cache:'no-store'});if(!r.ok)throw new Error('файл не найден');return JSON.parse(decodeURIComponent(escape(atob((await r.json()).content.replace(/\n/g,'')))))}
   const r=await fetch('wardrobe.json?t='+Date.now(),{cache:'no-store'});if(!r.ok)throw new Error('файл не найден');return r.json();
 }
+/* слияние: локальные правки (относительно базы — версии, с которой работали) + всё остальное с GitHub */
+let B=null;try{B=JSON.parse(localStorage.getItem('wdb')||'null')}catch(e){}
+function setBase(d){B=d;try{localStorage.setItem('wdb',JSON.stringify(d))}catch(e){B=null}}
+const FK={items:['id','cat','desc','img','fav','nai'],cats:['id','name','char','img'],chars:['id','name','desc','img']};
+function merge3(R){
+  let pulled=0;const isD=o=>typeof o.img==='string'&&o.img.startsWith('data:');
+  for(const key of ['chars','cats','items']){
+    const ks=FK[key],nm=o=>JSON.stringify(ks.map(k=>k==='fav'?!!o[k]:(o[k]||'')));
+    const L=S[key]||[],Rm=(R&&R[key])||[],Bs=B&&B[key];
+    const lm=new Map(L.map(x=>[x.id,x])),bm=Bs?new Map(Bs.map(x=>[x.id,x])):null,res=[],used=new Set();
+    for(const r of Rm){const l=lm.get(r.id),b=bm&&bm.get(r.id);used.add(r.id);
+      if(!l){if(bm&&b)continue;res.push(r);pulled++;continue}
+      let p;if(bm)p=(b&&nm(l)===nm(b))?r:l;else p=isD(l)?l:r;
+      if(p===r&&nm(l)!==nm(r))pulled++;res.push(p)}
+    for(const l of L){if(used.has(l.id))continue;
+      if(bm){if(bm.has(l.id))continue}else if(!isD(l)&&key!=='cats')continue;
+      res.push(l)}
+    if(Bs){const ids=a=>a.map(x=>x.id).join(','),li=new Map(L.map((x,n)=>[x.id,n]));
+      if(ids(Rm)===ids(Bs)&&ids(L)!==ids(Bs))res.sort((a,b)=>(li.has(a.id)?li.get(a.id):1e9)-(li.has(b.id)?li.get(b.id):1e9))}
+    S[key]=res}
+  if(!B){const rc=new Set(((R&&R.cats)||[]).map(c=>c.id)),need=new Set(S.items.map(i=>i.cat));
+    S.cats=S.cats.filter(c=>rc.has(c.id)||isD(c)||need.has(c.id));const cs=new Set(S.cats.map(c=>c.id));S.items=S.items.filter(i=>cs.has(i.cat))}
+  return pulled}
 /* промпты NovelAI, добавленные на GitHub из другого места, не затираются локальной копией */
 function mergeNai(d){let n=0;const m=new Map(((d&&d.items)||[]).map(i=>[i.id,i]));S.items.forEach(i=>{const r=m.get(i.id);if(r&&r.nai&&!i.nai){i.nai=r.nai;n++}});return n}
 async function pull(silent){
@@ -967,12 +990,12 @@ async function pull(silent){
     let d;
     if(G.u&&G.r&&G.t){const r=await fetch(api('wardrobe.json'),{headers:hd()});if(!r.ok)throw new Error('файл не найден');d=JSON.parse(decodeURIComponent(escape(atob((await r.json()).content.replace(/\n/g,'')))))}
     else{const r=await fetch('wardrobe.json?t='+Date.now());if(!r.ok)throw new Error('файл не найден');d=await r.json()}
-    S=d;const a=migrate(),b=clean();save();mark(a||b);render();if(silent!==true)toast('Обновлено')
+    setBase(JSON.parse(JSON.stringify(d)));S=d;const a=migrate(),b=clean();save();mark(a||b);render();if(silent!==true)toast('Обновлено')
   }catch(e){if(silent!==true)toast('Ошибка: '+e.message)}
 }
 {const a=migrate(),b=clean();if(a||b)mark(true)}
 mark(dirty);render();
-if(!dirty&&Date.now()-lastPush>600000)pull(true);
+if(!dirty&&(!B||Date.now()-lastPush>600000))pull(true);
 else fetchRemote().then(d=>{if(mergeNai(d)){save();if($('det').hidden)render();else paint()}}).catch(()=>{});
 </script>
 </body>
