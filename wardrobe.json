@@ -87,6 +87,11 @@
    "img": "images/c1791370377078.jpg"
   },
   {
+   "id": "c1796904538370",
+   "name": "Lingerie",
+   "char": "ch1"
+  },
+  {
    "id": "c1791370419407",
    "name": "Office",
    "char": "ch1",
@@ -622,14 +627,6 @@
    "nai": "beige sweatshirt, off shoulder, heart embroidery, bow, pink floral shorts, lace trim, fluffy leg warmers, ribbons, barefoot, very long hair, wavy hair, center part, leg up, hands on hem"
   },
   {
-   "id": "i1791374079246",
-   "cat": "c1791370377078",
-   "desc": "Main color: Black / pink. Outfit: Black floral lace halter teddy under a sheer black ruffled robe. Fabric / transparency: Lace with an opaque lining, sheer chiffon robe. Cutouts / straps: Halter neck, cleavage. Figure: Very full, large bust; narrow waist; wide hips and thick, soft thighs. Silhouette: Fitted teddy with a floaty robe. Length: High-cut teddy, robe to mid-thigh. Sleeves: Ruffled robe sleeves. Footwear: Lace-top stockings with pink bows. Accessories: Black choker, black bow hair clips. Hairstyle: Very long loose wavy hair with black bow clips. Pose: Hand on hip.",
-   "img": "images/i1791374079246-9dc61daf.jpg",
-   "fav": false,
-   "nai": "black lace teddy, halter neck, cleavage, sheer black robe, ruffles, lace-top thighhighs, pink bows, black choker, hair bow, very long hair, wavy hair, hand on hip"
-  },
-  {
    "id": "i1791374263174",
    "cat": "c1791304657455",
    "desc": "Main color: Pink / white / cream. Outfit: Pink gingham one-piece bodysuit with a heart cutout at the neckline, off-shoulder puffed sleeves and side lace-up cutouts, worn with pink bow-print tights, chunky cable-knit leg warmers and platform sneakers. Fabric / transparency: The bodysuit is light checked cotton, opaque. The tights are pink with small white bow prints and look mostly opaque. The leg warmers are chunky cream cable knit. Cutouts / straps: Heart-shaped cutout over the cleavage, thin ruffled straps over off-shoulder puffed sleeves, open side cutouts at the waist with criss-cross ribbon lacing, ruffle trim on the high-cut leg openings. Figure: Full, large bust; narrow waist; wide hips and soft thighs. Silhouette: Sweet and cute, a fitted one-piece with chunky legwear. Length: Bodysuit ends at the hips with a high leg cut, tights full-length, leg warmers cover the lower legs. Sleeves: Short puffed off-shoulder sleeves with ruffled edges. Footwear: Pink and white chunky platform sneakers with pink laces. Accessories: Thin pink choker with a heart charm, beaded and ribbon bracelets on both wrists, pink ribbon bows on the leg warmers. Hairstyle: Very long knee-length loose wavy hair with big curly ends, center part, no hair accessories.",
@@ -889,14 +886,6 @@
    "desc": "Main color: Pink / white / pearl. Outfit: Pink off-shoulder gown with a ruffle-edged sweetheart bodice, a button-front lace corset, an asymmetrical wrap skirt with a white ruffle trim, a high front slit and a long pleated train with pearls along the hem. Fabric / transparency: The bodice is matte opaque fabric with lace corset panel. The sleeves are semi-sheer with ruffles. The skirt is soft chiffon, pleated and semi-transparent at the train. Cutouts / straps: Off-the-shoulder neckline with deep cleavage, no straps, a high slit exposing the leg. Figure: Very full, large bust; narrow waist; soft hips and long legs. Silhouette: Romantic gown, fitted on top with a flowing asymmetric skirt and train. Length: Front slit reaches the upper thigh, the back train reaches the floor. Sleeves: Short puffed ruffled sleeves worn off the shoulders. Footwear: Pink pointed high heels with ankle ribbon bows. Accessories: Small silver tiara; multi-strand pearl necklace; pearls scattered on the hem. Hairstyle: Very long, loose, center-parted hair with big spiral curls and waves, with a small silver tiara on top of the head.",
    "img": "images/i1791391349448-9f28a42b.jpg",
    "fav": false
-  },
-  {
-   "id": "i1791391394629",
-   "cat": "c1791370377078",
-   "desc": "Main color: White / pink. Outfit: White lace halter babydoll with detached chunky knit sleeves. Fabric / transparency: Lace with an opaque lining, chunky knit. Cutouts / straps: Halter neck, cleavage. Figure: Very full, large bust; narrow waist; wide hips and thick, soft thighs. Silhouette: Short flowy babydoll. Length: Upper thigh. Sleeves: Detached chunky knit sleeves. Footwear: Pink and white striped thigh-highs with bow slippers. Accessories: Lace garters with pink bows. Hairstyle: Very long loose wavy hair, center part. Pose: Standing, three-quarter view, a hand at the cheek.",
-   "img": "images/i1791391394629-57392141.jpg",
-   "fav": false,
-   "nai": "white lace babydoll, halter neck, cleavage, detached sleeves, knit sleeves, lace garter, pink bows, striped thighhighs, bow slippers, very long hair, wavy hair, center part, three-quarter view, hand on own cheek"
   },
   {
    "id": "i1791533038191",
@@ -2681,6 +2670,54 @@
    "img": "images/i1796904356111-ce8c961b.jpg",
    "fav": false,
    "nai": "bear onesie, animal costume, kigurumi, animal hood, hood up, bear ears, bear tail, cream belly, buttons, heart patch, sleeves past fingers, bear slippers, very long hair, wavy hair, arm up, stretching, rubbing eye, one eye closed, sleepy, cute pajamas"
+  },
+  {
+   "id": "i1791374079246",
+   "cat": "c1796904538370",
+   "desc": "Main color: Black / pink. Outfit: Black floral lace halter teddy under a sheer black ruffled robe. Fabric / transparency: Lace with an opaque lining, sheer chiffon robe. Cutouts / straps: Halter neck, cleavage. Figure: Very full, large bust; narrow waist; wide hips and thick, soft thighs. Silhouette: Fitted teddy with a floaty robe. Length: High-cut teddy, robe to mid-thigh. Sleeves: Ruffled robe sleeves. Footwear: Lace-top stockings with pink bows. Accessories: Black choker, black bow hair clips. Hairstyle: Very long loose wavy hair with black bow clips. Pose: Hand on hip.",
+   "img": "images/i1791374079246-9dc61daf.jpg",
+   "fav": false,
+   "nai": "black lace teddy, halter neck, cleavage, sheer black robe, ruffles, lace-top thighhighs, pink bows, black choker, hair bow, very long hair, wavy hair, hand on hip"
+  },
+  {
+   "id": "i1791391394629",
+   "cat": "c1796904538370",
+   "desc": "Main color: White / pink. Outfit: White lace halter babydoll with detached chunky knit sleeves. Fabric / transparency: Lace with an opaque lining, chunky knit. Cutouts / straps: Halter neck, cleavage. Figure: Very full, large bust; narrow waist; wide hips and thick, soft thighs. Silhouette: Short flowy babydoll. Length: Upper thigh. Sleeves: Detached chunky knit sleeves. Footwear: Pink and white striped thigh-highs with bow slippers. Accessories: Lace garters with pink bows. Hairstyle: Very long loose wavy hair, center part. Pose: Standing, three-quarter view, a hand at the cheek.",
+   "img": "images/i1791391394629-57392141.jpg",
+   "fav": false,
+   "nai": "white lace babydoll, halter neck, cleavage, detached sleeves, knit sleeves, lace garter, pink bows, striped thighhighs, bow slippers, very long hair, wavy hair, center part, three-quarter view, hand on own cheek"
+  },
+  {
+   "id": "i1796904538370",
+   "cat": "c1796904538370",
+   "desc": "Main color: Black. Outfit: Black glossy patent corset with front busk hooks and boning, strapless sweetheart cups, black lace hip trim, black panties and a garter belt with suspenders. Fabric / transparency: Shiny opaque vinyl-like corset, black lace, sheer black stockings. Cutouts / straps: Strapless with deep cleavage, suspender straps. Figure: Very full, large bust; narrow waist; wide hips and thick, soft thighs. Silhouette: Tightly cinched waist. Length: Corset to the hips. Sleeves: Long black satin opera gloves. Footwear: Sheer black lace-top thigh-high stockings with big black satin bows and black pointed stilettos. Accessories: Black lace choker with a small pendant. Hairstyle: Very long loose wavy hair, center part. Pose: Hand on hip, other hand running through the hair.",
+   "img": "images/i1796904538370-1cb6215c.jpg",
+   "fav": false,
+   "nai": "black corset, patent leather corset, strapless, sweetheart neckline, cleavage, black panties, garter belt, garter straps, black elbow gloves, black thighhighs, lace-top thighhighs, thighhighs bows, black stiletto heels, lace choker, very long hair, wavy hair, center part, hand on hip, hand in own hair, lingerie"
+  },
+  {
+   "id": "i1796904538426",
+   "cat": "c1796904538370",
+   "desc": "Main color: Deep red. Outfit: Deep red floral lace bra set: underwire lace bra and lace panties, under a long sheer red chiffon robe with a huge fluffy feather collar slipping off the shoulders. Fabric / transparency: Embroidered lace, sheer flowing chiffon robe, marabou feathers. Cutouts / straps: Thin straps, deep cleavage, bare midriff. Figure: Very full, large bust; narrow waist; wide hips and thick, soft thighs. Silhouette: Lingerie set under a floor-length open robe with a train. Length: Robe to the floor. Sleeves: Long sheer robe sleeves. Footwear: Red pointed heels with white feather pompoms. Accessories: Red lace thigh garter, heart pendant necklace. Hairstyle: Very long loose wavy hair, center part. Pose: Legs crossed at the ankles, one hand at the collarbone.",
+   "img": "images/i1796904538426-b217ef14.jpg",
+   "fav": false,
+   "nai": "red lace bra, red lace panties, floral lace, lingerie set, cleavage, midriff, sheer red robe, chiffon robe, feather boa, fur collar, off shoulder, long robe, thigh garter, red heels, pompom shoes, heart necklace, very long hair, wavy hair, center part, crossed legs, hand on own chest, lingerie"
+  },
+  {
+   "id": "i1796904538463",
+   "cat": "c1796904538370",
+   "desc": "Main color: Pastel pink / white. Outfit: Pastel pink satin bra with ruffled lace edges and a center bow, matching ruffled lace panties and a pink garter belt with suspenders. Fabric / transparency: Glossy satin and lace, sheer white stockings. Cutouts / straps: Thin straps, deep cleavage, bare midriff. Figure: Very full, large bust; narrow waist; wide hips and thick, soft thighs. Silhouette: Sweet frilly lingerie set. Length: Panties. Sleeves: Sleeveless. Footwear: White sheer thigh-high stockings with lace tops and pink bows, pink satin platform heels with ankle-strap bows. Accessories: Pink pearl choker, pink satin bow in the hair. Hairstyle: High voluminous wavy ponytail with a big pink satin bow. Pose: Leaning forward, hands clasped behind the back.",
+   "img": "images/i1796904538463-39916d9f.jpg",
+   "fav": false,
+   "nai": "pink bra, satin bra, frilled bra, center bow, pink panties, frilled panties, garter belt, garter straps, cleavage, midriff, white thighhighs, lace-top thighhighs, thighhighs bows, pink platform heels, ankle bow, pearl choker, high ponytail, hair bow, leaning forward, arms behind back, lingerie"
+  },
+  {
+   "id": "i1796904538495",
+   "cat": "c1796904538370",
+   "desc": "Main color: Ivory / pearl. Outfit: Bridal lingerie: ivory lace bustier corset with pearl strands draped across the bust and waist, ivory lace panties, and a long sheer ivory robe with puffed sleeves open and trailing on the floor. Fabric / transparency: Lace, sheer tulle robe. Cutouts / straps: Strapless with cleavage, bare thighs. Figure: Very full, large bust; narrow waist; wide hips and thick, soft thighs. Silhouette: Cinched corset under a sweeping robe. Length: Robe to the floor with a train. Sleeves: Long sheer puffed robe sleeves slipping off the shoulders. Footwear: Ivory sheer lace-top thigh-high stockings, gold pointed heels. Accessories: Lace garter with a pearl chain, pearl drop earrings, pearl hair vine. Hairstyle: Very long loose wavy hair with a pearl hair vine. Pose: Walking, one arm raised to the head.",
+   "img": "images/i1796904538495-536e71a7.jpg",
+   "fav": false,
+   "nai": "ivory corset, lace bustier, pearl chains, strapless, cleavage, ivory panties, sheer robe, long robe, puffy sleeves, white thighhighs, lace-top thighhighs, thigh garter, pearl chain, gold heels, pearl earrings, pearl hair ornament, very long hair, wavy hair, walking, arm up, hand on own head, bridal lingerie"
   }
  ]
 }
