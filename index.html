@@ -751,6 +751,19 @@ body.sky[data-vibe=noir] .it .ph{filter:grayscale(.85);transition:filter .4s}bod
 .zh .o-acts{position:relative;margin-top:30px}
 @media(max-width:640px){.zh .zl,.zh .zr{display:none}.zar a{width:calc(50% - 8px)}}
 .zsh{display:flex;flex-direction:column}.zsh .zl{order:3}.v-noir .zsh .zl{order:0}
+.zhn{display:flex;align-items:center;justify-content:center;gap:10px;margin:12px auto 0}
+.zhn button{width:40px;height:40px;border-radius:50%;border:1px solid var(--oe);font-size:20px;color:var(--ztx)}
+.zhn span{min-width:180px;text-align:center;font:600 22px 'Cinzel',serif;letter-spacing:.12em;color:var(--ztx);cursor:pointer}
+.zhn span:hover{color:var(--za)}
+.zhc .zrow{grid-template-columns:repeat(auto-fit,minmax(0,1fr))}
+.zhc .zttl{font-family:'Cinzel',serif;font-size:6cqw;letter-spacing:.1em;transform:none;top:6%;left:55%;width:44%}.zhc .ztags{top:5%;left:5%}
+@media(max-width:700px){.zhc .zttl{font-size:11cqw}}
+.zhome2{width:min(1180px,calc(100% - 24px));margin:0 auto;padding:30px 0 40px;text-align:center}
+.thm{position:fixed;z-index:60;display:flex;flex-direction:column;gap:4px;padding:6px;border-radius:18px;background:rgba(20,16,24,.92);border:1px solid rgba(255,255,255,.2);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);box-shadow:0 20px 50px rgba(0,0,0,.5)}
+.thm button{display:flex;align-items:center;gap:10px;padding:9px 14px;border-radius:12px;font:600 13.5px Manrope,sans-serif;color:#f4efe8;text-align:left;white-space:nowrap}
+.thm button:hover{background:rgba(255,255,255,.1)}
+.thm button.on{background:#fff;color:#17120d}
+.thm i{width:14px;height:14px;border-radius:50%;flex:none}
 </style>
 </head>
 <body class="select">
@@ -786,7 +799,7 @@ body.sky[data-vibe=noir] .it .ph{filter:grayscale(.85);transition:filter .4s}bod
   <button class="nv" data-go="shelf" onclick="go('shelf')"><span class="t">Полки<small>shelves</small></span><span class="ic"><svg viewBox="0 0 24 24"><path d="M4 6h16M4 12h16M4 18h16"/></svg></span></button>
   <button class="nv" data-go="find" onclick="clearF();go('find')"><span class="t">Образы<small>all looks</small></span><span class="ic"><svg viewBox="0 0 24 24"><circle cx="11" cy="11" r="6"/><path d="M20 20l-4.5-4.5"/></svg></span></button>
   <button class="nv" data-go="fav" onclick="go('fav')"><span class="t">Любимое<small>favorites</small></span><span class="ic"><svg viewBox="0 0 24 24"><path d="M12 20s-7-4.5-7-10a4 4 0 0 1 7-2.6A4 4 0 0 1 19 10c0 5.5-7 10-7 10z"/></svg></span></button>
-  <div class="tools"><button class="tb thb" onclick="setTheme(nextTh())" title="Сменить тему"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="8.5"/><path d="M12 3.5a8.5 8.5 0 0 0 0 17z" fill="currentColor"/></svg></button><button class="tb" onclick="pull()" title="Обновить с GitHub"><svg viewBox="0 0 24 24"><path d="M12 4v12M7 11l5 5 5-5M4 20h16"/></svg></button><button class="tb pushb ed" id="bPush" onclick="push()" title="Сохранить на GitHub"><svg viewBox="0 0 24 24"><path d="M12 16V4M7 9l5-5 5 5M4 20h16"/></svg></button><button class="tb" onclick="openGh()" title="Настройки GitHub"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="3"/><path d="M12 2v3M12 19v3M2 12h3M19 12h3M4.9 4.9 7 7M17 17l2.1 2.1M4.9 19.1 7 17M17 7l2.1-2.1"/></svg></button></div>
+  <div class="tools"><button class="tb thb" onclick="event.stopPropagation();thMenu(this)" title="Сменить тему"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="8.5"/><path d="M12 3.5a8.5 8.5 0 0 0 0 17z" fill="currentColor"/></svg></button><button class="tb" onclick="pull()" title="Обновить с GitHub"><svg viewBox="0 0 24 24"><path d="M12 4v12M7 11l5 5 5-5M4 20h16"/></svg></button><button class="tb pushb ed" id="bPush" onclick="push()" title="Сохранить на GitHub"><svg viewBox="0 0 24 24"><path d="M12 16V4M7 9l5-5 5 5M4 20h16"/></svg></button><button class="tb" onclick="openGh()" title="Настройки GitHub"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="3"/><path d="M12 2v3M12 19v3M2 12h3M19 12h3M4.9 4.9 7 7M17 17l2.1 2.1M4.9 19.1 7 17M17 7l2.1-2.1"/></svg></button></div>
 </div>
 
 <div id="view"></div>
@@ -1349,7 +1362,7 @@ const H_=id=>HERO[id]||{s:'',mood:'',ic:'<circle cx="12" cy="12" r="6"/>'};
 const SPRIG='<svg viewBox="0 0 24 24"><path d="M3 18c6-1 12-6 18-14"/><path d="M8 15c-1-2 0-4 2-5M12 12c-1-2 0-4 2-5M16 8c-1-2 0-3 1-4M9 15c2 0 4 1 5 3M13 11c2 0 4 1 5 2"/></svg>';
 const SV=p=>`<svg viewBox="0 0 24 24">${p}</svg>`;
 const T_PULL=SV('<path d="M12 4v12M7 11l5 5 5-5M4 20h16"/>'),T_PUSH=SV('<path d="M12 16V4M7 9l5-5 5 5M4 20h16"/>'),T_GEAR=SV('<circle cx="12" cy="12" r="3"/><path d="M12 2v3M12 19v3M2 12h3M19 12h3M4.9 4.9 7 7M17 17l2.1 2.1M4.9 19.1 7 17M17 7l2.1-2.1"/>');
-const tools=()=>`<div class="tools"><button class="tb thb" onclick="setTheme(nextTh())" title="Сменить тему">${T_THEME}</button><button class="tb" onclick="pull()" title="Обновить с GitHub">${T_PULL}</button><button class="tb pushb ed" onclick="push()" title="Сохранить на GitHub">${T_PUSH}</button><button class="tb" onclick="openGh()" title="Настройки GitHub">${T_GEAR}</button></div>`;
+const tools=()=>`<div class="tools"><button class="tb thb" onclick="event.stopPropagation();thMenu(this)" title="Сменить тему">${T_THEME}</button><button class="tb" onclick="pull()" title="Обновить с GitHub">${T_PULL}</button><button class="tb pushb ed" onclick="push()" title="Сохранить на GitHub">${T_PUSH}</button><button class="tb" onclick="openGh()" title="Настройки GitHub">${T_GEAR}</button></div>`;
 let BV='k',LIST=[],detPushed=false;try{BV=localStorage.getItem('wbv')==='w'?'w':'k'}catch(e){}
 const CAM={};
 
@@ -1795,18 +1808,49 @@ function sChar(){
     ${fresh.length?`<div class="sec c"><div class="ln"></div><h2>Новое у ${esc(c.name)}</h2><div class="ln"></div></div><div class="grid">${fresh.map(card).join('')}</div>`:''}</main>`;
   onresize=null;WALLKEY=null;
 }
+let HK=0;
 function sHome(){
-  const H=S.chars,d=new Date();
-  $('view').innerHTML=`<section class="zh">${zDots('home',260,true,.35)}
-    <div class="zl">Wardrobe<br>of<br>Heroes<br>${pad(H.length)}<sup>th</sup><small>${d.getFullYear()}<br>${d.getDate()}/${d.getMonth()+1}</small></div>
-    <div class="zr"><b>${S.items.length} образов</b>${H.map(c=>esc(c.name)).join('<br>')}</div>
-    <div class="spk">✦</div><h1>Небосвод</h1><p>гардероб героев · созвездия · образы</p>
-    <div class="zfr">${H.map((c,i)=>`<a onclick="enterChar('${c.id}')" title="${esc(c.name)}"><svg viewBox="0 0 30 40">${zConst(c.id,30,40,5)}</svg></a>`).join('')}</div>
-    <div class="zar">${H.map(c=>`<a style="background-image:url('${vFig(c)||c.img||heroImg(c)}');--c:${accOf(c)}" onclick="enterChar('${c.id}')"><svg viewBox="0 0 100 80" preserveAspectRatio="none">${zConst(c.id,100,80,6)}</svg><div><b>${esc(c.name)}</b><span>${VIBES[vibeOf(c)].n} · ${itemsOf(c.id).length} ${pl(itemsOf(c.id).length,'образ','образа','образов')}</span></div></a>`).join('')}</div>
-    <div class="o-acts"><button class="lnk2" onclick="go('all')">все образы</button><button class="lnk2" onclick="openFavAll()">любимое</button><button class="lnk2 ed" onclick="openCh()">+ герой</button></div>
-  </section>`+(H.length?'':`<div class="empty">Здесь пока пусто.<button class="pbtn ed" onclick="openCh()">+ добавить героя</button></div>`);
-  onresize=null;WALLKEY=null;
+  const H=S.chars;if(!H.length){$('view').innerHTML=`<div class="empty">Здесь пока пусто.<button class="pbtn ed" onclick="openCh()">+ добавить героя</button></div>`;onresize=null;WALLKEY=null;return}
+  HK=((HK%H.length)+H.length)%H.length;const f=H[HK],acc=accOf(f),r=zRng('home'+f.id),d=new Date();
+  document.body.style.setProperty('--za',acc);document.body.dataset.vibe='cosmos';
+  const figOf=c=>vFig(c)||c.img||heroImg(c);
+  const strips=Array.from({length:7},(_,k)=>{if(k===3)return `<i class="ac" style="--dy:${(r()*6-3).toFixed(1)}%"></i>`;const c=H[(k<3?k:k-1)%H.length];
+    return `<i style="background-image:url('${figOf(c)}');background-position:50% 12%;background-size:auto 150%;--dy:${(r()*10-5).toFixed(1)}%;cursor:pointer;pointer-events:auto" onclick="enterChar('${c.id}')" title="${esc(c.name)}"></i>`}).join('');
+  const N=S.items.length;
+  $('view').innerHTML=`<section class="zc v-cosmos zhc"><div class="zst">
+    ${zDots('home',140,true)}
+    <svg class="zcon" viewBox="0 0 160 100" preserveAspectRatio="xMidYMid slice">${zConst('home',160,100,8)}</svg>
+    <div class="zwm">wardrobe<br>of heroes<br>stella stellae</div>
+    <div class="zstrips">${strips}</div>
+    <div class="ztags"><span>WARDROBE</span><span>${pad(H.length)} HEROES</span></div>
+    <div class="zburst b2">${zBurst('sparkle','home2')}</div>
+    <div class="zburst b1">${zBurst('sparkle','home')}</div>
+    <div class="zback"></div>
+    <div class="zfig" style="--im:url('${figOf(f)}');cursor:pointer;pointer-events:auto" onclick="enterChar('${f.id}')"></div>
+    <h1 class="zttl">Небосвод</h1>
+    <div class="zwin" style="cursor:pointer;pointer-events:auto" onclick="enterChar('${f.id}')"><b>◉ ${esc(f.name.slice(0,3).toUpperCase())}</b><div class="im" style="background-image:url('${vBg(f)||heroImg(f)}');background-position:50% 50%"></div></div>
+    <div class="zbox"><b>Catalogus · ${esc(f.name)}</b><p>${esc(roleOf(f))}</p><em>Герои:</em><ul>${H.map(c=>`<li style="cursor:pointer;pointer-events:auto${c.id===f.id?';color:var(--za)':''}" onclick="enterChar('${c.id}')">${esc(c.name)}</li>`).join('')}</ul></div>
+    <div class="zcirc">${zCirc('wardrobe of heroes · '+H.map(c=>c.name).join(' · ')+' · ','home')}</div>
+    <div class="zbar b1">${zBar('home')}<span>${zNum(N+'0'+H.length).replace(/(\d{3})(\d{9})/,'$1-$2')}</span></div>
+    <div class="zvol">${N} образов</div>
+    <div class="zbar b2">${zBar('home2')}<span>${S.cats.length}-${pad(d.getMonth()+1)}${d.getFullYear()}</span></div>
+    <div class="zdate"><i>${pad(HK+1)}</i>${pad(d.getDate())}/${pad(d.getMonth()+1)}</div>
+    <div class="zsub">${esc(f.name)} · ${esc(VIBES[vibeOf(f)].n.toLowerCase())} · ${itemsOf(f.id).length} ${pl(itemsOf(f.id).length,'образ','образа','образов')}</div>
+    <div class="zrule"></div>
+  </div>
+  <div class="zhn"><button onclick="HK--;sHome()" aria-label="Предыдущий">‹</button><span onclick="enterChar('${f.id}')">${esc(f.name)}</span><button onclick="HK++;sHome()" aria-label="Следующий">›</button></div>
+  </section>
+  <div class="zhome2"><div class="zar">${H.map(c=>`<a style="background-image:url('${figOf(c)}');--c:${accOf(c)}" onclick="enterChar('${c.id}')"><svg viewBox="0 0 100 80" preserveAspectRatio="none">${zConst(c.id,100,80,6)}</svg><div><b>${esc(c.name)}</b><span>${VIBES[vibeOf(c)].n} · ${itemsOf(c.id).length} ${pl(itemsOf(c.id).length,'образ','образа','образов')}</span></div></a>`).join('')}</div>
+    <div class="o-acts"><button class="lnk2" onclick="go('all')">все образы</button><button class="lnk2" onclick="openFavAll()">любимое</button><button class="lnk2 ed" onclick="openCh()">+ герой</button></div></div>`;
+  onresize=null;WALLKEY=d=>{HK+=d;sHome()};
 }
+function thMenu(btn){const old=qs('.thm');if(old){old.remove();return}
+  const m=document.createElement('div');m.className='thm';
+  m.innerHTML=[['arc','Архив','#b8975a'],['oly','Олимп','#f3d49c'],['sky','Небосвод','#8b86e0']].map(([k,n,c])=>`<button class="${THM===k?'on':''}" data-t="${k}"><i style="background:${c}"></i>${n}</button>`).join('');
+  document.body.appendChild(m);const b=btn.getBoundingClientRect();
+  m.style.top=(b.bottom+8)+'px';m.style.left=Math.max(8,Math.min(innerWidth-m.offsetWidth-8,b.right-m.offsetWidth))+'px';
+  m.onclick=e=>{const t=e.target.closest('button');if(!t)return;m.remove();setTheme(t.dataset.t)};
+  setTimeout(()=>addEventListener('click',function off(e){if(!m.contains(e.target)){m.remove();removeEventListener('click',off,true)}},true),0)}
 
 {const a=migrate(),b=clean();if(a||b)mark(true)}
 if(!S.chars.length)PENDING=location.hash||'#/';
