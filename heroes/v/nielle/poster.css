@@ -1,0 +1,83 @@
+/* Nielle — Down the Rabbit Hole · layered poster. Layout units: left/top in % of the poster, sizes in cqw (1cqw = 1% of poster width). */
+@font-face{font-family:'NP Bodoni';src:url('bodoni-moda-latin-600-normal.woff2') format('woff2');font-weight:600;font-style:normal;font-display:swap}
+@font-face{font-family:'NP Bodoni';src:url('bodoni-moda-latin-400-normal.woff2') format('woff2');font-weight:400;font-style:normal;font-display:swap}
+@font-face{font-family:'NP Bodoni';src:url('bodoni-moda-latin-400-italic.woff2') format('woff2');font-weight:400;font-style:italic;font-display:swap}
+@font-face{font-family:'NP Bodoni';src:url('bodoni-moda-latin-600-italic.woff2') format('woff2');font-weight:600;font-style:italic;font-display:swap}
+@font-face{font-family:'NP Oswald';src:url('oswald-latin-700-normal.woff2') format('woff2');font-weight:700;font-display:swap}
+@font-face{font-family:'NP Oswald';src:url('oswald-latin-500-normal.woff2') format('woff2');font-weight:500;font-display:swap}
+@font-face{font-family:'NP Mono';src:url('space-mono-latin-400-normal.woff2') format('woff2');font-weight:400;font-display:swap}
+
+.np{--bur:#821D36;--che:#B82D4D;--pink:#EFA8BF;--iv:#F3E9DA;--blue:#91C0D4;--ink:#29232B;
+  position:relative;width:100%;aspect-ratio:16/9;container-type:inline-size;overflow:hidden;background:var(--ink);color:var(--iv);isolation:isolate;user-select:none;-webkit-user-select:none}
+.np>*{position:absolute}
+.np img{display:block;pointer-events:none}
+/* 01 base */
+.np-bg{inset:-2%;width:104%;height:104%;object-fit:cover;object-position:50% 46%;filter:saturate(.92) brightness(.82) contrast(1.05)}
+.np-tone{inset:0;background:radial-gradient(ellipse 62% 70% at 50% 46%,transparent 35%,rgba(41,35,43,.55) 75%,rgba(41,35,43,.92)),linear-gradient(90deg,rgba(130,29,54,.45),transparent 30%,transparent 70%,rgba(130,29,54,.4));mix-blend-mode:multiply}
+/* 02 grid + curves behind */
+.np-grid{inset:0;opacity:.13;background:linear-gradient(90deg,var(--iv) 1px,transparent 1px) 0 0/8.3333% 100%,linear-gradient(180deg,var(--iv) 1px,transparent 1px) 0 0/100% 14.2857%}
+.np-svg{inset:0;width:100%;height:100%;overflow:visible;pointer-events:none}
+.np-svg .l{fill:none;stroke:var(--iv);stroke-width:1.2;opacity:.55}
+.np-svg .lt{fill:none;stroke:var(--iv);stroke-width:.6;opacity:.45}
+.np-svg .lc{fill:none;stroke:var(--che);stroke-width:7;stroke-linecap:round;opacity:.85}
+.np-svg .ld{fill:none;stroke:var(--pink);stroke-width:1.4;stroke-dasharray:2 9;stroke-linecap:round;opacity:.8}
+/* props */
+.np-p{width:calc(var(--w)*1cqw);left:calc(var(--x)*1%);top:calc(var(--y)*1%);transform:rotate(calc(var(--r,0)*1deg));z-index:var(--z,5);filter:drop-shadow(0 .5cqw .9cqw rgba(41,35,43,.55))}
+.np-p img{width:100%;height:auto}
+.np-p.soft{filter:blur(.12cqw) drop-shadow(0 .4cqw .8cqw rgba(41,35,43,.5)) brightness(.9)}
+/* 06 main illustration — kept whole, feathered into the vortex */
+.np-main{left:30.6%;top:-1%;width:38.8cqw;height:102%;z-index:3;
+  -webkit-mask:linear-gradient(90deg,transparent,#000 13%,#000 87%,transparent),linear-gradient(180deg,transparent,#000 4%,#000 84%,transparent);-webkit-mask-composite:source-in;
+  mask:linear-gradient(90deg,transparent,#000 13%,#000 87%,transparent) intersect,linear-gradient(180deg,transparent,#000 4%,#000 84%,transparent)}
+.np-main img{width:100%;height:100%;object-fit:cover;object-position:50% 34%}
+/* typography */
+.np-name{left:2.6%;top:72.5%;z-index:6;margin:0;font:600 15.2cqw/1 'NP Bodoni','Bodoni Moda',Didot,serif;letter-spacing:-.01em;color:var(--iv);white-space:nowrap;text-shadow:0 .5cqw 1.8cqw rgba(41,35,43,.55)}
+.np-name.reg{color:var(--pink);opacity:.75;transform:translate(.32cqw,.22cqw);z-index:5;text-shadow:none;mix-blend-mode:screen}
+.np-name.reg2{color:var(--blue);opacity:.35;transform:translate(-.22cqw,-.12cqw);z-index:5;text-shadow:none;mix-blend-mode:screen}
+.np-cur{left:3.1%;top:40.5%;z-index:6;font:italic 400 2.9cqw/1 'NP Bodoni','Bodoni Moda',serif;color:var(--pink)}
+.np-down{left:3.2%;top:46.4%;z-index:6;font:700 2.7cqw/1 'NP Oswald','Oswald',Impact,sans-serif;letter-spacing:.06em;color:var(--iv);text-transform:uppercase}
+.np-down b{color:var(--pink);font-weight:700}
+.np-mono{z-index:7;font:400 .78cqw/1.55 'NP Mono','Space Mono',monospace;letter-spacing:.08em;color:var(--iv);text-transform:uppercase;white-space:nowrap}
+.np-mono i{font-style:normal;color:var(--pink)}
+.np-mono.tl{left:3.2%;top:3.6%}
+.np-mono.ml{left:3.3%;top:53.4%}
+.np-mono.tr{right:2.2%;top:30%;text-align:right}
+.np-mono.br{right:2.2%;bottom:2.4%;text-align:right;z-index:9}
+.np-rule{left:3.2%;top:51.9%;width:24cqw;height:.18cqw;background:var(--iv);z-index:6;opacity:.85}
+.np-rule::after{content:'';position:absolute;right:0;top:-.35cqw;width:.9cqw;height:.9cqw;border-radius:50%;background:var(--che)}
+.np-vt{right:1.4%;top:36%;z-index:7;writing-mode:vertical-rl;font:500 1.55cqw/1 'NP Oswald','Oswald',sans-serif;letter-spacing:.42em;color:var(--iv)}
+.np-vt2{right:3.5%;top:36.4%;z-index:7;writing-mode:vertical-rl;font:400 .74cqw/1 'NP Mono','Space Mono',monospace;letter-spacing:.3em;color:var(--pink)}
+.np-suits{left:3.2%;top:9%;z-index:7;font:400 1.3cqw/1 'NP Bodoni',serif;letter-spacing:.5em;color:var(--pink)}
+.np-suits b{color:var(--iv);font-weight:400}
+.np-num{left:61.8%;top:66.5%;z-index:6;font:400 .9cqw/1 'NP Mono',monospace;letter-spacing:.2em;color:var(--iv);writing-mode:vertical-rl;opacity:.9}
+/* ring around the pocket watch */
+.np-ring{width:17cqw;height:17cqw;left:calc(78.6% - 8.5cqw);top:calc(14.1% - 8.5cqw);z-index:4}
+.np-ring svg{width:100%;height:100%;display:block;overflow:visible}
+.np-ring text{fill:var(--iv);font:400 5.2px 'NP Mono','Space Mono',monospace;letter-spacing:1.6px}
+.np-ring .c{fill:none;stroke:var(--iv);stroke-width:.35;opacity:.7}
+.np-ring .tk{stroke:var(--pink);stroke-width:.5}
+/* stars */
+.np-st{z-index:8;width:calc(var(--s)*1cqw);left:calc(var(--x)*1%);top:calc(var(--y)*1%);pointer-events:none}
+.np-st svg{display:block;width:100%;height:auto;overflow:visible}
+.np-st path{fill:var(--iv)}
+.np-st.p path{fill:var(--pink)}
+/* paws */
+.np-paws{inset:0;width:100%;height:100%;z-index:7;pointer-events:none}
+.np-paws g{fill:var(--iv);opacity:.92}.np-paws{filter:drop-shadow(0 .15cqw .3cqw rgba(41,35,43,.7))}
+/* 12 print texture */
+.np-grain{inset:0;z-index:20;pointer-events:none;opacity:.22;mix-blend-mode:overlay;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='240' height='240'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='2' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 .5 0 0 0 0 .5 0 0 0 0 .5 0 0 0 1.2 -.1'/%3E%3C/filter%3E%3Crect width='240' height='240' filter='url(%23n)'/%3E%3C/svg%3E");background-size:12cqw}
+.np-dots{z-index:4;pointer-events:none;opacity:.5;background:radial-gradient(circle,var(--pink) 32%,transparent 36%) 0 0/.7cqw .7cqw;-webkit-mask:radial-gradient(closest-side,#000 30%,transparent);mask:radial-gradient(closest-side,#000 30%,transparent)}
+.np-frame{inset:1.6% .9%;border:1px solid rgba(243,233,218,.42);z-index:9;pointer-events:none}
+
+/* motion (site only) */
+@keyframes np-spin{to{transform:rotate(360deg)}}
+@keyframes np-tw{0%,100%{opacity:.25;transform:scale(.6) rotate(0)}50%{opacity:1;transform:scale(1) rotate(25deg)}}
+@keyframes np-bob{0%,100%{translate:0 0}50%{translate:0 -.6cqw}}
+@keyframes np-fall{0%,100%{translate:0 0;rotate:0deg}50%{translate:.4cqw .9cqw;rotate:4deg}}
+@keyframes np-paw{0%,8%{opacity:0}14%,62%{opacity:.9}80%,100%{opacity:0}}
+.np.live .np-ring svg{animation:np-spin 48s linear infinite}
+.np.live .np-st svg{animation:np-tw var(--d,3.2s) ease-in-out infinite;animation-delay:var(--dl,0s);transform-origin:50% 50%}
+.np.live .np-p.bob{animation:np-bob 5.5s ease-in-out infinite;animation-delay:var(--dl,0s)}
+.np.live .np-p.fall{animation:np-fall 7s ease-in-out infinite;animation-delay:var(--dl,0s)}
+.np.live .np-paws g{opacity:0;animation:np-paw 7s ease-in-out infinite;animation-delay:var(--dl,0s)}
+@media(prefers-reduced-motion:reduce){.np.live *{animation:none!important}.np.live .np-paws g{opacity:.88}}

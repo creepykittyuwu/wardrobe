@@ -537,6 +537,7 @@ body.sky dialog select{width:100%;margin-top:10px;padding:10px 12px;font:14px Ma
 
 /* ---------- the collage ---------- */
 .zc{width:min(1180px,calc(100% - 24px));margin:14px auto 0}
+.zc>.np{box-shadow:0 30px 80px rgba(0,0,0,.45)}
 .zst{position:relative;aspect-ratio:1100/600;container-type:inline-size;overflow:hidden;background:var(--zbg);color:var(--ztx);user-select:none;-webkit-user-select:none}
 .zst::before{content:'';position:absolute;inset:2.2%;border:1px solid color-mix(in srgb,var(--ztx) 26%,transparent);pointer-events:none;z-index:9}
 .zst>*{position:absolute}
@@ -765,6 +766,8 @@ body.sky[data-vibe=noir] .it .ph{filter:grayscale(.85);transition:filter .4s}bod
 .thm button.on{background:#fff;color:#17120d}
 .thm i{width:14px;height:14px;border-radius:50%;flex:none}
 </style>
+<link rel="stylesheet" href="heroes/v/nielle/poster.css">
+<script src="heroes/v/nielle/poster.js"></script>
 </head>
 <body class="select">
 <svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs>
@@ -1769,6 +1772,7 @@ function zCollage(c){
   const recent=its.slice(-8).reverse();
   const row=[`<a class="pt" style="background-image:url('${port}')" onclick="openCh('${c.id}')" title="${esc(c.name)}"></a>`,...recent.map(i=>`<a style="background-image:url('${i.img}')" onclick="openItem('${i.id}')"></a>`)].slice(0,9).join('');
   const d=new Date(),dd=pad(d.getDate())+'/'+pad(d.getMonth()+1);
+  if(c.id==='ch1'&&window.npPoster)return `<section class="zc v-${v}">${npPoster('heroes/v/nielle/',true)}<div class="zrow">${row}</div></section>`;
   return `<section class="zc v-${v}"><div class="zst">
     ${zDots(c.id,v==='cosmos'||v==='gem'?140:90,v==='cosmos'||v==='gem')}
     <svg class="zcon" viewBox="0 0 160 100" preserveAspectRatio="xMidYMid slice">${zConst(c.id,160,100,7)}</svg>
