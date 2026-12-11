@@ -1093,6 +1093,10 @@ const qs=s=>document.querySelector(s),qsa=s=>[...document.querySelectorAll(s)];
 const pad=n=>String(n).padStart(2,'0');
 function fld(desc,name){const m=String(desc||'').match(new RegExp(name.replace(/[/]/g,'\\/')+':\\s*([^]*?)(?=\\s[A-Z][a-zA-Z /]+:|$)'));return m?m[1].trim():''}
 const HAS_HERO=new Set(['ch1','ch1791830474154','ch1791896842231','ch1791897860094','ch1793029242732','ch1793029421158']);
+const HERO_NO=new Set(),PROBED=new Set();
+// any hero can get a still-life: put heroes/<character id>.jpg next to the site; until it loads, the portrait is used
+function probeHeroes(){(S.chars||[]).forEach(c=>{if(HAS_HERO.has(c.id)||HERO_NO.has(c.id)||PROBED.has(c.id))return;PROBED.add(c.id);const im=new Image();
+  im.onload=()=>{HAS_HERO.add(c.id);if($('det').hidden)render()};im.onerror=()=>HERO_NO.add(c.id);im.src='heroes/'+c.id+'.jpg'})}
 const heroImg=c=>!c?'':HAS_HERO.has(c.id)?'heroes/'+c.id+'.jpg':(c.img||'');
 const HERO={
   'ch1':{s:'rosa · somnium',mood:'пионы, жемчуг, эскизы платьев и белый кролик',ic:'<path d="M9 9c-1-4-1-6 0-6s2 2 2 6M13 9c0-4 1-6 2-6s1 2 0 6"/><circle cx="12" cy="14" r="5"/><path d="M10.5 14h.01M13.5 14h.01M12 16v.5"/>'},
@@ -1152,7 +1156,7 @@ function refreshTiles(){const g=$('g');if(g)drawGrid();else render()}
 
 /* ---------- render ---------- */
 function render(){
-  mode();document.body.classList.toggle('so',selOn);$('sb').hidden=!selOn;$('sbn').textContent=sel.size;
+  probeHeroes();mode();document.body.classList.toggle('so',selOn);$('sb').hidden=!selOn;$('sbn').textContent=sel.size;
   if(!['home','all'].includes(V)&&!S.chars.find(c=>c.id===charId)){V='home';charId=null}
   if(V==='cat'&&!S.cats.find(c=>c.id===catId))V=charId?'shelf':'home';
   const oly=THM==='oly';document.body.classList.toggle('oly',oly);document.body.classList.toggle('inner',oly&&V!=='home');
