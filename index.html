@@ -550,7 +550,7 @@ body.sky dialog select{width:100%;margin-top:10px;padding:10px 12px;font:14px Ma
 .zwm{left:18%;top:20%;font:700 13cqw/0.82 var(--zs);color:var(--ztx);opacity:.06;white-space:nowrap;pointer-events:none;text-transform:lowercase}
 .zstrips{left:5%;top:16%;width:41%;height:39%;display:flex;gap:.7%;z-index:2}
 .zstrips i{flex:1;position:relative;background:center/cover no-repeat;filter:var(--zimf);margin-top:var(--dy,0);margin-bottom:calc(var(--dy,0) * -1);overflow:hidden}
-.zstrips i::after,.zrow a::after,.zfig::after,.zwin .im::after{content:'';position:absolute;inset:0;background:var(--za);mix-blend-mode:color;opacity:var(--ztint);pointer-events:none}
+.zstrips i::after,.zrow a::after,.zwin .im::after{content:'';position:absolute;inset:0;background:var(--za);mix-blend-mode:color;opacity:var(--ztint);pointer-events:none}
 .zstrips i::before{content:'';position:absolute;inset:0;z-index:1;opacity:.22;background:radial-gradient(circle,#000 .9px,transparent 1.3px) 0 0/4px 4px;mix-blend-mode:multiply}
 .zstrips i.ac{background:var(--za)!important;filter:none}
 .zstrips i.ac::after{display:none}
@@ -576,8 +576,8 @@ body.sky dialog select{width:100%;margin-top:10px;padding:10px 12px;font:14px Ma
 .zback{right:21%;top:38%;width:14%;height:52%;background:var(--zback);z-index:3;opacity:.92}
 .v-fresco .zback,.v-cosmos .zback{border-radius:999px 999px 0 0}
 .v-noir .zback{border-radius:999px;opacity:.5}
-.zfig{right:5%;top:15%;width:27%;height:78%;background:var(--im) center 18%/cover no-repeat;z-index:4;box-shadow:0 1.6cqw 4cqw rgba(0,0,0,.55)}
-.v-case .zfig{filter:saturate(.35) contrast(1.08);transform:rotate(2deg);outline:.5cqw solid var(--zpp)}
+.zfig{right:5%;top:15%;width:27%;height:78%;background:var(--im) center 22%/cover no-repeat;z-index:4;box-shadow:0 1.6cqw 4cqw rgba(0,0,0,.55)}
+.v-case .zfig{transform:rotate(2deg);outline:.5cqw solid var(--zpp)}
 .v-case .zfig .tp{position:absolute;width:7cqw;height:1.8cqw;background:color-mix(in srgb,var(--zpp) 75%,transparent);z-index:2;box-shadow:0 1px 3px rgba(0,0,0,.3)}
 .v-case .zfig .tp:first-child{left:-2cqw;top:1.4cqw;transform:rotate(-35deg)}
 .v-case .zfig .tp:last-child{right:-2cqw;bottom:2cqw;transform:rotate(-30deg)}
@@ -1722,6 +1722,8 @@ const VIBES={
 };
 const VDEF={'ch1':['gem','#e8a3b8'],'ch1791830474154':['case','#e0561f'],'ch1791896842231':['noir','#c58a3e'],'ch1791897860094':['fresco','#c9a24b'],'ch1793029242732':['cosmos','#9d93ff'],'ch1793029421158':['gem','#e2b24a']};
 const ROLE={'ch1791830474154':'профайлер · детектив · лабораторный гений · судмедэксперт'};
+const VART=new Set(['ch1','ch1791830474154','ch1791896842231','ch1791897860094','ch1793029242732','ch1793029421158']);
+const vFig=c=>c&&VART.has(c.id)?'heroes/v/'+c.id+'.jpg':'',vBg=c=>c&&VART.has(c.id)?'heroes/v/'+c.id+'_bg.jpg':'';
 const vibeOf=c=>c&&VIBES[c.vibe]?c.vibe:c&&VDEF[c.id]?VDEF[c.id][0]:'cosmos';
 const accOf=c=>(c&&c.acc)||(c&&VDEF[c.id]&&VDEF[c.id][0]===vibeOf(c)?VDEF[c.id][1]:'')||VIBES[vibeOf(c)].acc;
 const roleOf=c=>(c&&c.role)||(c&&ROLE[c.id])||H_(c&&c.id).mood||'';
@@ -1745,11 +1747,11 @@ function zBurst(kind,seed,ch){const r=zRng(seed+kind);
 function zCirc(txt,id){const t=(txt.repeat(3)).slice(0,64);return `<svg viewBox="0 0 120 120"><defs><path id="zcp${id}" d="M60 60m-46 0a46 46 0 1 1 92 0a46 46 0 1 1-92 0"/></defs><circle class="c" cx="60" cy="60" r="56"/><circle class="c" cx="60" cy="60" r="34"/><text><textPath href="#zcp${id}">${esc(t)}</textPath></text><path class="st" d="M60 44C61 56 64 59 76 60C64 61 61 64 60 76C59 64 56 61 44 60C56 59 59 56 60 44Z"/></svg>`}
 function zApply(c){const b=document.body;if(THM!=='sky'){delete b.dataset.vibe;b.style.removeProperty('--za');b.style.removeProperty('--zhero');return}
   const home=!c;b.dataset.vibe=home?'cosmos':vibeOf(c);b.style.setProperty('--za',home?VIBES.cosmos.acc:accOf(c));
-  const u=c&&heroImg(c);if(u)b.style.setProperty('--zhero',`url('${u}')`);else b.style.removeProperty('--zhero')}
+  const u=c&&(vBg(c)||heroImg(c));if(u)b.style.setProperty('--zhero',`url('${u}')`);else b.style.removeProperty('--zhero')}
 function zCollage(c){
-  const v=vibeOf(c),V_=VIBES[v],h=H_(c.id),its=itemsOf(c.id),cs=catsOf(c.id),N=its.length,r=zRng(c.id),hero=heroImg(c),port=c.img||hero;
+  const v=vibeOf(c),V_=VIBES[v],h=H_(c.id),its=itemsOf(c.id),cs=catsOf(c.id),N=its.length,r=zRng(c.id),hero=vBg(c)||heroImg(c),port=vFig(c)||c.img||hero;
   const pool=[hero,port,...its.slice(-6).map(i=>i.img)].filter(Boolean);
-  const strips=Array.from({length:7},(_,k)=>k===3?`<i class="ac" style="--dy:${(r()*6-3).toFixed(1)}%"></i>`:`<i style="background-image:url('${pool[[0,1,0,0,2,1,3][k]%pool.length]||''}');background-position:${(10+k*13)}% ${(20+r()*40).toFixed(0)}%;background-size:${k%2?'auto 140%':'auto 120%'};--dy:${(r()*10-5).toFixed(1)}%"></i>`).join('');
+  const strips=Array.from({length:7},(_,k)=>k===3?`<i class="ac" style="--dy:${(r()*6-3).toFixed(1)}%"></i>`:`<i style="background-image:url('${pool[[0,1,0,0,1,0,2][k]%pool.length]||''}');background-position:${(10+k*13)}% ${(20+r()*40).toFixed(0)}%;background-size:${k%2?'auto 140%':'auto 120%'};--dy:${(r()*10-5).toFixed(1)}%"></i>`).join('');
   const w=(h.s||'').split('·').map(s=>s.trim().toUpperCase()).filter(Boolean),tags=v==='case'||w.length<2?V_.tags:w;
   const recent=its.slice(-8).reverse();
   const row=[`<a class="pt" style="background-image:url('${port}')" onclick="openCh('${c.id}')" title="${esc(c.name)}"></a>`,...recent.map(i=>`<a style="background-image:url('${i.img}')" onclick="openItem('${i.id}')"></a>`)].slice(0,9).join('');
@@ -1800,7 +1802,7 @@ function sHome(){
     <div class="zr"><b>${S.items.length} образов</b>${H.map(c=>esc(c.name)).join('<br>')}</div>
     <div class="spk">✦</div><h1>Небосвод</h1><p>гардероб героев · созвездия · образы</p>
     <div class="zfr">${H.map((c,i)=>`<a onclick="enterChar('${c.id}')" title="${esc(c.name)}"><svg viewBox="0 0 30 40">${zConst(c.id,30,40,5)}</svg></a>`).join('')}</div>
-    <div class="zar">${H.map(c=>`<a style="background-image:url('${c.img||heroImg(c)}');--c:${accOf(c)}" onclick="enterChar('${c.id}')"><svg viewBox="0 0 100 80" preserveAspectRatio="none">${zConst(c.id,100,80,6)}</svg><div><b>${esc(c.name)}</b><span>${VIBES[vibeOf(c)].n} · ${itemsOf(c.id).length} ${pl(itemsOf(c.id).length,'образ','образа','образов')}</span></div></a>`).join('')}</div>
+    <div class="zar">${H.map(c=>`<a style="background-image:url('${vFig(c)||c.img||heroImg(c)}');--c:${accOf(c)}" onclick="enterChar('${c.id}')"><svg viewBox="0 0 100 80" preserveAspectRatio="none">${zConst(c.id,100,80,6)}</svg><div><b>${esc(c.name)}</b><span>${VIBES[vibeOf(c)].n} · ${itemsOf(c.id).length} ${pl(itemsOf(c.id).length,'образ','образа','образов')}</span></div></a>`).join('')}</div>
     <div class="o-acts"><button class="lnk2" onclick="go('all')">все образы</button><button class="lnk2" onclick="openFavAll()">любимое</button><button class="lnk2 ed" onclick="openCh()">+ герой</button></div>
   </section>`+(H.length?'':`<div class="empty">Здесь пока пусто.<button class="pbtn ed" onclick="openCh()">+ добавить героя</button></div>`);
   onresize=null;WALLKEY=null;
