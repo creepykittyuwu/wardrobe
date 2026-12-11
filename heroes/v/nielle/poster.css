@@ -62,8 +62,27 @@
 .np-st path{fill:var(--iv)}
 .np-st.p path{fill:var(--pink)}
 /* paws */
-.np-paws{inset:0;width:100%;height:100%;z-index:7;pointer-events:none}
-.np-paws g{fill:var(--iv);opacity:.92}.np-paws{filter:drop-shadow(0 .15cqw .3cqw rgba(41,35,43,.7))}
+.np-paw{width:calc(var(--w)*1cqw);left:calc(var(--x)*1%);top:calc(var(--y)*1%);transform:translate(-50%,-50%) rotate(calc(var(--r)*1deg));z-index:7;filter:drop-shadow(0 .12cqw .25cqw rgba(41,35,43,.55))}
+.np-paw img{width:100%;height:auto}
+/* glitter field */
+.np-gl{inset:0;z-index:8;pointer-events:none}
+.np-gl i{position:absolute;border-radius:50%;background:#fff;box-shadow:0 0 .5cqw .1cqw rgba(239,168,191,.9)}
+/* shimmer across the name */
+.np-name.sheen{color:transparent;background:linear-gradient(105deg,transparent 40%,rgba(255,255,255,.85) 50%,transparent 60%) 0 0/300% 100% no-repeat;-webkit-background-clip:text;background-clip:text;text-shadow:none;z-index:7;background-position:120% 0}
+/* drip under the poster */
+.np-drip{position:absolute;left:0;right:0;width:100%;height:auto;aspect-ratio:1600/160;margin-top:-1px;pointer-events:none;z-index:3;overflow:visible;filter:drop-shadow(0 6px 10px rgba(41,35,43,.45))}
+.np-drip .dr{fill:#B82D4D;opacity:0}
+/* falling rain behind the wardrobe */
+#npRain{position:fixed;inset:0;z-index:-1;pointer-events:none;overflow:hidden}
+#npRain span{position:absolute;top:-8vh;width:var(--s);animation:np-rain var(--d) linear infinite;animation-delay:var(--dl)}
+#npRain i{display:block;animation:np-sway var(--sw) ease-in-out infinite alternate}
+#npRain img,#npRain svg{display:block;width:100%;height:auto;opacity:.85}
+#npRain svg path{fill:#F3E9DA}
+#npRain b{display:block;font:400 var(--s)/1 serif;color:#EFA8BF;opacity:.8}
+@keyframes np-rain{from{transform:translateY(0) rotate(0)}to{transform:translateY(118vh) rotate(320deg)}}
+@keyframes np-sway{from{translate:-2.2vw 0}to{translate:2.2vw 0}}
+@media(prefers-reduced-motion:reduce){#npRain{display:none}}
+
 /* 12 print texture */
 .np-grain{inset:0;z-index:20;pointer-events:none;opacity:.22;mix-blend-mode:overlay;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='240' height='240'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='2' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 .5 0 0 0 0 .5 0 0 0 0 .5 0 0 0 1.2 -.1'/%3E%3C/filter%3E%3Crect width='240' height='240' filter='url(%23n)'/%3E%3C/svg%3E");background-size:12cqw}
 .np-dots{z-index:4;pointer-events:none;opacity:.5;background:radial-gradient(circle,var(--pink) 32%,transparent 36%) 0 0/.7cqw .7cqw;-webkit-mask:radial-gradient(closest-side,#000 30%,transparent);mask:radial-gradient(closest-side,#000 30%,transparent)}
@@ -74,10 +93,19 @@
 @keyframes np-tw{0%,100%{opacity:.25;transform:scale(.6) rotate(0)}50%{opacity:1;transform:scale(1) rotate(25deg)}}
 @keyframes np-bob{0%,100%{translate:0 0}50%{translate:0 -.6cqw}}
 @keyframes np-fall{0%,100%{translate:0 0;rotate:0deg}50%{translate:.4cqw .9cqw;rotate:4deg}}
-@keyframes np-paw{0%,8%{opacity:0}14%,62%{opacity:.9}80%,100%{opacity:0}}
+@keyframes np-paw{0%,6%{opacity:0;transform:translate(-50%,-50%) rotate(calc(var(--r)*1deg)) scale(.6)}12%,62%{opacity:1;transform:translate(-50%,-50%) rotate(calc(var(--r)*1deg)) scale(1)}80%,100%{opacity:0;transform:translate(-50%,-50%) rotate(calc(var(--r)*1deg)) scale(1)}}
+@keyframes np-gl{0%,100%{opacity:0;transform:scale(.3)}50%{opacity:1;transform:scale(1)}}
+@keyframes np-sheen{0%,55%{background-position:120% 0}85%,100%{background-position:-20% 0}}
+@keyframes np-drop{0%{opacity:0;transform:translateY(0) scale(.6)}15%{opacity:1;transform:translateY(0) scale(1)}70%{opacity:1}100%{opacity:0;transform:translateY(46px) scale(.8,1.3)}}
+@keyframes np-flare{0%,100%{filter:drop-shadow(0 0 .2cqw #fff)}50%{filter:drop-shadow(0 0 1.1cqw #EFA8BF) drop-shadow(0 0 .3cqw #fff)}}
 .np.live .np-ring svg{animation:np-spin 48s linear infinite}
 .np.live .np-st svg{animation:np-tw var(--d,3.2s) ease-in-out infinite;animation-delay:var(--dl,0s);transform-origin:50% 50%}
 .np.live .np-p.bob{animation:np-bob 5.5s ease-in-out infinite;animation-delay:var(--dl,0s)}
 .np.live .np-p.fall{animation:np-fall 7s ease-in-out infinite;animation-delay:var(--dl,0s)}
-.np.live .np-paws g{opacity:0;animation:np-paw 7s ease-in-out infinite;animation-delay:var(--dl,0s)}
-@media(prefers-reduced-motion:reduce){.np.live *{animation:none!important}.np.live .np-paws g{opacity:.88}}
+.np.live .np-paw{opacity:0;animation:np-paw 7s ease-in-out infinite;animation-delay:var(--dl,0s)}
+.np.live .np-gl i{opacity:0;animation:np-gl var(--d) ease-in-out infinite;animation-delay:var(--dl)}
+.np.live .np-name.sheen{animation:np-sheen 6s ease-in-out infinite}
+.np.live .np-st svg{animation-name:np-tw,np-flare;animation-duration:var(--d,3.2s),var(--d,3.2s)}
+.np-drip .dr{animation:np-drop 5s ease-in infinite;animation-delay:var(--dl)}
+.np:not(.live) .np-gl i{opacity:.75}.np:not(.live) .np-name.sheen{display:none}
+@media(prefers-reduced-motion:reduce){.np.live *,.np-drip *{animation:none!important}.np.live .np-paw{opacity:1}.np.live .np-gl i{opacity:.7}}

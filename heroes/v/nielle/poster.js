@@ -4,21 +4,36 @@ const P=[ // name, x%, y%, width cqw, rotate deg, z, motion
   ['cards_top',5.5,-3,9.5,-18,2,'fall'],['cards_a',21,5,7,12,2,'fall'],['rose_s2',27.6,22,2.8,0,2,''],['rose_s5',71.5,23,3,20,2,''],
   ['bottle',2.4,13,8,-9,6,'bob'],['rose_white_s',90.5,4,6,-12,6,''],['rose_s4',87.5,14,2.6,0,6,''],['watch',74.75,5,7.5,0,6,'bob'],['lolly',63,7,4.2,-22,6,'bob'],
   ['key',69.4,31,2.9,24,7,'bob'],['cards_b',83.5,37.5,10,16,6,'fall'],['rose_red2',77.4,70,5.2,-10,8,''],
-  ['bouquet',78.5,63,20,0,7,''],['tart',69.5,79.5,8.2,-6,8,''],['rose_white',61.8,63,6.2,8,7,''],['rose_s3',73.6,58,2.6,0,8,''],
-  ['rose_red',23.2,64.5,5.6,10,7,''],['cherries',38.8,57.5,2.6,8,8,''],['rose_s1',33.5,61,2.8,-12,8,''],
+  ['bouquet',78.5,63,20,0,7,''],['tart',69.5,79.5,8.2,-6,8,''],['rose_white',60.8,81.5,5.6,8,7,''],['rose_s3',73.6,58,2.6,0,8,''],
+  ['rose_red',23.2,64.5,5.6,10,7,''],['cherries',27.4,57,2.6,8,8,''],['rose_s1',33.5,61,2.8,-12,8,''],
   ['teapot',3.6,59.8,10,0,7,''],['cup_small',15.4,63.4,8,0,7,''],['sugar',24.2,67.6,3.4,0,7,''],['cookie_cherry',0.6,84.5,5,-8,8,''],
-  ['chibi_daisy',26.6,24.5,8.4,-4,8,'bob'],['chibi_bunny',67.6,40.5,8.6,5,8,'bob'],['chibi_lie',41.6,57.8,15,0,8,'']
+  ['chibi_daisy',26.6,24.5,8.4,-4,8,'bob'],['chibi_bunny',67.6,40.5,8.6,5,8,'bob'],['chibi_lie',49.6,57.2,14,0,8,'']
 ];
 const ST=[[29.5,8,1.6],[46,4,1.1],[66.5,21,1.3],[95.5,24,1.4],[57,52,.9],[19.5,30,1.2],[35.5,45,.8],[63.6,88.5,1.1],[97,74,1],[10.5,35,.9],[50.5,93,1.3],[88,9,.8],[76,52,.7],[3,30,.7],[26,90,.9]];
-function paws(){ // rabbit tracks curving from the bouquet into the hole
-  const B=t=>{const p0=[1240,905],p1=[1170,790],p2=[1190,640],p3=[1050,520],u=1-t;
+function paws(base){ // glitter prints hopping from the bottom into the hole
+  const B=t=>{const p0=[77.5,101],p1=[73,87],p2=[74.5,71],p3=[65.6,57.5],u=1-t;
     return [0,1].map(i=>u*u*u*p0[i]+3*u*u*t*p1[i]+3*u*t*t*p2[i]+t*t*t*p3[i])};
-  let o='';const n=9;
-  for(let k=0;k<n;k++){const t=k/(n-1)*.96,[x,y]=B(t),[x2,y2]=B(Math.min(1,t+.02)),a=Math.atan2(y2-y,x2-x)*180/Math.PI+90,s=2.1-t*1.15;
-    const foot=(dx)=>`<g transform="translate(${dx} 0)"><ellipse cx="0" cy="6" rx="5" ry="10"/><circle cx="-5" cy="-9" r="2.6"/><circle cx="0" cy="-11.5" r="2.8"/><circle cx="5" cy="-9" r="2.6"/></g>`;
-    const front=`<g transform="translate(0 30) scale(.62)"><ellipse cx="-6" cy="0" rx="4" ry="5.5"/><ellipse cx="6" cy="4" rx="4" ry="5.5"/></g>`;
-    o+=`<g style="--dl:${(k*.45).toFixed(2)}s" transform="translate(${x.toFixed(1)} ${y.toFixed(1)}) rotate(${a.toFixed(1)}) scale(${s.toFixed(2)})">${foot(-8)}${foot(8)}${front}</g>`}
-  return `<svg class="np-paws" viewBox="0 0 1600 900" preserveAspectRatio="none">${o}</svg>`}
+  let o='';const n=10;
+  for(let k=0;k<n;k++){const t=k/(n-1),[x,y]=B(t),[x2,y2]=B(Math.min(1,t+.03)),ang=Math.atan2((y2-y)*.5625,x2-x)*180/Math.PI+90,
+    side=k%2?1:-1,nx=Math.cos((ang)*Math.PI/180)*side*1.5,ny=Math.sin((ang)*Math.PI/180)*side*1.5/.5625,w=5.4-t*2.6;
+    o+=`<div class="np-paw" style="--x:${(x+nx).toFixed(2)};--y:${(y+ny).toFixed(2)};--w:${w.toFixed(2)};--r:${ang.toFixed(1)};--dl:${(k*.42).toFixed(2)}s"><img src="${base}paw${k%6}.webp" alt=""></div>`}
+  return o}
+function glitter(){let o='';let s=7;const R=()=>(s=(s*16807)%2147483647)/2147483647;
+  for(let i=0;i<46;i++){const x=R()*100,y=R()*100,z=.18+R()*.35;o+=`<i style="left:${x.toFixed(1)}%;top:${y.toFixed(1)}%;width:${z.toFixed(2)}cqw;height:${z.toFixed(2)}cqw;--d:${(1.6+R()*2.6).toFixed(1)}s;--dl:${(R()*3).toFixed(2)}s"></i>`}
+  return `<div class="np-gl">${o}</div>`}
+function drip(){ // the poster melting down onto the wardrobe
+  let s=11;const R=()=>(s=(s*16807)%2147483647)/2147483647;let d='M0 0H1600V6',drops='';const xs=[];
+  for(let x=1600;x>0;){const w=18+R()*34,L=R()<.55?20+R()*90:6+R()*10;const cx=x-w/2;
+    d+=`L${x.toFixed(0)} 6 C${(x-w*.1).toFixed(0)} ${(6+L*.6).toFixed(0)} ${(cx+w*.32).toFixed(0)} ${(6+L).toFixed(0)} ${cx.toFixed(0)} ${(6+L).toFixed(0)} C${(cx-w*.32).toFixed(0)} ${(6+L).toFixed(0)} ${(x-w*.9).toFixed(0)} ${(6+L*.6).toFixed(0)} ${(x-w).toFixed(0)} 6`;
+    if(L>45)xs.push([cx,6+L]);x-=w+R()*60}
+  d+='L0 6Z';
+  drops=xs.map(([x,y],i)=>`<circle class="dr" cx="${x.toFixed(0)}" cy="${(y+4).toFixed(0)}" r="${(3+i%3).toFixed(0)}" style="--dl:${(i*.9%5).toFixed(2)}s"/>`).join('');
+  return `<svg class="np-drip" viewBox="0 0 1600 160" preserveAspectRatio="none" aria-hidden="true"><defs><linearGradient id="npdg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#3a1424"/><stop offset=".5" stop-color="#821D36"/><stop offset="1" stop-color="#B82D4D"/></linearGradient></defs><path d="${d}" fill="url(#npdg)"/><path d="${d}" fill="none" stroke="#EFA8BF" stroke-width="1.2" opacity=".55"/>${drops}</svg>`}
+window.npRain=function(base){let s=3;const R=()=>(s=(s*16807)%2147483647)/2147483647;const pet=['rose_s1','rose_s2','rose_s3','rose_s4','rose_s5'];let o='';
+  for(let i=0;i<26;i++){const k=R(),x=R()*100,dur=14+R()*16,dl=-R()*dur,sz=k<.45?18+R()*20:k<.7?10+R()*10:14+R()*12;
+    const inner=k<.45?`<img src="${base}${pet[i%5]}.webp" alt="">`:k<.7?`<svg viewBox="-50 -50 100 100"><path d="M0-50C3-12 12-3 50 0C12 3 3 12 0 50C-3 12-12 3-50 0C-12-3-3-12 0-50Z"/></svg>`:k<.85?'<b>♥</b>':`<img src="${base}cards_top.webp" alt="">`;
+    o+=`<span style="left:${x.toFixed(1)}%;--s:${sz.toFixed(0)}px;--d:${dur.toFixed(1)}s;--dl:${dl.toFixed(1)}s;--sw:${(3+R()*4).toFixed(1)}s"><i>${inner}</i></span>`}
+  return o};
 const star=(k)=>`<svg viewBox="-50 -50 100 100"><path d="M0-50C3-12 12-3 50 0C12 3 3 12 0 50C-3 12-12 3-50 0C-12-3-3-12 0-50Z"/></svg>`;
 function ring(){const t='FOLLOW THE WHITE RABBIT · CURIOUSER & CURIOUSER · DOWN THE RABBIT HOLE · ';let tk='';
   for(let i=0;i<60;i++){const a=i*6*Math.PI/180,r1=i%5?37:35;tk+=`<line class="tk" x1="${(50+Math.cos(a)*r1).toFixed(2)}" y1="${(50+Math.sin(a)*r1).toFixed(2)}" x2="${(50+Math.cos(a)*38.5).toFixed(2)}" y2="${(50+Math.sin(a)*38.5).toFixed(2)}"/>`}
@@ -46,7 +61,7 @@ window.npPoster=function(base,live){base=base.replace(/\/?$/,'/');const im=n=>ba
   </svg>
   <div class="np-ring">${ring()}</div>
   ${props}
-  <h2 class="np-name reg2" aria-hidden="true">NIELLE</h2><h2 class="np-name reg" aria-hidden="true">NIELLE</h2><h2 class="np-name">NIELLE</h2>
+  <h2 class="np-name reg2" aria-hidden="true">NIELLE</h2><h2 class="np-name reg" aria-hidden="true">NIELLE</h2><h2 class="np-name">NIELLE</h2><h2 class="np-name sheen" aria-hidden="true">NIELLE</h2>
   <div class="np-cur">Curiouser &amp; Curiouser.</div>
   <div class="np-down">Down the <b>Rabbit</b> Hole</div>
   <div class="np-rule"></div>
@@ -58,9 +73,10 @@ window.npPoster=function(base,live){base=base.replace(/\/?$/,'/');const im=n=>ba
   <div class="np-vt2">Follow the White Rabbit.</div>
   <div class="np-num">001 — 012 · 7:46</div>
   <div class="np-mono br">Wonderland collection — <i>♥</i><br>Nielle · character archive 001</div>
-  ${paws()}
+  ${paws(base)}
+  ${glitter()}
   ${stars}
   <div class="np-frame"></div>
   <div class="np-grain"></div>
-</div>`};
+</div>${live?drip():''}`};
 })();

@@ -537,6 +537,7 @@ body.sky dialog select{width:100%;margin-top:10px;padding:10px 12px;font:14px Ma
 
 /* ---------- the collage ---------- */
 .zc{width:min(1180px,calc(100% - 24px));margin:14px auto 0}
+.zc:has(>.np){position:relative}
 .zc>.np{box-shadow:0 30px 80px rgba(0,0,0,.45)}
 .zst{position:relative;aspect-ratio:1100/600;container-type:inline-size;overflow:hidden;background:var(--zbg);color:var(--ztx);user-select:none;-webkit-user-select:none}
 .zst::before{content:'';position:absolute;inset:2.2%;border:1px solid color-mix(in srgb,var(--ztx) 26%,transparent);pointer-events:none;z-index:9}
@@ -1761,7 +1762,8 @@ function zBurst(kind,seed,ch){const r=zRng(seed+kind);
   return `<svg viewBox="0 0 100 100">${[0,60,120,180,240,300].map(a=>`<ellipse class="f" cx="50" cy="26" rx="11" ry="24" transform="rotate(${a} 50 50)"/>`).join('')}<circle class="f" cx="50" cy="50" r="7"/></svg>`;
 }
 function zCirc(txt,id){const t=(txt.repeat(3)).slice(0,64);return `<svg viewBox="0 0 120 120"><defs><path id="zcp${id}" d="M60 60m-46 0a46 46 0 1 1 92 0a46 46 0 1 1-92 0"/></defs><circle class="c" cx="60" cy="60" r="56"/><circle class="c" cx="60" cy="60" r="34"/><text><textPath href="#zcp${id}">${esc(t)}</textPath></text><path class="st" d="M60 44C61 56 64 59 76 60C64 61 61 64 60 76C59 64 56 61 44 60C56 59 59 56 60 44Z"/></svg>`}
-function zApply(c){const b=document.body;if(THM!=='sky'){delete b.dataset.vibe;b.style.removeProperty('--za');b.style.removeProperty('--zhero');return}
+function zRain(on){let r=document.getElementById('npRain');if(on&&!r&&window.npRain){r=document.createElement('div');r.id='npRain';r.innerHTML=npRain('heroes/v/nielle/');document.querySelector('.atmo').after(r)}else if(!on&&r)r.remove()}
+function zApply(c){const b=document.body;zRain(THM==='sky'&&c&&c.id==='ch1');if(THM!=='sky'){delete b.dataset.vibe;b.style.removeProperty('--za');b.style.removeProperty('--zhero');return}
   const home=!c;b.dataset.vibe=home?'cosmos':vibeOf(c);b.style.setProperty('--za',home?VIBES.cosmos.acc:accOf(c));
   const u=c&&(vBg(c)||heroImg(c));if(u)b.style.setProperty('--zhero',`url('${u}')`);else b.style.removeProperty('--zhero')}
 function zCollage(c){
