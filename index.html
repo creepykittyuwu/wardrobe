@@ -509,6 +509,14 @@ body.oly .anno .zb i{background:transparent;border-color:#fff}
 body.oly .anno .zt{color:var(--otx)}
 body.oly .anno .zt b,body.oly .anno .zb .code{color:var(--ogold);font-family:Manrope}
 body.oly #st,body.oly #sb{border-radius:999px;background:rgba(255,246,236,.92);color:var(--odeep);font-family:Manrope}
+/* Olympus: plain photo, callouts only in Archive */
+body.oly .anno .zb,body.oly .anno .zt,body.oly .anno .ln{display:none}
+body.oly #det .left{aspect-ratio:832/1216}
+body.oly .anno .ph{left:0!important;width:100%!important}
+@media(max-width:720px){body.oly #det .left{width:auto;height:52vh;justify-self:center}}
+body.oly #anno,body.oly #det .anno{aspect-ratio:auto;width:100%;height:100%}
+body.oly #det .left{width:auto}
+@media(max-width:720px){body.oly #det .left{height:52vh;width:auto;max-width:100%}body.oly #det .mbox{grid-template-columns:minmax(0,1fr)}}
 </style>
 </head>
 <body class="select">
