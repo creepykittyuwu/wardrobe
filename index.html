@@ -933,7 +933,8 @@ body.key #g .it .nw{background:var(--kb);color:#fff}
 
 /* ---------- «Ключи» per-hero style: Nielle's salon (frames on Wonderland wallpaper) ---------- */
 body.key[data-kst=wonder]{--kbg:#2a2426;--ka:#e9d9cf;--kb:#9b4a5a;--kt:#f6efe9;--kg:#c9a96e}
-body.key[data-kst=wonder]::before{background:radial-gradient(ellipse at 50% 35%,transparent 30%,rgba(10,4,6,.78) 100%),linear-gradient(180deg,rgba(28,12,16,.55),rgba(18,8,10,.72)),url(heroes/key/wonder_wall.jpg) center top/cover no-repeat fixed}
+body.key[data-kst=wonder]::before{background:radial-gradient(ellipse at 50% 35%,transparent 35%,rgba(10,4,6,.62) 100%),linear-gradient(180deg,rgba(28,12,16,.3),rgba(18,8,10,.5)),url(heroes/key/wonder_wall_pc.jpg) center top/cover no-repeat fixed}
+@media(max-aspect-ratio:1/1){body.key[data-kst=wonder]::before{background:radial-gradient(ellipse at 50% 35%,transparent 35%,rgba(10,4,6,.62) 100%),linear-gradient(180deg,rgba(28,12,16,.3),rgba(18,8,10,.5)),url(heroes/key/wonder_wall_m.jpg) center top/cover no-repeat}}
 body.key[data-kst=wonder]::after{content:'';position:fixed;left:0;right:0;top:0;height:34px;z-index:1;pointer-events:none;background:url(heroes/key/fr/lace.svg) 0 0/58px 34px repeat-x;filter:drop-shadow(0 4px 4px rgba(0,0,0,.5))}
 .ks{width:min(1240px,calc(100% - 24px));margin:14px auto 0;position:relative}
 .ks-top{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:6px 0 18px}
