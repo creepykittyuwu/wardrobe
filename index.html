@@ -768,7 +768,7 @@ body.sky[data-vibe=noir] .it .ph{filter:grayscale(.85);transition:filter .4s}bod
 .thm i{width:14px;height:14px;border-radius:50%;flex:none}
 
 /* ================= «Ключи» theme (body.oly.key) — key room, hero hall, gallery wall ================= */
-body.key{--ka:#d4f25a;--kb:#e0219b;--kbg:#0d0f0a;--kt:#f4f7e6;--kd:color-mix(in srgb,var(--kbg) 70%,#000);--km:color-mix(in srgb,var(--kt) 62%,transparent);--kl:color-mix(in srgb,var(--ka) 38%,transparent);
+body.key{--ka:#e6d8c6;--kb:#9c3b52;--kbg:#141113;--kt:#f3ece4;--kd:color-mix(in srgb,var(--kbg) 70%,#000);--km:color-mix(in srgb,var(--kt) 62%,transparent);--kl:color-mix(in srgb,var(--ka) 38%,transparent);
   --og:color-mix(in srgb,var(--kbg) 70%,transparent);--oe:var(--kl);--otx:var(--kt);--omut:var(--km);--ogold:var(--ka);--odeep:var(--kbg);background:var(--kbg);color:var(--kt)}
 body.key .atmo{display:none}
 body.key::before{content:'';position:fixed;inset:0;z-index:-1;pointer-events:none;
@@ -2064,7 +2064,7 @@ function sHome(){
 }
 function thMenu(btn){const old=qs('.thm');if(old){old.remove();return}
   const m=document.createElement('div');m.className='thm';
-  m.innerHTML=[['arc','Архив','#b8975a'],['oly','Олимп','#f3d49c'],['sky','Небосвод','#8b86e0'],['key','Ключи','#d4f25a']].map(([k,n,c])=>`<button class="${THM===k?'on':''}" data-t="${k}"><i style="background:${c}"></i>${n}</button>`).join('');
+  m.innerHTML=[['arc','Архив','#b8975a'],['oly','Олимп','#f3d49c'],['sky','Небосвод','#8b86e0'],['key','Ключи','#e6d8c6']].map(([k,n,c])=>`<button class="${THM===k?'on':''}" data-t="${k}"><i style="background:${c}"></i>${n}</button>`).join('');
   document.body.appendChild(m);const b=btn.getBoundingClientRect();
   m.style.top=(b.bottom+8)+'px';m.style.left=Math.max(8,Math.min(innerWidth-m.offsetWidth-8,b.right-m.offsetWidth))+'px';
   m.onclick=e=>{const t=e.target.closest('button');if(!t)return;m.remove();setTheme(t.dataset.t)};
@@ -2072,12 +2072,12 @@ function thMenu(btn){const old=qs('.thm');if(old){old.remove();return}
 
 
 /* ================= «Ключи»: open the doors yourself ================= */
-const KPAL={lime:['MangJak','#0d0f0a','#d4f25a','#e0219b','#f4f7e6'],rose:['Роза','#140b10','#f2a6c2','#b8213f','#fbeef3'],blood:['Кровь','#0f0808','#e0405a','#f2c14e','#f6e9e6'],
-  rust:['Ржавчина','#0f0c0a','#ff7a2e','#3ad1c6','#f3ece4'],gold:['Золото','#0f0d08','#e8c36a','#8c1d2f','#f6efdc'],moss:['Мох','#0a0d0b','#9ccf9a','#e3c26a','#e9efe7'],
-  lilac:['Сирень','#0c0b14','#b9a6ff','#43e0c8','#efecff'],ice:['Лёд','#090c10','#a8dcff','#ff5fa2','#eaf4fb'],mono:['Чернила','#0b0b0b','#eeeeee','#d01f3c','#f2f2f2']};
+const KPAL={pearl:['Жемчуг','#141113','#e6d8c6','#9c3b52','#f3ece4'],rose:['Роза','#161013','#e3b4c0','#8e2f45','#f6ecef'],blood:['Кровь','#130c0d','#c76b72','#d9b98a','#f2e7e3'],
+  rust:['Ржавчина','#14100d','#d4936a','#6f8f8a','#f1e9e1'],gold:['Золото','#13110c','#d8be8a','#7c2f3a','#f4ede0'],moss:['Мох','#0f1210','#a8bba0','#c9ad7a','#ebefe8'],
+  lilac:['Сирень','#121119','#b9aed6','#7b9e9a','#efedf6'],ice:['Лёд','#0f1216','#aec5d6','#c08a9c','#edf2f6'],mono:['Чернила','#0f0f0f','#dcdcdc','#8f2a3a','#efefef']};
 const KDEF={'ch1':'rose','ch1791830474154':'rust','ch1791896842231':'moss','ch1791897860094':'blood','ch1793029242732':'lilac','ch1793029421158':'gold'};
-let KROOM='lime';try{KROOM=KPAL[localStorage.getItem('wkpal')]?localStorage.getItem('wkpal'):'lime'}catch(e){}
-const kPalOf=c=>c&&KPAL[c.kpal]?c.kpal:c&&KDEF[c.id]||'lime';
+let KROOM='pearl';try{KROOM=KPAL[localStorage.getItem('wkpal')]?localStorage.getItem('wkpal'):'pearl'}catch(e){}
+const kPalOf=c=>c&&KPAL[c.kpal]?c.kpal:c&&KDEF[c.id]||'pearl';
 const KI={};let kClock=null;
 function kApply(c){const b=document.body,on=THM==='key';kMenuMount(on);
   if(!on){['--kbg','--ka','--kb','--kt'].forEach(v=>b.style.removeProperty(v));return}
