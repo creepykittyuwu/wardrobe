@@ -2180,6 +2180,8 @@ const kPalOf=c=>c&&KPAL[c.kpal]?c.kpal:c&&KDEF[c.id]||'pearl';
 const KI={};let kClock=null;
 const KSTY={'ch1':'wonder'};
 const KAV={'ch1':'heroes/key/nielle_key.jpg'};
+const KCOV=new Set(["c1791304657455", "c1791305756137", "c1791305909846", "c1791370377078", "c1791370419407", "c1791370427205", "c1791373394177", "c1791813140694", "c1792782402599", "c1796832595115", "c1796833105799", "c1796847420382", "c1796847999395", "c1796847999396", "c1796847999397", "c1796848221172", "c1796903004594", "c1796903004595", "c1796903004596", "c1796903484847", "c1796904538370", "c1796906909928", "c1796908816389"]);
+const kCov=k=>KCOV.has(k.id)?'heroes/key/cov/'+k.id+'.jpg':kCover(k);
 function kApply(c){const b=document.body,on=THM==='key';kMenuMount(on);
   const st=on&&c&&KSTY[c.id];if(st)b.dataset.kst=st;else delete b.dataset.kst;
   if(!on||st){['--kbg','--ka','--kb','--kt'].forEach(v=>b.style.removeProperty(v));return}
@@ -2281,7 +2283,7 @@ function kSalon(c){
   const SHP=['panel','keyhole','cartouche','lancet','rosette','tall','panel','lancet','keyhole','cartouche','rosette','tall'];
   const fr=(img,j,cls,click,name,sub)=>{const k=j?SHP[j%SHP.length]:'own';const sz=j?(' z'+[0,2,0,1,0,0,2,0,1,0,2,0][j%12]):'';return `<div class="ks-f ${cls}${sz} s-${k}" style="--dy:0px;--tilt:${j?[-3.5,2.2,-1.2,4,-2.6,1.4,-4.2,2.8][j%8]:0}deg" onclick="${click}">${j?kFrame(k,img):`<div class="gf v0 s-port"><div class="pic"><img src="${img}" alt="" loading="lazy"></div></div>`}<span class="pl"><b>${esc(name)}</b><small>${sub}</small></span></div>`};
   const CLK=`<div class="ks-f ks-clk s-circ" style="--tilt:-6deg"><div class="gf v1 s-circ"><div class="pic"><div class="face"><svg viewBox="0 0 100 100">${Array.from({length:12},(_,i)=>`<text x="50" y="16" text-anchor="middle" font-family="Cormorant Garamond,serif" font-size="9" fill="#3b2a18" transform="rotate(${-i*30} 50 50)">${['XII','I','II','III','IV','V','VI','VII','VIII','IX','X','XI'][(12-i)%12]}</text>`).join('')}<g class="hd h"><path d="M50 50L50 28" stroke="#1c1012" stroke-width="3" stroke-linecap="round"/></g><g class="hd"><path d="M50 50L50 18" stroke="#1c1012" stroke-width="2" stroke-linecap="round"/></g><g class="hd s"><path d="M50 56L50 14" stroke="#8a1f2c" stroke-width=".9"/></g><circle cx="50" cy="50" r="2.6" fill="#8a6428"/></svg></div></div></div><span class="pl"><b>always tea-time</b><small>часы идут назад</small></span></div>`,CDL='<div class="ks-cdl" aria-hidden="true"><span class="pl8"></span><span class="wax"></span><span class="fl"></span></div>';
-  const wall0=[fr(fig,0,'big own',`openCh('${c.id}')`,c.name,'the owner'),...cs.map((k,j)=>fr(kCover(k),j+1,'',`go('cat','${k.id}')`,k.name,kItems(k).length+' '+pl(kItems(k).length,'образ','образа','образов')))];
+  const wall0=[fr(fig,0,'big own',`openCh('${c.id}')`,c.name,'the owner'),...cs.map((k,j)=>fr(kCov(k),j+1,'',`go('cat','${k.id}')`,k.name,kItems(k).length+' '+pl(kItems(k).length,'образ','образа','образов')))];
   const wall=wall0;
   $('view').innerHTML=`<section class="ks"><div class="ks-top"><button class="back" onclick="go('home')">‹ key room</button><div class="ks-plq"><b>${esc(c.name)}</b><i>we’re all mad here</i><small>Wonderland collection · ${cs.length} ${pl(cs.length,'полка','полки','полок')} · ${its.length} ${pl(its.length,'образ','образа','образов')}</small></div><span style="width:90px"></span></div>
     <div class="ks-wall">${wall.join('')}</div></section>
