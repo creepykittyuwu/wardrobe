@@ -2146,6 +2146,7 @@ let KROOM='pearl';try{KROOM=KPAL[localStorage.getItem('wkpal')]?localStorage.get
 const kPalOf=c=>c&&KPAL[c.kpal]?c.kpal:c&&KDEF[c.id]||'pearl';
 const KI={};let kClock=null;
 const KSTY={'ch1':'wonder'};
+const KAV={'ch1':'heroes/key/nielle_key.jpg'};
 function kApply(c){const b=document.body,on=THM==='key';kMenuMount(on);
   const st=on&&c&&KSTY[c.id];if(st)b.dataset.kst=st;else delete b.dataset.kst;
   if(!on||st){['--kbg','--ka','--kb','--kt'].forEach(v=>b.style.removeProperty(v));return}
@@ -2225,7 +2226,7 @@ function kIntro(){let seen=false;try{seen=sessionStorage.getItem('kin')==='1'}ca
 /* hero hall: shelves are stained-glass windows */
 const KWIN=`<svg class="fr" viewBox="0 0 100 180" preserveAspectRatio="none"><path d="M0 180V50A50 50 0 0 1 100 50V180Z"/><path class="t" d="M6 180V52A44 44 0 0 1 94 52V180"/><path class="t" d="M50 70V180M6 120H94"/><circle class="t" cx="50" cy="42" r="12"/><path class="t" d="M50 30V54M38 42H62"/><path class="t" d="M14 120V88A14 14 0 0 1 42 88V120M58 120V88A14 14 0 0 1 86 88V120"/></svg>`;
 function kSalon(c){
-  const cs=catsOf(c.id),its=itemsOf(c.id),fig=(typeof vFig==='function'&&vFig(c))||c.img||heroImg(c);
+  const cs=catsOf(c.id),its=itemsOf(c.id),fig=KAV[c.id]||(typeof vFig==='function'&&vFig(c))||c.img||heroImg(c);
   const SHP=['port','oval','sq','arch','circ','port','tall','oval','sq','port','circ','arch'];
   const fr=(img,j,cls,click,name,sub)=>`<div class="ks-f ${cls} s-${j?SHP[j%SHP.length]:'port'}" style="--dy:${[0,26,8,40,14][j%5]}px;--tilt:${[-1,1,0,-.5,.8][j%5]}deg" onclick="${click}"><div class="gf v${j%3} s-${j?SHP[j%SHP.length]:'port'}"><div class="pic"><img src="${img}" alt="" loading="lazy"></div></div><span class="pl"><b>${esc(name)}</b><small>${sub}</small></span></div>`;
   const wall=[fr(fig,0,'big own',`openCh('${c.id}')`,c.name,'the owner'),...cs.map((k,j)=>fr(kCover(k),j+1,'',`go('cat','${k.id}')`,k.name,kItems(k).length+' '+pl(kItems(k).length,'образ','образа','образов')))];
