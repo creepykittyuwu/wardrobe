@@ -943,7 +943,7 @@ body.key[data-kst=wonder]::after{content:'';position:fixed;left:0;right:0;top:0;
 .ks-plq b{display:block;font:600 clamp(18px,1.8vw,24px) 'Cormorant Garamond',serif;letter-spacing:.06em}
 .ks-plq i{display:block;font:italic 500 13px 'Cormorant Garamond',serif;letter-spacing:.04em;opacity:.8;margin-top:2px}
 .ks-plq small{display:block;font:500 10px 'Special Elite',monospace;letter-spacing:.2em;text-transform:uppercase;opacity:.75}
-.ks-wall{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(190px,42vw),1fr));grid-auto-flow:dense;gap:clamp(20px,3vw,44px) clamp(14px,2.4vw,34px);align-items:start;padding:10px 0 30px}
+.ks-wall{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(190px,42vw),1fr));grid-auto-flow:dense;gap:clamp(20px,3vw,44px) clamp(14px,2.4vw,34px);align-items:center;padding:10px 0 30px}
  /* gilded frame drawn in CSS + SVG corners, picture always shown whole */
 .gf{--fw:clamp(12px,1.6vw,20px);position:relative;padding:var(--fw);background:linear-gradient(135deg,#e9d6a2 0,#bf9a55 18%,#86622c 38%,#cfb070 52%,#9c7738 68%,#dcc285 84%,#6c4e22 100%);box-shadow:inset 0 0 0 1px #3d2810,inset 2px 2px 0 1px rgba(255,246,214,.75),inset -2px -2px 0 1px rgba(70,45,12,.65),0 16px 30px rgba(15,8,10,.55),0 3px 6px rgba(15,8,10,.4)}
 .gf::before{content:'';position:absolute;inset:5px;border:2px dotted rgba(255,240,196,.75);pointer-events:none}
@@ -972,6 +972,7 @@ body.key[data-kst=wonder]::after{content:'';position:fixed;left:0;right:0;top:0;
 .ks-f.s-sq .gf{width:68%;margin:0 auto;--cs:34px}
 .ks-f.s-tall .gf{width:72%;margin:0 auto}
 .ks-f.s-oval .gf,.ks-f.s-arch .gf{margin-top:24px}
+.ks-f.big{align-self:start}
 .ks-f{position:relative;cursor:pointer;transition:transform .45s ease;margin-top:var(--dy,0)}
 .ks-f.big{grid-column:span 2;grid-row:span 2}
 .ks-f{transform:rotate(var(--tilt,0deg));transform-origin:50% 0}
@@ -2249,7 +2250,7 @@ const KWIN=`<svg class="fr" viewBox="0 0 100 180" preserveAspectRatio="none"><pa
 function kSalon(c){
   const cs=catsOf(c.id),its=itemsOf(c.id),fig=KAV[c.id]||(typeof vFig==='function'&&vFig(c))||c.img||heroImg(c);
   const SHP=['port','oval','sq','arch','circ','port','tall','oval','sq','port','circ','arch'];
-  const fr=(img,j,cls,click,name,sub)=>`<div class="ks-f ${cls} s-${j?SHP[j%SHP.length]:'port'}" style="--dy:${[0,26,8,40,14][j%5]}px;--tilt:${j?[-3.5,2.2,-1.2,4,-2.6,1.4,-4.2,2.8][j%8]:0}deg" onclick="${click}"><div class="gf v${j%3} s-${j?SHP[j%SHP.length]:'port'}"><div class="pic"><img src="${img}" alt="" loading="lazy"></div></div><span class="pl"><b>${esc(name)}</b><small>${sub}</small></span></div>`;
+  const fr=(img,j,cls,click,name,sub)=>`<div class="ks-f ${cls} s-${j?SHP[j%SHP.length]:'port'}" style="--dy:0px;--tilt:${j?[-3.5,2.2,-1.2,4,-2.6,1.4,-4.2,2.8][j%8]:0}deg" onclick="${click}"><div class="gf v${j%3} s-${j?SHP[j%SHP.length]:'port'}"><div class="pic"><img src="${img}" alt="" loading="lazy"></div></div><span class="pl"><b>${esc(name)}</b><small>${sub}</small></span></div>`;
   const CLK=`<div class="ks-f ks-clk s-circ" style="--tilt:-6deg"><div class="gf v1 s-circ"><div class="pic"><div class="face"><svg viewBox="0 0 100 100">${Array.from({length:12},(_,i)=>`<text x="50" y="16" text-anchor="middle" font-family="Cormorant Garamond,serif" font-size="9" fill="#3b2a18" transform="rotate(${-i*30} 50 50)">${['XII','I','II','III','IV','V','VI','VII','VIII','IX','X','XI'][(12-i)%12]}</text>`).join('')}<g class="hd h"><path d="M50 50L50 28" stroke="#1c1012" stroke-width="3" stroke-linecap="round"/></g><g class="hd"><path d="M50 50L50 18" stroke="#1c1012" stroke-width="2" stroke-linecap="round"/></g><g class="hd s"><path d="M50 56L50 14" stroke="#8a1f2c" stroke-width=".9"/></g><circle cx="50" cy="50" r="2.6" fill="#8a6428"/></svg></div></div></div><span class="pl"><b>always tea-time</b><small>часы идут назад</small></span></div>`,CDL='<div class="ks-cdl" aria-hidden="true"><span class="pl8"></span><span class="wax"></span><span class="fl"></span></div>';
   const wall0=[fr(fig,0,'big own',`openCh('${c.id}')`,c.name,'the owner'),...cs.map((k,j)=>fr(kCover(k),j+1,'',`go('cat','${k.id}')`,k.name,kItems(k).length+' '+pl(kItems(k).length,'образ','образа','образов')))];
   const wall=[];wall0.forEach((x,i)=>{wall.push(x);if(i===3)wall.push(CDL);if(i===6)wall.push(CLK);if(i===12)wall.push(CDL);if(i===18)wall.push(CDL)});
