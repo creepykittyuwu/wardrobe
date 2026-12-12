@@ -976,6 +976,9 @@ body.key[data-kst=wonder]::after{content:'';position:fixed;left:0;right:0;top:0;
 .ks-f{position:relative;cursor:pointer;transition:transform .45s ease;margin-top:var(--dy,0)}
 .ks-f.big{grid-column:span 2;grid-row:span 2}
 .ks-f{transform:rotate(var(--tilt,0deg));transform-origin:50% 0}
+.ks-f .kf{width:76%!important;margin:0 auto}
+.ks-f.z2 .kf{width:100%!important}
+.ks-f.z1 .kf{width:56%!important}
 .ks-f .kf{display:block;width:100%;height:auto;overflow:visible;filter:drop-shadow(0 12px 16px rgba(10,4,6,.6)) drop-shadow(0 2px 3px rgba(10,4,6,.5))}
 .ks-f.s-rosette .kf{width:86%;margin:0 auto}
 .ks-f.s-keyhole .kf{width:90%;margin:0 auto}
@@ -2276,10 +2279,10 @@ function kFrame(kind,img,fit){const F=KFR[kind]||KFR.panel,H=F.h,id='kf'+(++KFID
 function kSalon(c){
   const cs=catsOf(c.id),its=itemsOf(c.id),fig=KAV[c.id]||(typeof vFig==='function'&&vFig(c))||c.img||heroImg(c);
   const SHP=['panel','keyhole','cartouche','lancet','rosette','tall','panel','lancet','keyhole','cartouche','rosette','tall'];
-  const fr=(img,j,cls,click,name,sub)=>{const k=j?SHP[j%SHP.length]:'own';return `<div class="ks-f ${cls} s-${k}" style="--dy:0px;--tilt:${j?[-3.5,2.2,-1.2,4,-2.6,1.4,-4.2,2.8][j%8]:0}deg" onclick="${click}">${j?kFrame(k,img):`<div class="gf v0 s-port"><div class="pic"><img src="${img}" alt="" loading="lazy"></div></div>`}<span class="pl"><b>${esc(name)}</b><small>${sub}</small></span></div>`};
+  const fr=(img,j,cls,click,name,sub)=>{const k=j?SHP[j%SHP.length]:'own';const sz=j?(' z'+[0,2,0,1,0,0,2,0,1,0,2,0][j%12]):'';return `<div class="ks-f ${cls}${sz} s-${k}" style="--dy:0px;--tilt:${j?[-3.5,2.2,-1.2,4,-2.6,1.4,-4.2,2.8][j%8]:0}deg" onclick="${click}">${j?kFrame(k,img):`<div class="gf v0 s-port"><div class="pic"><img src="${img}" alt="" loading="lazy"></div></div>`}<span class="pl"><b>${esc(name)}</b><small>${sub}</small></span></div>`};
   const CLK=`<div class="ks-f ks-clk s-circ" style="--tilt:-6deg"><div class="gf v1 s-circ"><div class="pic"><div class="face"><svg viewBox="0 0 100 100">${Array.from({length:12},(_,i)=>`<text x="50" y="16" text-anchor="middle" font-family="Cormorant Garamond,serif" font-size="9" fill="#3b2a18" transform="rotate(${-i*30} 50 50)">${['XII','I','II','III','IV','V','VI','VII','VIII','IX','X','XI'][(12-i)%12]}</text>`).join('')}<g class="hd h"><path d="M50 50L50 28" stroke="#1c1012" stroke-width="3" stroke-linecap="round"/></g><g class="hd"><path d="M50 50L50 18" stroke="#1c1012" stroke-width="2" stroke-linecap="round"/></g><g class="hd s"><path d="M50 56L50 14" stroke="#8a1f2c" stroke-width=".9"/></g><circle cx="50" cy="50" r="2.6" fill="#8a6428"/></svg></div></div></div><span class="pl"><b>always tea-time</b><small>часы идут назад</small></span></div>`,CDL='<div class="ks-cdl" aria-hidden="true"><span class="pl8"></span><span class="wax"></span><span class="fl"></span></div>';
   const wall0=[fr(fig,0,'big own',`openCh('${c.id}')`,c.name,'the owner'),...cs.map((k,j)=>fr(kCover(k),j+1,'',`go('cat','${k.id}')`,k.name,kItems(k).length+' '+pl(kItems(k).length,'образ','образа','образов')))];
-  const wall=[];wall0.forEach((x,i)=>{wall.push(x);if(i===3)wall.push(CDL);if(i===6)wall.push(CLK);if(i===12)wall.push(CDL);if(i===18)wall.push(CDL)});
+  const wall=wall0;
   $('view').innerHTML=`<section class="ks"><div class="ks-top"><button class="back" onclick="go('home')">‹ key room</button><div class="ks-plq"><b>${esc(c.name)}</b><i>we’re all mad here</i><small>Wonderland collection · ${cs.length} ${pl(cs.length,'полка','полки','полок')} · ${its.length} ${pl(its.length,'образ','образа','образов')}</small></div><span style="width:90px"></span></div>
     <div class="ks-wall">${wall.join('')}</div></section>
     <main><div class="ks-low"><button onclick="clearF();go('find')">все образы</button><button onclick="clearF();go('fav')">♡ любимое</button><button class="ed" onclick="addCat()">+ полка</button></div>
