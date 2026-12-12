@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 56"><defs><linearGradient id="g" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#f3e2b0"/><stop offset=".45" stop-color="#c9a259"/><stop offset="1" stop-color="#6c4c1e"/></linearGradient><radialGradient id="r" cx=".4" cy=".35" r=".7"><stop offset="0" stop-color="#fff5d6"/><stop offset=".5" stop-color="#d2ab5c"/><stop offset="1" stop-color="#704e1c"/></radialGradient></defs>
+<g stroke="#4a3010" stroke-width=".9">
+<path d="M60 6C48 6 38 16 36 30L36 44H84L84 30C82 16 72 6 60 6Z" fill="url(#g)"/>
+<path d="M60 10V42M50 13L54 42M70 13L66 42M42 21L48 42M78 21L72 42" fill="none" stroke="#5a3c14" stroke-width="1.1" opacity=".75"/>
+<path d="M36 42C26 42 18 38 14 32C10 26 14 20 20 22C25 24 24 30 20 30" fill="none" stroke="#4a3010" stroke-width="4"/>
+<path d="M36 42C26 42 18 38 14 32C10 26 14 20 20 22C25 24 24 30 20 30" fill="none" stroke="url(#g)" stroke-width="2.4"/>
+<path d="M84 42C94 42 102 38 106 32C110 26 106 20 100 22C95 24 96 30 100 30" fill="none" stroke="#4a3010" stroke-width="4"/>
+<path d="M84 42C94 42 102 38 106 32C110 26 106 20 100 22C95 24 96 30 100 30" fill="none" stroke="url(#g)" stroke-width="2.4"/>
+<rect x="30" y="42" width="60" height="9" rx="4.5" fill="url(#g)"/>
+<circle cx="60" cy="46.5" r="5" fill="url(#r)"/></g></svg>

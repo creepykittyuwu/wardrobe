@@ -953,6 +953,22 @@ body.key[data-kst=wonder]::before{background:radial-gradient(ellipse at 50% 20%,
 .gf.v1::before{inset:3px;border:1px solid #e9cf8a}
 .gf.v2{--fw:clamp(14px,2vw,26px);--cs:58px}
 .big .gf{--fw:clamp(16px,2.2vw,30px);--cs:70px}
+/* shapes: round ones lose the corner scrolls and get a crest on top */
+.gf .pic,.gf .pic>img,.gf>.ph{border-radius:inherit}
+.gf .pic::after{border-radius:inherit}
+.gf.s-oval,.gf.s-circ{border-radius:50%}
+.gf.s-arch{border-radius:50% 50% 6px 6px/34% 34% 6px 6px}
+.gf.s-oval::before,.gf.s-circ::before,.gf.s-arch::before{border-radius:inherit}
+.gf.s-oval::after,.gf.s-circ::after,.gf.s-arch::after{inset:auto 0 auto 50%;top:calc(var(--fw) * -1.9);width:clamp(70px,46%,130px);aspect-ratio:120/56;transform:translateX(-50%);background:url(heroes/key/fr/crest.svg) center/contain no-repeat}
+.gf.s-oval .pic>img{aspect-ratio:3/4;object-fit:cover;object-position:50% 22%}
+.gf.s-circ .pic>img{aspect-ratio:1;object-fit:cover;object-position:50% 20%}
+.gf.s-arch .pic>img{aspect-ratio:2/3;object-fit:cover;object-position:50% 20%}
+.gf.s-sq .pic>img{aspect-ratio:1;object-fit:cover;object-position:50% 20%}
+.gf.s-tall .pic>img{aspect-ratio:1/2;object-fit:cover;object-position:50% 30%}
+.ks-f.s-circ .gf{width:84%;margin:28px auto 0}
+.ks-f.s-sq .gf{width:68%;margin:0 auto;--cs:34px}
+.ks-f.s-tall .gf{width:72%;margin:0 auto}
+.ks-f.s-oval .gf,.ks-f.s-arch .gf{margin-top:24px}
 .ks-f{position:relative;cursor:pointer;transition:transform .45s ease;margin-top:var(--dy,0)}
 .ks-f.big{grid-column:span 2;grid-row:span 2}
 .ks-f:hover{transform:translateY(-4px) rotate(var(--tilt,0deg))}
@@ -961,8 +977,6 @@ body.key[data-kst=wonder]::before{background:radial-gradient(ellipse at 50% 20%,
 .ks-f .pl small{font:500 9px 'Special Elite',monospace;letter-spacing:.14em;text-transform:uppercase;opacity:.75}
 .ks-f.own .pl{background:none;box-shadow:none;color:var(--kt)}
 .ks-f.own .pl b{font:italic 600 22px 'Cormorant Garamond',serif}
-.ks-dado{height:clamp(60px,9vh,110px);margin:0 calc(50% - 50vw);background:linear-gradient(180deg,#d8cfd0 0,#cfc5c6 6%,#b9adae 7%,#e3dbdb 8%,#cbc1c2 60%,#a99c9d 100%);box-shadow:inset 0 6px 10px rgba(0,0,0,.18);position:relative}
-.ks-dado::before{content:'';position:absolute;inset:18px 0 auto;height:2px;background:rgba(255,255,255,.5)}
 .ks-low{display:flex;flex-wrap:wrap;gap:10px;justify-content:center;padding:22px 0 8px}
 .ks-low button{padding:9px 16px;border-radius:999px;border:1px solid color-mix(in srgb,var(--kg) 60%,transparent);color:var(--kt);font:500 13px 'Cormorant Garamond',serif;letter-spacing:.06em;background:rgba(40,32,34,.55)}
 .ks-low button:hover{background:var(--kg);color:#2a1d12}
@@ -974,7 +988,12 @@ body.key[data-kst=wonder] #g{transform:none;gap:34px 22px}
 body.key[data-kst=wonder] #g .it{background:none;box-shadow:none;-webkit-backdrop-filter:none;backdrop-filter:none;padding:0;overflow:visible;border:0}
 body.key[data-kst=wonder] #g .it::before{display:none}
 body.key[data-kst=wonder] #g .it::after{display:none}
-body.key[data-kst=wonder] #g .it .gf>.ph{filter:none;border-radius:0;aspect-ratio:832/1216;background-size:contain;background-color:#f3eee8}
+body.key[data-kst=wonder] #g .it .gf>.ph{filter:none;border-radius:inherit;aspect-ratio:832/1216;background-size:contain;background-color:#fff}
+body.key[data-kst=wonder] #g .it .gf.s-oval>.ph{aspect-ratio:3/4.2}
+body.key[data-kst=wonder] #g .it .gf.s-arch>.ph{aspect-ratio:2/3}
+body.key[data-kst=wonder] #g .it .gf.s-tall>.ph{aspect-ratio:1/1.75;background-size:cover}
+body.key[data-kst=wonder] #g .it .gf.s-oval,body.key[data-kst=wonder] #g .it .gf.s-arch{margin-top:22px}
+body.key[data-kst=wonder] #g .it .gf.s-tall{width:78%;margin:0 auto}
 body.key[data-kst=wonder] #g .it:hover{transform:translateY(-4px)}
 body.key[data-kst=wonder] #g .it .cap{color:var(--kt);text-align:center;margin-top:8px}
 /* ---------- compass menu ---------- */
@@ -2207,10 +2226,11 @@ function kIntro(){let seen=false;try{seen=sessionStorage.getItem('kin')==='1'}ca
 const KWIN=`<svg class="fr" viewBox="0 0 100 180" preserveAspectRatio="none"><path d="M0 180V50A50 50 0 0 1 100 50V180Z"/><path class="t" d="M6 180V52A44 44 0 0 1 94 52V180"/><path class="t" d="M50 70V180M6 120H94"/><circle class="t" cx="50" cy="42" r="12"/><path class="t" d="M50 30V54M38 42H62"/><path class="t" d="M14 120V88A14 14 0 0 1 42 88V120M58 120V88A14 14 0 0 1 86 88V120"/></svg>`;
 function kSalon(c){
   const cs=catsOf(c.id),its=itemsOf(c.id),fig=(typeof vFig==='function'&&vFig(c))||c.img||heroImg(c);
-  const fr=(img,j,cls,click,name,sub)=>`<div class="ks-f ${cls}" style="--dy:${[0,26,8,40,14][j%5]}px;--tilt:${[-1,1,0,-.5,.8][j%5]}deg" onclick="${click}"><div class="gf v${j%3}"><div class="pic"><img src="${img}" alt="" loading="lazy"></div></div><span class="pl"><b>${esc(name)}</b><small>${sub}</small></span></div>`;
+  const SHP=['port','oval','sq','arch','circ','port','tall','oval','sq','port','circ','arch'];
+  const fr=(img,j,cls,click,name,sub)=>`<div class="ks-f ${cls} s-${j?SHP[j%SHP.length]:'port'}" style="--dy:${[0,26,8,40,14][j%5]}px;--tilt:${[-1,1,0,-.5,.8][j%5]}deg" onclick="${click}"><div class="gf v${j%3} s-${j?SHP[j%SHP.length]:'port'}"><div class="pic"><img src="${img}" alt="" loading="lazy"></div></div><span class="pl"><b>${esc(name)}</b><small>${sub}</small></span></div>`;
   const wall=[fr(fig,0,'big own',`openCh('${c.id}')`,c.name,'the owner'),...cs.map((k,j)=>fr(kCover(k),j+1,'',`go('cat','${k.id}')`,k.name,kItems(k).length+' '+pl(kItems(k).length,'образ','образа','образов')))];
   $('view').innerHTML=`<section class="ks"><div class="ks-top"><button class="back" onclick="go('home')">‹ key room</button><div class="ks-plq"><b>${esc(c.name)}</b><small>Wonderland collection · ${cs.length} ${pl(cs.length,'полка','полки','полок')} · ${its.length} ${pl(its.length,'образ','образа','образов')}</small></div><span style="width:90px"></span></div>
-    <div class="ks-wall">${wall.join('')}</div></section><div class="ks-dado"></div>
+    <div class="ks-wall">${wall.join('')}</div></section>
     <main><div class="ks-low"><button onclick="clearF();go('find')">все образы</button><button onclick="clearF();go('fav')">♡ любимое</button><button class="ed" onclick="addCat()">+ полка</button></div>
     <form class="find" style="margin-top:14px" onsubmit="event.preventDefault();F.q=$('hq').value.trim().toLowerCase();F.c.clear();go('find')"><input id="hq" placeholder="Найти образ: кружево, корсет, красное…" autocomplete="off" data-lpignore="true" data-form-type="other"><button class="go">Найти</button></form></main>`;
   onresize=null;WALLKEY=null}
@@ -2248,7 +2268,7 @@ function kList(){vList();const m=qs('#view main');if(!m)return;const c=S.chars.f
   else{title=favAll?'Любимое':'Все образы';kick='the whole wardrobe';back="go('home')"}
   const h=document.createElement('div');h.className='kw-hd';h.innerHTML=`<div class="n">${pad(LIST.length%100)}<small>${pl(LIST.length,'образ','образа','образов')}</small></div><div><h1>${esc(title)}</h1><span class="k-mono">◆ ${esc(kick)} ◆</span></div><button class="back" onclick="${back}" aria-label="Назад">‹</button>`;
   m.prepend(h);
-  if(c&&KSTY[c.id]==='wonder'){const g=qs('#g');if(g){const wrap=()=>g.querySelectorAll('.it>.ph').forEach((ph,j)=>{const f=document.createElement('div');f.className='gf v'+([...g.children].indexOf(ph.parentNode)%3);ph.replaceWith(f);f.appendChild(ph)});wrap();new MutationObserver(wrap).observe(g,{childList:true})}}}
+  if(c&&KSTY[c.id]==='wonder'){const g=qs('#g');if(g){const wrap=()=>g.querySelectorAll('.it>.ph').forEach((ph,j)=>{const f=document.createElement('div');const i=[...g.children].indexOf(ph.parentNode);f.className='gf v'+(i%3)+' s-'+['port','oval','arch','port','tall'][i%5];ph.replaceWith(f);f.appendChild(ph)});wrap();new MutationObserver(wrap).observe(g,{childList:true})}}}
 /* compass menu on every page */
 function kMenuMount(on){let b=$('kCmp'),m=$('kMenu');
   if(!on){b&&b.remove();m&&m.remove();return}
