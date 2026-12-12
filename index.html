@@ -889,7 +889,7 @@ body.key dialog{background:var(--kbg);color:var(--kt);border:1px solid var(--kl)
   background:repeating-conic-gradient(color-mix(in srgb,var(--ka) 16%,var(--kbg)) 0 25%,var(--kbg) 0 50%) 0 0/80px 80px;-webkit-mask:linear-gradient(180deg,transparent,#000 60%);mask:linear-gradient(180deg,transparent,#000 60%)}
 .kh .big{position:relative;z-index:1;margin:clamp(10px,3vh,30px) 0 0;font:400 clamp(58px,12vw,180px)/.85 'Anton',Impact,sans-serif;letter-spacing:.02em;color:var(--ka);text-transform:uppercase;transform:perspective(600px) rotateX(18deg);text-shadow:0 10px 40px color-mix(in srgb,var(--ka) 30%,transparent);white-space:nowrap}
 .kh .k-pal{margin-top:14px;z-index:3}
-@media(max-width:700px){.k-win{width:44vw}.k-stage{height:min(96vw,74vh)}}
+@media(max-width:700px){.k-win{width:44vw}.k-stage{height:min(96vw,74vh)}.kh .back{font-size:0;gap:0}.kh .top>span{display:none}}
 /* dossier */
 .kd{position:relative;width:min(1200px,calc(100% - 24px));margin:clamp(28px,6vh,60px) auto 0;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,.85fr);overflow:hidden;background:var(--ka);color:var(--kbg);min-height:clamp(320px,40vw,480px);clip-path:polygon(0 0,100% 0,100% 100%,6% 100%,0 88%)}
 .kd .tx{position:relative;z-index:2;padding:clamp(22px,4vw,54px)}
@@ -930,6 +930,61 @@ body.key #g .it .fv{color:var(--kb)}
 body.key #g .it .nw{background:var(--kb);color:#fff}
 @media(min-width:900px){body.key #g{transform:perspective(1800px) rotateY(-4deg);transform-origin:left center}}
 
+
+/* ---------- «Ключи» per-hero style: Wonderland (Nielle) ---------- */
+body.key[data-kst=wonder]{--kbg:#1a1214;--ka:#f0c9d2;--kb:#a3253f;--kt:#fbf1ea;--kg:#d8bf86}
+body.key[data-kst=wonder]::before{background:linear-gradient(180deg,rgba(26,18,20,.28),rgba(26,18,20,.7) 55%,#1a1214 92%),url(heroes/key/wonder_garden.jpg) center 30%/cover no-repeat fixed}
+body.key[data-kst=wonder] .k-floor{background:repeating-conic-gradient(#f3e6dc 0 25%,#7d1f33 0 50%) 0 0/90px 90px;opacity:.55}
+body.key[data-kst=wonder] .kh .big{font:400 clamp(80px,14vw,210px)/.9 'Pinyon Script',cursive;text-transform:none;color:var(--ka);transform:rotate(-5deg);text-shadow:3px 3px 0 var(--kb),0 10px 40px rgba(0,0,0,.6)}
+body.key[data-kst=wonder] .kh .ttl .k-cap{font-family:'Cormorant Garamond',serif;font-style:italic;letter-spacing:.08em;text-transform:none;font-size:clamp(18px,1.8vw,26px)}
+/* shelves are little doors in the hedge */
+body.key[data-kst=wonder] .k-win{aspect-ratio:3/5}
+body.key[data-kst=wonder] .k-win .gl{clip-path:inset(0 round 999px 999px 6px 6px);box-shadow:inset 0 0 0 6px #3b2a1c}
+body.key[data-kst=wonder] .k-win svg.fr path,body.key[data-kst=wonder] .k-win svg.fr circle{stroke:var(--kg)}
+body.key[data-kst=wonder] .k-win .vine{position:absolute;inset:-17% -22% auto;height:30%;pointer-events:none;background:url(heroes/v/nielle/bouquet.webp) center top/contain no-repeat;filter:drop-shadow(0 6px 10px rgba(0,0,0,.5))}
+body.key[data-kst=wonder] .k-win .knob{position:absolute;right:14%;top:62%;width:9%;aspect-ratio:1;border-radius:50%;background:radial-gradient(circle at 35% 35%,#fff3c9,var(--kg) 45%,#6f5426);box-shadow:0 2px 4px rgba(0,0,0,.5)}
+body.key[data-kst=wonder] .k-win .cp b{font:italic 500 clamp(20px,2vw,28px) 'Cormorant Garamond',serif;letter-spacing:.04em;text-transform:none}
+body.key[data-kst=wonder] .k-win .card{position:absolute;left:50%;top:calc(100% + 10px);transform:translateX(-50%) rotate(-3deg);background:#fbf6ef;color:#2a1a1c;padding:8px 18px 8px 26px;border-radius:6px;box-shadow:0 6px 16px rgba(0,0,0,.45);font:italic 600 clamp(16px,1.5vw,21px) 'Cormorant Garamond',serif;white-space:nowrap;opacity:0;transition:opacity .4s}
+body.key[data-kst=wonder] .k-win .card::before{content:'♥';position:absolute;left:8px;top:4px;color:var(--kb);font-size:14px}
+body.key[data-kst=wonder] .k-win .card small{display:block;font:600 10px 'Special Elite',monospace;color:var(--kb);letter-spacing:.14em;font-style:normal}
+body.key[data-kst=wonder] .k-win[data-d="0"] .card{opacity:1}
+body.key[data-kst=wonder] .k-win .cp{display:none}
+body.key[data-kst=wonder] .k-arr{color:var(--kg);border-color:color-mix(in srgb,var(--kg) 60%,transparent)}
+.kw-deco{position:absolute;inset:0;pointer-events:none;z-index:4}
+.kw-deco img{position:absolute;filter:drop-shadow(0 8px 12px rgba(0,0,0,.45));animation:k-bob 6s ease-in-out infinite}
+@keyframes k-bob{0%,100%{translate:0 0}50%{translate:0 -8px}}
+.kw-sub{font:italic 500 clamp(16px,1.6vw,22px) 'Cormorant Garamond',serif;color:var(--kg);margin-top:6px}
+/* dossier = the Down the Rabbit Hole poster */
+.kd-poster{width:min(1200px,calc(100% - 24px));margin:clamp(30px,6vh,60px) auto 0;position:relative}
+.kd-poster .np{box-shadow:0 0 0 1px var(--kg),0 0 0 8px #1a1214,0 0 0 9px color-mix(in srgb,var(--kg) 60%,transparent),0 30px 80px rgba(0,0,0,.55)}
+.kd-poster .lbl{display:block;text-align:center;margin-bottom:14px}
+/* shelves list as playing cards */
+body.key[data-kst=wonder] .k-shelves button{background:#fbf6ef;color:#2a1a1c;border:0;border-radius:8px;clip-path:none;box-shadow:0 6px 16px rgba(0,0,0,.35);position:relative;padding:14px 14px 14px 30px}
+body.key[data-kst=wonder] .k-shelves button::before{content:'♥';position:absolute;left:10px;top:12px;color:var(--kb)}
+body.key[data-kst=wonder] .k-shelves button:nth-child(4n+2)::before{content:'♠';color:#2a1a1c}
+body.key[data-kst=wonder] .k-shelves button:nth-child(4n+3)::before{content:'♦'}
+body.key[data-kst=wonder] .k-shelves button:nth-child(4n)::before{content:'♣';color:#2a1a1c}
+body.key[data-kst=wonder] .k-shelves button b{font:italic 600 17px 'Cormorant Garamond',serif;text-transform:none;letter-spacing:0}
+body.key[data-kst=wonder] .k-shelves button small{color:var(--kb)}
+body.key[data-kst=wonder] .k-shelves button:hover{transform:translateY(-3px) rotate(-1.5deg);background:#fff}
+/* her shelf pages: looking-glass frames */
+body.key[data-kst=wonder] .kw-hd h1{font:400 clamp(60px,8vw,120px)/.95 'Pinyon Script',cursive;text-transform:none;color:var(--ka);text-shadow:3px 3px 0 var(--kb)}
+body.key[data-kst=wonder] .kw-hd .n{color:var(--kg)}
+body.key[data-kst=wonder] #g{transform:none}
+body.key[data-kst=wonder] #g .it{border-radius:999px 999px 999px 999px/60% 60% 40% 40%;padding:14px;background:#fbf6ef;box-shadow:0 0 0 3px var(--kg),0 0 0 7px #1a1214,0 0 0 9px color-mix(in srgb,var(--kg) 70%,transparent),0 18px 40px rgba(0,0,0,.5)}
+body.key[data-kst=wonder] #g .it::before{border-radius:inherit;border-color:color-mix(in srgb,var(--kg) 60%,transparent)}
+body.key[data-kst=wonder] #g .it .ph{border-radius:999px 999px 999px 999px/58% 58% 42% 42%;filter:sepia(.25) saturate(.85)}
+body.key[data-kst=wonder] #g .it:hover .ph{filter:none}
+body.key[data-kst=wonder] #g .it .cap{color:#7a5a4a;text-align:center}
+/* falling down the rabbit hole */
+#kFall{position:fixed;inset:0;z-index:90;pointer-events:none;overflow:hidden;opacity:0;background:radial-gradient(circle at 50% 50%,#000 0,#1a1214 30%,transparent 75%)}
+#kFall.on{animation:k-fallbg 1.9s ease forwards}
+@keyframes k-fallbg{0%{opacity:0;transform:scale(1.6)}20%,70%{opacity:1;transform:scale(1)}100%{opacity:0;transform:scale(.6)}}
+#kFall .sp{position:absolute;left:50%;top:50%;width:160vmax;height:160vmax;margin:-80vmax 0 0 -80vmax;border-radius:50%;background:repeating-conic-gradient(#f3e6dc 0 7.5deg,#7d1f33 0 15deg);-webkit-mask:radial-gradient(circle,transparent 8%,#000 9%,#000 40%,transparent 60%);mask:radial-gradient(circle,transparent 8%,#000 9%,#000 40%,transparent 60%);opacity:.35;animation:k-swirl 1.9s linear}
+@keyframes k-swirl{to{transform:rotate(240deg) scale(.4)}}
+#kFall img{position:absolute;width:var(--w);animation:k-drop 1.9s cubic-bezier(.4,0,.6,1) both;animation-delay:var(--d)}
+@keyframes k-drop{0%{opacity:0;transform:translate(0,-30vh) rotate(0) scale(1.4)}20%{opacity:1}100%{opacity:0;transform:translate(var(--tx),var(--ty)) rotate(var(--r)) scale(.1)}}
+@media(prefers-reduced-motion:reduce){#kFall,#kFall *,.kw-deco img{animation:none!important}}
 /* ---------- compass menu ---------- */
 #kCmp{position:fixed;right:clamp(12px,2vw,26px);top:calc(max(14px,env(safe-area-inset-top)) + 68px);z-index:40;width:48px;height:48px;display:grid;place-items:center;color:var(--ka);border-radius:50%;background:color-mix(in srgb,var(--kbg) 75%,transparent);border:1px solid var(--kl);backdrop-filter:blur(10px)}
 #kCmp svg{width:30px;height:30px}#kCmp svg path{fill:currentColor}
@@ -1975,7 +2030,7 @@ function zBurst(kind,seed,ch){const r=zRng(seed+kind);
 }
 function zCirc(txt,id){const t=(txt.repeat(3)).slice(0,64);return `<svg viewBox="0 0 120 120"><defs><path id="zcp${id}" d="M60 60m-46 0a46 46 0 1 1 92 0a46 46 0 1 1-92 0"/></defs><circle class="c" cx="60" cy="60" r="56"/><circle class="c" cx="60" cy="60" r="34"/><text><textPath href="#zcp${id}">${esc(t)}</textPath></text><path class="st" d="M60 44C61 56 64 59 76 60C64 61 61 64 60 76C59 64 56 61 44 60C56 59 59 56 60 44Z"/></svg>`}
 function zRain(on){let r=document.getElementById('npRain');if(on&&!r&&window.npRain){r=document.createElement('div');r.id='npRain';r.innerHTML=npRain('heroes/v/nielle/');document.querySelector('.atmo').after(r)}else if(!on&&r)r.remove()}
-function zApply(c){const b=document.body;zRain(THM==='sky'&&c&&c.id==='ch1');if(THM!=='sky'){delete b.dataset.vibe;b.style.removeProperty('--za');b.style.removeProperty('--zhero');return}
+function zApply(c){const b=document.body;zRain((THM==='sky'||THM==='key')&&c&&c.id==='ch1');if(THM!=='sky'){delete b.dataset.vibe;b.style.removeProperty('--za');b.style.removeProperty('--zhero');return}
   const home=!c;b.dataset.vibe=home?'cosmos':vibeOf(c);b.style.setProperty('--za',home?VIBES.cosmos.acc:accOf(c));
   const u=c&&(vBg(c)||heroImg(c));if(u)b.style.setProperty('--zhero',`url('${u}')`);else b.style.removeProperty('--zhero')}
 function zCollage(c){
@@ -2079,8 +2134,10 @@ const KDEF={'ch1':'rose','ch1791830474154':'rust','ch1791896842231':'moss','ch17
 let KROOM='pearl';try{KROOM=KPAL[localStorage.getItem('wkpal')]?localStorage.getItem('wkpal'):'pearl'}catch(e){}
 const kPalOf=c=>c&&KPAL[c.kpal]?c.kpal:c&&KDEF[c.id]||'pearl';
 const KI={};let kClock=null;
+const KSTY={'ch1':'wonder'};
 function kApply(c){const b=document.body,on=THM==='key';kMenuMount(on);
-  if(!on){['--kbg','--ka','--kb','--kt'].forEach(v=>b.style.removeProperty(v));return}
+  const st=on&&c&&KSTY[c.id];if(st)b.dataset.kst=st;else delete b.dataset.kst;
+  if(!on||st){['--kbg','--ka','--kb','--kt'].forEach(v=>b.style.removeProperty(v));return}
   const p=KPAL[c?kPalOf(c):KROOM];b.style.setProperty('--kbg',p[1]);b.style.setProperty('--ka',p[2]);b.style.setProperty('--kb',p[3]);b.style.setProperty('--kt',p[4])}
 function kPicker(cur,fn){return `<div class="k-pal">${Object.entries(KPAL).map(([k,p])=>`<button class="${k===cur?'on':''}" style="--bg:${p[1]};--a:${p[2]};--b:${p[3]}" title="${p[0]}" aria-label="Палитра ${p[0]}" onclick="${fn}('${k}')"></button>`).join('')}</div>`}
 function kSetRoom(k){KROOM=k;try{localStorage.setItem('wkpal',k)}catch(e){}render()}
@@ -2133,8 +2190,13 @@ function kDrag(el,k){
       if(Math.hypot(u.clientX-hx,u.clientY-hy)<r*1.8){kTurn(g,k)}else{g.remove();g=null;el.classList.remove('gone')}}};
   el.onkeydown=e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();kInsert(el,k)}};
 }
-function kInsert(el,k){kTape(k.go)}
-function kTurn(g,k){if(g)g.remove();qs('#kLock')&&qs('#kLock').classList.remove('near');kTape(k.go)}
+function kInsert(el,k){kGoTo(k)}
+function kTurn(g,k){if(g)g.remove();qs('#kLock')&&qs('#kLock').classList.remove('near');kGoTo(k)}
+function kGoTo(k){if(KSTY[k.id]==='wonder')kFall(k.go);else kTape(k.go)}
+function kFall(after){let f=$('kFall');if(!f){f=document.createElement('div');f.id='kFall';document.body.appendChild(f)}
+  const B='heroes/v/nielle/',bits=['cards_top','cards_a','rose_s1','rose_s2','rose_s3','watch','cup_small','rose_s4','cards_b','rose_s5','teapot','rose_red'];
+  f.innerHTML='<div class="sp"></div>'+bits.map((n,i)=>{const a=i/bits.length*Math.PI*2,r=34+i%3*8;return `<img src="${B+n}.webp" alt="" style="left:${(50+Math.cos(a)*r).toFixed(1)}%;top:${(50+Math.sin(a)*r).toFixed(1)}%;--w:${(6+i%4*2.5).toFixed(1)}vmin;--tx:${(-Math.cos(a)*r*1.1).toFixed(1)}vw;--ty:${(-Math.sin(a)*r*.9).toFixed(1)}vh;--r:${(i%2?1:-1)*(200+i*30)}deg;--d:${(i*.05).toFixed(2)}s">`}).join('');
+  f.classList.remove('on');void f.offsetWidth;f.classList.add('on');setTimeout(()=>after&&after(),800);setTimeout(()=>f.classList.remove('on'),2000)}
 function kDoor(id,where){if(id){charId=id;clearF();go('shelf')}else if(where==='all'){favAll=false;clearF();go('all')}else{favAll=true;clearF();go('all')}scrollTo(0,0)}
 /* tapes sweeping across with floating outlines of things from a wardrobe */
 const KOBJ=['<path d="M8 52c10-2 18-10 22-22l6 4c-2 10 2 18 12 20l14 2v6H8z"/><path d="M50 56l2-14"/>','<path d="M32 10a6 6 0 1 1 6 6v6L6 44h52L38 22"/>','<path d="M24 8h16v8H24zM20 16h24l4 10v28a4 4 0 0 1-4 4H20a4 4 0 0 1-4-4V26z"/><path d="M22 34h20"/>','<circle cx="16" cy="48" r="8"/><circle cx="48" cy="48" r="8"/><path d="M22 42L52 8M42 42L12 8"/>','<path d="M26 58V30h12v28zM28 30V16l8-8v22"/>','<path d="M32 6l6 14 14 2-10 10 3 14-13-7-13 7 3-14L12 22l14-2z"/>','<path d="M14 10h36l-6 44H20z"/><path d="M14 10c6 8 30 8 36 0"/>'];
@@ -2153,19 +2215,20 @@ function kIntro(){let seen=false;try{seen=sessionStorage.getItem('kin')==='1'}ca
 const KWIN=`<svg class="fr" viewBox="0 0 100 180" preserveAspectRatio="none"><path d="M0 180V50A50 50 0 0 1 100 50V180Z"/><path class="t" d="M6 180V52A44 44 0 0 1 94 52V180"/><path class="t" d="M50 70V180M6 120H94"/><circle class="t" cx="50" cy="42" r="12"/><path class="t" d="M50 30V54M38 42H62"/><path class="t" d="M14 120V88A14 14 0 0 1 42 88V120M58 120V88A14 14 0 0 1 86 88V120"/></svg>`;
 function kHall(){
   const c=S.chars.find(x=>x.id===charId),cs=catsOf(charId),n=cs.length;let i=Math.min(KI[charId]||0,Math.max(0,n-1));KI[charId]=i;
-  const its=itemsOf(charId),h=H_(c.id),fig=(typeof vFig==='function'&&vFig(c))||c.img||heroImg(c);
+  const its=itemsOf(charId),h=H_(c.id),fig=(typeof vFig==='function'&&vFig(c))||c.img||heroImg(c),W=KSTY[c.id]==='wonder',NB='heroes/v/nielle/';
+  const deco=W?`<div class="kw-deco">${[['chibi_bunny',4,58,9],['teapot',86,62,8],['watch',90,16,5.5],['rose_white',3,22,5],['cards_b',12,8,6],['chibi_daisy',80,30,7.5],['cup_small',14,74,6]].map(([n,x,y,w],j)=>`<img src="${NB+n}.webp" alt="" style="left:${x}%;top:${y}%;width:${w}vw;min-width:46px;animation-delay:${j*.7}s">`).join('')}</div>`:'';
   $('view').innerHTML=`<section class="kh">${korn()}<div class="k-floor"></div>
    <div class="top"><button class="back" onclick="go('home')"><svg viewBox="0 0 24 24"><path d="M10 6L4 12l6 6M4 12h10a6 6 0 0 1 6 6"/></svg>Key room</button>
-     <div class="ttl"><span class="k-cap">${esc(c.name)} · archive</span><br><span class="k-sub">◆ ${n} ${pl(n,'полка','полки','полок')} · ${its.length} ${pl(its.length,'образ','образа','образов')} ◆</span></div><span style="width:110px"></span></div>
-   <div class="k-stage" id="kStage">${cs.map((k,j)=>`<div class="k-win" data-j="${j}"><div class="gl" style="background-image:url('${kCover(k)}')"></div>${KWIN}<div class="cp"><b>${esc(k.name)}</b><span class="k-mono">${kItems(k).length} ${pl(kItems(k).length,'образ','образа','образов')}</span></div></div>`).join('')||`<div class="empty" style="padding-top:120px">Полок пока нет.<button class="pbtn ed" onclick="addCat()">+ полка</button></div>`}
+     <div class="ttl"><span class="k-cap">${W?esc(c.name)+'’s Wonderland':esc(c.name)+' · archive'}</span><br><span class="k-sub">◆ ${n} ${pl(n,'полка','полки','полок')} · ${its.length} ${pl(its.length,'образ','образа','образов')} ◆</span></div><span style="width:110px"></span></div>
+   <div class="k-stage" id="kStage">${cs.map((k,j)=>`<div class="k-win" data-j="${j}"><div class="gl" style="background-image:url('${kCover(k)}')"></div>${KWIN}${W?`<div class="vine"></div><div class="knob"></div><div class="card">${esc(k.name)}<small>${kItems(k).length} ${pl(kItems(k).length,'образ','образа','образов')}</small></div>`:''}<div class="cp"><b>${esc(k.name)}</b><span class="k-mono">${kItems(k).length} ${pl(kItems(k).length,'образ','образа','образов')}</span></div></div>`).join('')||`<div class="empty" style="padding-top:120px">Полок пока нет.<button class="pbtn ed" onclick="addCat()">+ полка</button></div>`}
      ${n>1?`<button class="k-arr l" onclick="kStep(-1)" aria-label="Предыдущая полка">‹</button><button class="k-arr r" onclick="kStep(1)" aria-label="Следующая полка">›</button>`:''}</div>
-   <div class="big">${esc(c.name)}</div>
-   <div class="ed">${kPicker(kPalOf(c),'kSetHero')}</div></section>
-  <section class="kd"><span class="vt">Chronicle ◆ ${esc(h.s||c.name)}</span><div class="tx"><span class="at">@${esc(c.name)}</span><h2>${esc(c.name)}</h2>
+   <div class="big">${esc(c.name)}</div>${W?'<div class="kw-sub">down the rabbit hole · curiouser &amp; curiouser</div>':''}
+   ${W?'':`<div class="ed">${kPicker(kPalOf(c),'kSetHero')}</div>`}${deco}</section>
+  ${W&&window.npPoster?`<section class="kd-poster"><span class="lbl k-sub">◆ character archive — 001 ◆</span>${npPoster('heroes/v/nielle/',true)}</section>`:`<section class="kd"><span class="vt">Chronicle ◆ ${esc(h.s||c.name)}</span><div class="tx"><span class="at">@${esc(c.name)}</span><h2>${esc(c.name)}</h2>
     <div class="chips">${(c.role||ROLE[c.id]||h.s||'').split('·').map(s=>s.trim()).filter(Boolean).map(s=>`<span>${esc(s)}</span>`).join('')||`<span>${esc(h.s||'герой')}</span>`}</div>
     <p>${esc(h.mood||c.desc||'')}</p>
     <div class="st"><div><b>${its.length}</b><small>образов</small></div><div><b>${n}</b><small>полок</small></div><div><b>${its.filter(x=>x.fav).length}</b><small>любимых</small></div></div></div>
-    <div class="im">${fig?`<img src="${fig}" alt="">`:''}</div></section>
+    <div class="im">${fig?`<img src="${fig}" alt="">`:''}</div></section>`}
   <main><div class="k-shelves">${cs.map(k=>`<button onclick="go('cat','${k.id}')"><b>${esc(k.name)}</b><small>${kItems(k).length}</small></button>`).join('')}<button class="ed" onclick="addCat()"><b>+ полка</b><small>new</small></button><button onclick="clearF();go('fav')"><b>♥ любимое</b><small>${its.filter(x=>x.fav).length}</small></button><button onclick="clearF();go('find')"><b>все образы</b><small>${its.length}</small></button></div>
     <form class="find" style="margin-top:22px" onsubmit="event.preventDefault();F.q=$('hq').value.trim().toLowerCase();F.c.clear();go('find')"><input id="hq" placeholder="Найти образ: кружево, корсет, красное…" autocomplete="off" data-lpignore="true" data-form-type="other"><button class="go">Найти</button></form></main>`;
   kLayout();
