@@ -884,9 +884,19 @@ try{SZ=localStorage.getItem('wds')||'m'}catch(e){}
 if(!['s','m','l'].includes(SZ))SZ='m';document.body.dataset.sz=SZ;
 try{const s=localStorage.getItem('wd');if(s)S=JSON.parse(s);G=JSON.parse(localStorage.getItem('wdg')||'{}');dirty=localStorage.getItem('wdd')==='1';lastPush=+localStorage.getItem('wdp')||0}catch(e){}
 function toast(t){const e=$('st');e.textContent=t;e.classList.add('on');clearTimeout(toast.t);toast.t=setTimeout(()=>e.classList.remove('on'),2800)}
-function save(){try{localStorage.setItem('wd',JSON.stringify(S))}catch(e){toast('Память браузера заполнена, сохрани на GitHub')}}
+/* хранилище: IndexedDB (много места, картинки не теряются) + localStorage как быстрая копия */
+const IDB_N='wardrobe:'+location.pathname.replace(/index\.html$/,'');let idbP=null,idbQ=Promise.resolve();
+function idb(){return idbP||(idbP=new Promise((ok,no)=>{try{const r=indexedDB.open(IDB_N,1);r.onupgradeneeded=()=>{if(!r.result.objectStoreNames.contains('kv'))r.result.createObjectStore('kv')};r.onsuccess=()=>ok(r.result);r.onerror=()=>no(r.error);r.onblocked=()=>no(Error('закрой другие вкладки гардероба'))}catch(e){no(e)}}))}
+function idbGet(k){return idb().then(db=>new Promise((ok,no)=>{const q=db.transaction('kv').objectStore('kv').get(k);q.onsuccess=()=>ok(q.result);q.onerror=()=>no(q.error)}))}
+function idbSet(k,v){const run=()=>idb().then(db=>new Promise((ok,no)=>{const t=db.transaction('kv','readwrite');t.objectStore('kv').put(v,k);t.oncomplete=()=>ok();t.onerror=t.onabort=()=>no(t.error||Error('запись отменена'))}));const p=idbQ.then(run);idbQ=p.catch(()=>{});return p}
+function save(){const t=Date.now();let ls=true;
+  try{localStorage.setItem('wd',JSON.stringify(S));localStorage.setItem('wdt',t)}catch(e){ls=false;try{localStorage.removeItem('wd');localStorage.setItem('wdt',t)}catch(_){}}
+  let snap;try{snap=structuredClone(S)}catch(e){snap=JSON.parse(JSON.stringify(S))}
+  return idbSet('S',{S:snap,dirty,t}).catch(e=>{if(!ls)toast('Не получилось сохранить в браузере ('+(e&&e.message||e)+'). Сохрани на GitHub, пока не закрыла вкладку')})}
+async function idbLoad(){try{const r=await idbGet('S');const lt=+localStorage.getItem('wdt')||0,hasLs=!!localStorage.getItem('wd');
+  if(r&&r.S&&Array.isArray(r.S.items)&&(!hasLs||(+r.t||0)>=lt)){S=r.S;dirty=!!r.dirty||dirty;return true}}catch(e){}return false}
 function mark(v){dirty=v;try{localStorage.setItem('wdd',v?'1':'0')}catch(e){}$('bPush').classList.toggle('dot',v)}
-function commit(){save();mark(true)}
+function commit(){mark(true);save()}
 function clean(){const n=S.items.length+S.cats.length;S.items=S.items.filter(i=>i.id!=='i1'&&i.id!=='i2');S.cats=S.cats.filter(c=>!['c1','c2','c3'].includes(c.id)||S.items.some(i=>i.cat===c.id));return n!==S.items.length+S.cats.length}
 // старые данные без персонажей: всё уходит к первому персонажу
 function migrate(){
@@ -942,8 +952,13 @@ const COL=[
 const colSrc=d=>{d=d||'';const m=d.match(/main colou?r:\s*([^.]*)/i);return m?m[1]:d.slice(0,160)};
 const colorsOf=i=>{const t=colSrc(i.desc);return COL.filter(c=>c[3].test(t)).map(c=>c[0])};
 const filterOn=()=>!!(F.q||F.c.size);
+const SYN=Object.entries({'кружев':['lace'],'корсаж':['bodice','corset'],'корсет':['corset','bustier'],'красн':['red','crimson','scarlet','burgundy'],'бордов':['burgundy','wine','maroon'],'черн':['black'],'бел':['white','ivory','cream'],'кремов':['cream','ivory'],'розов':['pink','rose'],'голуб':['light blue','sky blue','baby blue','blue'],'син':['blue','navy'],'зелен':['green','emerald','mint'],'мятн':['mint'],'желт':['yellow'],'оранж':['orange'],'фиолет':['purple','violet'],'сирен':['lilac','lavender'],'лаванд':['lavender'],'серебр':['silver'],'сер':['gray','grey','charcoal'],'беж':['beige','nude','tan'],'коричн':['brown','chocolate'],'золот':['gold'],
+ 'плать':['dress','gown'],'юбк':['skirt'],'брюк':['pants','trousers'],'штан':['pants','trousers'],'шорт':['shorts'],'джинс':['jeans','denim'],'футболк':['t-shirt','tee'],'рубаш':['shirt'],'блуз':['blouse'],'свитер':['sweater','jumper'],'кофт':['cardigan','sweater','hoodie'],'кардиган':['cardigan'],'худи':['hoodie'],'пиджак':['blazer','jacket'],'жакет':['jacket','blazer'],'куртк':['jacket'],'пальт':['coat'],'шуб':['fur coat','fur'],'мех':['fur'],'купальн':['swimsuit','bikini','swim'],'бикини':['bikini'],'бель':['lingerie','underwear','bra'],'лифчик':['bra'],'пижам':['pajama','pyjama','sleepwear'],'халат':['robe'],'чулк':['stockings','thigh-high'],'колгот':['tights','pantyhose'],'носк':['socks'],'гольф':['knee socks','knee-high'],'туфл':['shoes','heels','pumps'],'каблук':['heels'],'ботильон':['ankle boots'],'ботин':['boots'],'сапог':['boots'],'кроссов':['sneakers','trainers'],'кед':['sneakers'],'сандал':['sandals'],'босонож':['sandals'],'шляп':['hat'],'кепк':['cap'],'берет':['beret'],'бант':['bow'],'лент':['ribbon'],'жемчуг':['pearl'],'серьг':['earrings'],'колье':['necklace'],'ожерел':['necklace'],'чокер':['choker'],'перчат':['gloves'],'сумк':['bag','purse'],'очк':['glasses','sunglasses'],'заколк':['hairpin','hair clip'],'ободок':['headband'],'корон':['crown','tiara'],'фат':['veil'],
+ 'прозрач':['sheer','transparent','see-through'],'шелк':['silk'],'атлас':['satin'],'бархат':['velvet'],'кожан':['leather'],'кож':['leather'],'латекс':['latex'],'вязан':['knit'],'шифон':['chiffon'],'тюл':['tulle'],'органз':['organza'],'топ':['top'],'кроп':['crop'],'мини':['mini'],'миди':['midi'],'макси':['maxi'],'длинн':['long','maxi'],'коротк':['short','mini','cropped'],'облега':['fitted','bodycon','tight'],'пышн':['puffy','voluminous','full skirt'],'спорт':['sport','athletic','gym'],'вечерн':['evening','gown'],'свадеб':['wedding','bridal'],'зимн':['winter'],'летн':['summer'],'осен':['autumn','fall'],'весен':['spring'],'пляж':['beach','swim'],'цветоч':['floral','flower'],'клетк':['plaid','check','tartan'],'клетчат':['plaid','check','tartan'],'полоск':['stripe'],'горош':['polka dot'],'рюш':['ruffle','frill'],'оборк':['ruffle','frill'],'вырез':['cutout','neckline','slit'],'разрез':['slit'],'декольт':['neckline','cleavage','plunging'],'открыт':['off-shoulder','open','backless','strapless'],'спин':['back','backless'],'бретел':['strap'],'рукав':['sleeve'],'без рукав':['sleeveless'],'гот':['gothic','goth'],'лолит':['lolita'],'школ':['school','uniform'],'униформ':['uniform'],'горнич':['maid'],'кимоно':['kimono'],'ханьфу':['hanfu'],'ципао':['qipao','cheongsam'],'медсестр':['nurse'],'кролик':['bunny','rabbit'],'ушк':['ears'],'сердеч':['heart'],'звезд':['star'],'вишн':['cherry'],'клубни':['strawberry']}).sort((a,b)=>b[0].length-a[0].length);
+const normQ=v=>String(v||'').toLowerCase().replace(/ё/g,'е');
+function termHit(h,t){if(h.includes(t))return true;const k=SYN.find(([r])=>t.startsWith(r)||(t.length>=3&&r.startsWith(t)));return !!k&&k[1].some(w=>h.includes(w))}
 function match(i){
-  if(F.q&&!((i.desc||'')+' '+(i.nai||'')+' '+catName(i.cat)).toLowerCase().includes(F.q))return false;
+  if(F.q){const h=normQ((i.desc||'')+' '+(i.nai||'')+' '+catName(i.cat));if(!normQ(F.q).split(/[\s,;]+/).filter(Boolean).every(t=>termHit(h,t)))return false}
   if(F.c.size){const cs=colorsOf(i);for(const k of F.c)if(!cs.includes(k))return false}
   return true;
 }
@@ -1269,49 +1284,62 @@ function saveGh(){G={u:$('gUser').value.trim(),r:$('gRepo').value.trim(),t:$('gT
 const api=p=>`https://api.github.com/repos/${G.u}/${G.r}/contents/${p}`;
 const hd=()=>({Authorization:'Bearer '+G.t,Accept:'application/vnd.github+json'});
 const b64=s=>btoa(unescape(encodeURIComponent(s)));
-async function put(path,content64,msg){
-  let sha;const r=await fetch(api(path),{headers:hd()});if(r.ok)sha=(await r.json()).sha;
-  const w=await fetch(api(path),{method:'PUT',headers:hd(),body:JSON.stringify({message:msg,content:content64,sha})});
-  if(!w.ok)throw new Error((await w.json()).message);
+const unb64=s=>new TextDecoder().decode(Uint8Array.from(atob(s.replace(/\s/g,'')),c=>c.charCodeAt(0)));
+async function blobSha(c64){const bin=atob(c64),head=new TextEncoder().encode('blob '+bin.length+'\0'),u=new Uint8Array(head.length+bin.length);u.set(head);for(let i=0;i<bin.length;i++)u[head.length+i]=bin.charCodeAt(i);
+  return [...new Uint8Array(await crypto.subtle.digest('SHA-1',u))].map(x=>x.toString(16).padStart(2,'0')).join('')}
+const sleep=ms=>new Promise(r=>setTimeout(r,ms));
+/* запись файла на GitHub. expect — sha, который файл должен иметь сейчас (защита от затирания чужих изменений).
+   Одинаковые файлы повторно не отправляются; временные ошибки GitHub повторяются с паузой. */
+async function put(path,content64,msg,expect){
+  for(let a=0;;a++){
+    let sha;
+    if(expect!==undefined)sha=expect||undefined;
+    else{const r=await fetch(api(path)+'?t='+Date.now(),{headers:hd(),cache:'no-store'});if(r.ok){sha=(await r.json()).sha;try{if(sha===await blobSha(content64))return sha}catch(e){}}}
+    const w=await fetch(api(path),{method:'PUT',headers:hd(),body:JSON.stringify({message:msg,content:content64,sha})});
+    if(w.ok){try{return (await w.json()).content.sha}catch(e){return ''}}
+    const j=await w.json().catch(()=>({})),m=j.message||('HTTP '+w.status);
+    if(expect!==undefined&&(w.status===409||w.status===422))throw Object.assign(Error('на GitHub появились новые изменения'),{conflict:true});
+    const again=w.status===409||w.status===422||w.status===429||w.status>=500||(w.status===403&&/rate|secondary|abuse/i.test(m));
+    if(!again||a>=4)throw Error(m);
+    await sleep(1500*2**a+Math.random()*500)}
 }
+let REMOTE_SHA=null;
 async function push(){
   if(!G.u||!G.r||!G.t){openGh();return toast('Сначала заполни настройки GitHub')}
-  try{
-    {const R=await fetchRemote();const n=merge3(R);mergeNai(R);migrate();clean();save();render();if(n)toast('Подтянуто свежих изменений с GitHub: '+n)}
-    const out={chars:[],cats:[],items:[]},paths={},cpaths={},kpaths={};let n=0;
-    for(const c of S.cats){
-      let img=c.img||'';
-      if(img.startsWith('data:image/jpeg')){img='images/'+c.id+'.jpg';toast('Загружаю обложку полки '+c.name+'…');await put(img,c.img.split(',')[1],'Cover '+c.id);kpaths[c.id]=img}
-      else if(img.startsWith('data:'))img='';
-      const o={id:c.id,name:c.name,char:c.char};if(img)o.img=img;out.cats.push(o);
-    }
-    for(const c of S.chars){
-      let img=c.img||'';
-      if(img.startsWith('data:image/jpeg')){img='images/'+c.id+'.jpg';toast('Загружаю обложку '+c.name+'…');await put(img,c.img.split(',')[1],'Cover '+c.id);cpaths[c.id]=img}
-      else if(img.startsWith('data:'))img='';
-      out.chars.push({id:c.id,name:c.name,desc:c.desc||'',img});
-    }
-    for(const i of S.items){
-      let img=i.img;
-      if(img.startsWith('data:image/jpeg')){img='images/'+i.id+'.jpg';toast(`Загружаю фото ${++n}…`);await put(img,i.img.split(',')[1],'Add '+i.id);paths[i.id]=img}
-      else if(img.startsWith('data:'))img='';
-      {const o={id:i.id,cat:i.cat,desc:i.desc,img,fav:!!i.fav};if(i.nai)o.nai=i.nai;out.items.push(o)}
-    }
-    await put('wardrobe.json',b64(JSON.stringify(out,null,1)),'Update wardrobe');
-    S.items.forEach(i=>{if(paths[i.id])i.img=paths[i.id]});
-    S.chars.forEach(c=>{if(cpaths[c.id])c.img=cpaths[c.id]});
-    S.cats.forEach(c=>{if(kpaths[c.id])c.img=kpaths[c.id]});
-    setBase(out);lastPush=Date.now();try{localStorage.setItem('wdp',lastPush)}catch(e){}
-    save();mark(false);render();toast('Всё сохранено на GitHub')
-  }catch(e){toast('Ошибка GitHub: '+e.message)}
+  if(push.busy)return toast('Уже сохраняю, подожди…');push.busy=true;
+  try{for(let t=0;;t++){try{await pushOnce();break}catch(e){if(e.conflict&&t<3){toast('Пока сохраняла, гардероб изменили с другого устройства. Объединяю…');await sleep(800);continue}throw e}}}
+  catch(e){toast('Ошибка GitHub: '+e.message)}
+  finally{push.busy=false}
+}
+async function pushOnce(){
+  {const R=await fetchRemote();const n=merge3(R);mergeNai(R);migrate();clean();save();render();if(n)toast('Подтянуто свежих изменений с GitHub: '+n)}
+  const expect=REMOTE_SHA;
+  const out={chars:[],cats:[],items:[]};let n=0;
+  // картинка уходит на GitHub и сразу записывается локально — при сбое она не будет грузиться второй раз
+  const up=async(o,label,msg)=>{const m=String(o.img).match(/^data:image\/(jpeg|png|webp|gif);base64,/);if(!m)return '';const path='images/'+o.id+'.'+(m[1]==='jpeg'?'jpg':m[1]);
+    toast(label);await put(path,o.img.slice(m[0].length),msg);o.img=path;save();return path};
+  for(const c of S.cats){let img=c.img||'';if(img.startsWith('data:'))img=await up(c,'Загружаю обложку полки '+c.name+'…','Cover '+c.id);
+    const o={id:c.id,name:c.name,char:c.char};if(img)o.img=img;out.cats.push(o)}
+  for(const c of S.chars){let img=c.img||'';if(img.startsWith('data:'))img=await up(c,'Загружаю обложку '+c.name+'…','Cover '+c.id);
+    out.chars.push({id:c.id,name:c.name,desc:c.desc||'',img})}
+  for(const i of S.items){let img=i.img||'';if(img.startsWith('data:'))img=await up(i,`Загружаю фото ${++n}…`,'Add '+i.id);
+    const o={id:i.id,cat:i.cat,desc:i.desc,img,fav:!!i.fav};if(i.nai)o.nai=i.nai;out.items.push(o)}
+  {const c64=b64(JSON.stringify(out,null,1));let same=false;try{same=!!expect&&expect===await blobSha(c64)}catch(e){}
+   if(!same)await put('wardrobe.json',c64,'Update wardrobe',expect||null)}
+  setBase(out);lastPush=Date.now();try{localStorage.setItem('wdp',lastPush)}catch(e){}
+  mark(false);save();render();toast('Всё сохранено на GitHub')
 }
 async function fetchRemote(){
-  if(G.u&&G.r&&G.t){const r=await fetch(api('wardrobe.json')+(api('wardrobe.json').includes('?')?'&':'?')+'t='+Date.now(),{headers:hd(),cache:'no-store'});if(!r.ok)throw new Error('файл не найден');return JSON.parse(decodeURIComponent(escape(atob((await r.json()).content.replace(/\n/g,'')))))}
+  if(G.u&&G.r&&G.t){const r=await fetch(api('wardrobe.json')+'?t='+Date.now(),{headers:hd(),cache:'no-store'});if(!r.ok)throw new Error(r.status===404?'файл не найден':'GitHub '+r.status);
+    const j=await r.json();REMOTE_SHA=j.sha;let c=j.content;
+    // файлы больше 1 МБ GitHub отдаёт без содержимого — тогда читаем их как blob
+    if(!c||j.encoding==='none'){const q=await fetch(`https://api.github.com/repos/${G.u}/${G.r}/git/blobs/${j.sha}`,{headers:hd(),cache:'no-store'});if(!q.ok)throw new Error('GitHub '+q.status);c=(await q.json()).content}
+    return JSON.parse(unb64(c))}
   const r=await fetch('wardrobe.json?t='+Date.now(),{cache:'no-store'});if(!r.ok)throw new Error('файл не найден');return r.json();
 }
 /* слияние: локальные правки (относительно базы — версии, с которой работали) + всё остальное с GitHub */
 let B=null;try{B=JSON.parse(localStorage.getItem('wdb')||'null')}catch(e){}
-function setBase(d){B=d;try{localStorage.setItem('wdb',JSON.stringify(d))}catch(e){B=null}}
+function setBase(d){B=d;idbSet('B',d).catch(()=>{});try{localStorage.setItem('wdb',JSON.stringify(d))}catch(e){try{localStorage.removeItem('wdb')}catch(_){}}}
 const FK={items:['id','cat','desc','img','fav','nai'],cats:['id','name','char','img'],chars:['id','name','desc','img']};
 function merge3(R){
   let pulled=0;const isD=o=>typeof o.img==='string'&&o.img.startsWith('data:');
@@ -1335,12 +1363,12 @@ function merge3(R){
 /* промпты NovelAI, добавленные на GitHub из другого места, не затираются локальной копией */
 function mergeNai(d){let n=0;const m=new Map(((d&&d.items)||[]).map(i=>[i.id,i]));S.items.forEach(i=>{const r=m.get(i.id);if(r&&r.nai&&!i.nai){i.nai=r.nai;n++}});return n}
 async function pull(silent){
-  if(silent!==true&&dirty&&!confirm('Есть несохранённые изменения, они пропадут. Продолжить?'))return;
   try{
-    let d;
-    if(G.u&&G.r&&G.t){const r=await fetch(api('wardrobe.json'),{headers:hd()});if(!r.ok)throw new Error('файл не найден');d=JSON.parse(decodeURIComponent(escape(atob((await r.json()).content.replace(/\n/g,'')))))}
-    else{const r=await fetch('wardrobe.json?t='+Date.now());if(!r.ok)throw new Error('файл не найден');d=await r.json()}
-    setBase(JSON.parse(JSON.stringify(d)));S=d;const a=migrate(),b=clean();save();mark(a||b);render();if(silent!==true)toast('Обновлено')
+    const d=await fetchRemote();
+    if(dirty){ // несохранённые правки не выкидываем: объединяем их со свежей версией
+      const n=merge3(d);mergeNai(d);setBase(JSON.parse(JSON.stringify(d)));migrate();clean();save();render();
+      if(silent!==true)toast(n?'Подтянуто с GitHub: '+n+'. Твои несохранённые правки на месте':'Новых изменений на GitHub нет')}
+    else{setBase(JSON.parse(JSON.stringify(d)));S=d;const a=migrate(),b=clean();mark(a||b);save();render();if(silent!==true)toast('Обновлено')}
   }catch(e){if(silent!==true)toast('Ошибка: '+e.message)}
 }
 
@@ -1858,11 +1886,16 @@ function thMenu(btn){const old=qs('.thm');if(old){old.remove();return}
   m.onclick=e=>{const t=e.target.closest('button');if(!t)return;m.remove();setTheme(t.dataset.t)};
   setTimeout(()=>addEventListener('click',function off(e){if(!m.contains(e.target)){m.remove();removeEventListener('click',off,true)}},true),0)}
 
+(async()=>{
+const t=new Promise(r=>setTimeout(()=>r(false),1500));
+await Promise.race([idbLoad(),t]);
+if(!B)try{B=(await Promise.race([idbGet('B'),t]))||null}catch(e){}
 {const a=migrate(),b=clean();if(a||b)mark(true)}
 if(!S.chars.length)PENDING=location.hash||'#/';
 mark(dirty);route();
 if(!dirty&&(!B||Date.now()-lastPush>600000))pull(true).then(()=>{if(PENDING){history.replaceState(null,'',PENDING);PENDING=null}lastKey='';route()});
 else fetchRemote().then(d=>{if(mergeNai(d)){save();if($('det').hidden)render();else paint()}}).catch(()=>{});
+})();
 </script>
 </body>
 </html>
