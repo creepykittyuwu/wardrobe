@@ -2133,15 +2133,8 @@ function kDrag(el,k){
       if(Math.hypot(u.clientX-hx,u.clientY-hy)<r*1.8){kTurn(g,k)}else{g.remove();g=null;el.classList.remove('gone')}}};
   el.onkeydown=e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();kInsert(el,k)}};
 }
-function kInsert(el,k){if(document.querySelector('.k-drag'))return;const r=el.getBoundingClientRect(),g=document.createElement('div');g.className='k-drag';g.innerHTML=el.querySelector('svg').outerHTML;g.querySelector('svg').style.transform='';
-  document.body.appendChild(g);el.classList.add('gone');g.style.left=(r.left+r.width/2-g.offsetWidth/2)+'px';g.style.top=(r.top+r.height/2-g.offsetHeight/2)+'px';
-  requestAnimationFrame(()=>kTurn(g,k))}
-function kTurn(g,k){const lock=qs('#kLock'),h=qs('#kLock .hole').getBoundingClientRect();
-  g.style.transition='left .55s cubic-bezier(.3,.7,.2,1),top .55s cubic-bezier(.3,.7,.2,1),transform .45s ease .55s';
-  g.style.left=(h.left+h.width/2-g.offsetWidth*.96)+'px';g.style.top=(h.top+h.height/2-g.offsetHeight/2)+'px';
-  setTimeout(()=>{g.style.transform='rotate(90deg) scaleX(.82)';lock.classList.add('turn')},560);
-  setTimeout(()=>{g.style.transition='opacity .4s';g.style.opacity=0;lock.classList.add('open');kTape(k.go)},1100);
-  setTimeout(()=>g.remove(),1600)}
+function kInsert(el,k){kTape(k.go)}
+function kTurn(g,k){if(g)g.remove();qs('#kLock')&&qs('#kLock').classList.remove('near');kTape(k.go)}
 function kDoor(id,where){if(id){charId=id;clearF();go('shelf')}else if(where==='all'){favAll=false;clearF();go('all')}else{favAll=true;clearF();go('all')}scrollTo(0,0)}
 /* tapes sweeping across with floating outlines of things from a wardrobe */
 const KOBJ=['<path d="M8 52c10-2 18-10 22-22l6 4c-2 10 2 18 12 20l14 2v6H8z"/><path d="M50 56l2-14"/>','<path d="M32 10a6 6 0 1 1 6 6v6L6 44h52L38 22"/>','<path d="M24 8h16v8H24zM20 16h24l4 10v28a4 4 0 0 1-4 4H20a4 4 0 0 1-4-4V26z"/><path d="M22 34h20"/>','<circle cx="16" cy="48" r="8"/><circle cx="48" cy="48" r="8"/><path d="M22 42L52 8M42 42L12 8"/>','<path d="M26 58V30h12v28zM28 30V16l8-8v22"/>','<path d="M32 6l6 14 14 2-10 10 3 14-13-7-13 7 3-14L12 22l14-2z"/>','<path d="M14 10h36l-6 44H20z"/><path d="M14 10c6 8 30 8 36 0"/>'];
