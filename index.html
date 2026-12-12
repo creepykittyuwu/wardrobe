@@ -936,14 +936,14 @@ body.key[data-kst=wonder]{--kbg:#2a2426;--ka:#e9d9cf;--kb:#9b4a5a;--kt:#f6efe9;-
 body.key[data-kst=wonder]::before{background:radial-gradient(ellipse at 50% 35%,transparent 35%,rgba(10,4,6,.62) 100%),linear-gradient(180deg,rgba(28,12,16,.3),rgba(18,8,10,.5)),url(heroes/key/wonder_wall_pc.jpg) center top/cover no-repeat fixed}
 @media(max-aspect-ratio:1/1){body.key[data-kst=wonder]::before{background:radial-gradient(ellipse at 50% 35%,transparent 35%,rgba(10,4,6,.62) 100%),linear-gradient(180deg,rgba(28,12,16,.3),rgba(18,8,10,.5)),url(heroes/key/wonder_wall_m.jpg) center top/cover no-repeat}}
 body.key[data-kst=wonder]::after{content:'';position:fixed;left:0;right:0;top:0;height:34px;z-index:1;pointer-events:none;background:url(heroes/key/fr/lace.svg) 0 0/58px 34px repeat-x;filter:drop-shadow(0 4px 4px rgba(0,0,0,.5))}
-.ks{width:min(1240px,calc(100% - 24px));margin:14px auto 0;position:relative}
+.ks{width:min(1500px,calc(100% - 24px));margin:14px auto 0;position:relative}
 .ks-top{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:6px 0 18px}
 .ks-top .back{color:var(--kt);font:600 11px 'Special Elite',monospace;letter-spacing:.2em;text-transform:uppercase;opacity:.85}
 .ks-plq{margin:0 auto;padding:10px 28px 9px;text-align:center;border-radius:4px;background:linear-gradient(180deg,#e6cf98,#b8935a 55%,#d9bf86);color:#3b2a18;box-shadow:inset 0 1px 0 rgba(255,255,255,.6),inset 0 -2px 0 rgba(0,0,0,.2),0 6px 16px rgba(0,0,0,.35)}
 .ks-plq b{display:block;font:600 clamp(18px,1.8vw,24px) 'Cormorant Garamond',serif;letter-spacing:.06em}
 .ks-plq i{display:block;font:italic 500 13px 'Cormorant Garamond',serif;letter-spacing:.04em;opacity:.8;margin-top:2px}
 .ks-plq small{display:block;font:500 10px 'Special Elite',monospace;letter-spacing:.2em;text-transform:uppercase;opacity:.75}
-.ks-wall{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(190px,42vw),1fr));grid-auto-flow:dense;gap:clamp(20px,3vw,44px) clamp(14px,2.4vw,34px);align-items:center;padding:10px 0 30px}
+.ks-wall{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(270px,44vw),1fr));grid-auto-flow:dense;gap:clamp(20px,3vw,44px) clamp(14px,2.4vw,34px);align-items:center;padding:10px 0 30px}
  /* gilded frame drawn in CSS + SVG corners, picture always shown whole */
 .gf{--fw:clamp(12px,1.6vw,20px);position:relative;padding:var(--fw);background:linear-gradient(135deg,#e9d6a2 0,#bf9a55 18%,#86622c 38%,#cfb070 52%,#9c7738 68%,#dcc285 84%,#6c4e22 100%);box-shadow:inset 0 0 0 1px #3d2810,inset 2px 2px 0 1px rgba(255,246,214,.75),inset -2px -2px 0 1px rgba(70,45,12,.65),0 16px 30px rgba(15,8,10,.55),0 3px 6px rgba(15,8,10,.4)}
 .gf::before{content:'';position:absolute;inset:5px;border:2px dotted rgba(255,240,196,.75);pointer-events:none}
@@ -976,9 +976,18 @@ body.key[data-kst=wonder]::after{content:'';position:fixed;left:0;right:0;top:0;
 .ks-f{position:relative;cursor:pointer;transition:transform .45s ease;margin-top:var(--dy,0)}
 .ks-f.big{grid-column:span 2;grid-row:span 2}
 .ks-f{transform:rotate(var(--tilt,0deg));transform-origin:50% 0}
-.ks-f .kf{width:76%!important;margin:0 auto}
-.ks-f.z2 .kf{width:100%!important}
-.ks-f.z1 .kf{width:56%!important}
+html:has(body.key[data-kst=wonder]){overflow-x:clip}
+.pf{position:relative;width:100%;filter:drop-shadow(0 14px 18px rgba(10,4,6,.6)) drop-shadow(0 2px 3px rgba(10,4,6,.45))}
+.pf-in{position:absolute;overflow:hidden;background:#efe7dc;-webkit-mask-size:100% 100%;mask-size:100% 100%;-webkit-mask-repeat:no-repeat;mask-repeat:no-repeat}
+.pf-in img{display:block;width:100%;height:100%;object-position:50% 20%}
+.pf-fr{position:relative;display:block;width:100%;height:auto;pointer-events:none}
+.ks-f .pf{width:90%;margin:0 auto}
+.ks-f.z2 .pf{width:100%}
+.ks-f.z1 .pf{width:72%}
+.ks-f.p-arch .pf{width:62%}.ks-f.p-arch.z2 .pf{width:72%}.ks-f.p-bronze .pf{width:76%}
+body.key[data-kst=wonder] #g .it .kfw .pf-in{background:#f4f4f4}
+body.key[data-kst=wonder] #g .it .kfw.p-arch .pf{width:70%;margin:0 auto}
+body.key[data-kst=wonder] #g .it .kfw.p-bronze .pf{width:84%;margin:0 auto}
 .ks-f .kf{display:block;width:100%;height:auto;overflow:visible;filter:drop-shadow(0 12px 16px rgba(10,4,6,.6)) drop-shadow(0 2px 3px rgba(10,4,6,.5))}
 .ks-f.s-rosette .kf{width:86%;margin:0 auto}
 .ks-f.s-keyhole .kf{width:90%;margin:0 auto}
@@ -1015,7 +1024,7 @@ body.key[data-kst=wonder]::after{content:'';position:fixed;left:0;right:0;top:0;
 /* her shelf pages: each outfit in a frame on the same wall */
 body.key[data-kst=wonder] .kw-hd h1{font:600 clamp(40px,6vw,86px)/.95 'Cormorant Garamond',serif;text-transform:none;color:var(--kt);letter-spacing:.02em}
 body.key[data-kst=wonder] .kw-hd .n{color:var(--kg)}
-body.key[data-kst=wonder] #g{transform:none;gap:34px 22px}
+body.key[data-kst=wonder] #g{transform:none;gap:40px 26px;grid-template-columns:repeat(auto-fill,minmax(min(250px,41vw),1fr))}
 body.key[data-kst=wonder] #g .it{background:none;box-shadow:none;-webkit-backdrop-filter:none;backdrop-filter:none;padding:0;overflow:visible;border:0}
 body.key[data-kst=wonder] #g .it::before{display:none}
 body.key[data-kst=wonder] #g .it::after{display:none}
@@ -2278,10 +2287,14 @@ function kFrame(kind,img,fit){const F=KFR[kind]||KFR.panel,H=F.h,id='kf'+(++KFID
    <path d="${d}" fill="${fit==='meet'?'#fff':'#ece5da'}"/><g clip-path="url(#${id})"><image href="${img}" x="0" y="0" width="100" height="${H}" preserveAspectRatio="${fit==='meet'?'xMidYMid meet':'xMidYMin slice'}"/><path d="${d}" fill="none" stroke="rgba(0,0,0,.35)" stroke-width="7" filter="blur(2px)"/></g>
    <path d="${d}" fill="none" stroke="#1b120d" stroke-width="5.4" stroke-linejoin="round"/><path d="${d}" fill="none" stroke="url(#${id}g)" stroke-width="2.2" stroke-linejoin="round"/><path d="${d}" fill="none" stroke="#1b120d" stroke-width=".6" transform="translate(${c} ${m}) scale(.955) translate(-${c} -${m})"/>
    <g fill="#1b120d" stroke="url(#${id}g)" stroke-width=".9">${orn}</g></svg>`}
+
+/* ---- Nielle's salon: real gilded frames (generated + cut out), picture sits in the opening ---- */
+const KPF={"silv": {"ar": 0.6354, "h": [20.06, 17.11, 80.67, 85.8]}, "pearl": {"ar": 0.6677, "h": [16.92, 15.34, 83.52, 85.75]}, "gold": {"ar": 0.6547, "h": [17.31, 13.67, 83.01, 85.79]}, "red": {"ar": 0.622, "h": [15.09, 11.21, 84.73, 89.7]}, "crim": {"ar": 0.5816, "h": [18.88, 12.67, 81.25, 87.41]}, "bronze": {"ar": 0.4993, "h": [16.9, 16.91, 83.17, 83.33]}, "arch": {"ar": 0.3904, "h": [18.43, 32.08, 82.35, 92.33]}, "rose": {"ar": 0.7606, "h": [16.54, 25.25, 83.87, 87.96]}};
+const KPF_ORDER=['silv','red','gold','bronze','rose','arch','pearl','crim'];
+function kPF(n,img,fit){const f=KPF[n]||KPF.silv,h=f.h;return `<div class="pf" style="aspect-ratio:${f.ar}"><div class="pf-in" style="left:${h[0]}%;top:${h[1]}%;width:${h[2]-h[0]}%;height:${h[3]-h[1]}%;-webkit-mask-image:url(heroes/key/pf/${n}_h.png);mask-image:url(heroes/key/pf/${n}_h.png)"><img src="${img}" alt="" loading="lazy" style="object-fit:${fit==='meet'?'contain':'cover'}"></div><img class="pf-fr" src="heroes/key/pf/${n}.webp" alt="" loading="lazy"></div>`}
 function kSalon(c){
   const cs=catsOf(c.id),its=itemsOf(c.id),fig=KAV[c.id]||(typeof vFig==='function'&&vFig(c))||c.img||heroImg(c);
-  const SHP=['panel','keyhole','cartouche','lancet','rosette','tall','panel','lancet','keyhole','cartouche','rosette','tall'];
-  const fr=(img,j,cls,click,name,sub)=>{const k=j?SHP[j%SHP.length]:'own';const sz=j?(' z'+[0,2,0,1,0,0,2,0,1,0,2,0][j%12]):'';return `<div class="ks-f ${cls}${sz} s-${k}" style="--dy:0px;--tilt:${j?[-3.5,2.2,-1.2,4,-2.6,1.4,-4.2,2.8][j%8]:0}deg" onclick="${click}">${j?kFrame(k,img):`<div class="gf v0 s-port"><div class="pic"><img src="${img}" alt="" loading="lazy"></div></div>`}<span class="pl"><b>${esc(name)}</b><small>${sub}</small></span></div>`};
+  const fr=(img,j,cls,click,name,sub)=>{const k=KPF_ORDER[(j-1)%KPF_ORDER.length];const sz=j?(' z'+[0,2,0,1,0,2,0,0,1,2,0,0][j%12]):'';return `<div class="ks-f ${cls}${sz} p-${k}" style="--tilt:${j?[-2.5,1.8,-1,3,-2,1.2,-3.2,2.2][j%8]:0}deg" onclick="${click}">${j?kPF(k,img):`<div class="gf v0 s-port"><div class="pic"><img src="${img}" alt="" loading="lazy"></div></div>`}<span class="pl"><b>${esc(name)}</b><small>${sub}</small></span></div>`};
   const CLK=`<div class="ks-f ks-clk s-circ" style="--tilt:-6deg"><div class="gf v1 s-circ"><div class="pic"><div class="face"><svg viewBox="0 0 100 100">${Array.from({length:12},(_,i)=>`<text x="50" y="16" text-anchor="middle" font-family="Cormorant Garamond,serif" font-size="9" fill="#3b2a18" transform="rotate(${-i*30} 50 50)">${['XII','I','II','III','IV','V','VI','VII','VIII','IX','X','XI'][(12-i)%12]}</text>`).join('')}<g class="hd h"><path d="M50 50L50 28" stroke="#1c1012" stroke-width="3" stroke-linecap="round"/></g><g class="hd"><path d="M50 50L50 18" stroke="#1c1012" stroke-width="2" stroke-linecap="round"/></g><g class="hd s"><path d="M50 56L50 14" stroke="#8a1f2c" stroke-width=".9"/></g><circle cx="50" cy="50" r="2.6" fill="#8a6428"/></svg></div></div></div><span class="pl"><b>always tea-time</b><small>часы идут назад</small></span></div>`,CDL='<div class="ks-cdl" aria-hidden="true"><span class="pl8"></span><span class="wax"></span><span class="fl"></span></div>';
   const wall0=[fr(fig,0,'big own',`openCh('${c.id}')`,c.name,'the owner'),...cs.map((k,j)=>fr(kCov(k),j+1,'',`go('cat','${k.id}')`,k.name,kItems(k).length+' '+pl(kItems(k).length,'образ','образа','образов')))];
   const wall=wall0;
@@ -2324,7 +2337,7 @@ function kList(){vList();const m=qs('#view main');if(!m)return;const c=S.chars.f
   else{title=favAll?'Любимое':'Все образы';kick='the whole wardrobe';back="go('home')"}
   const h=document.createElement('div');h.className='kw-hd';h.innerHTML=`<div class="n">${pad(LIST.length%100)}<small>${pl(LIST.length,'образ','образа','образов')}</small></div><div><h1>${esc(title)}</h1><span class="k-mono">◆ ${esc(kick)} ◆</span></div><button class="back" onclick="${back}" aria-label="Назад">‹</button>`;
   m.prepend(h);
-  if(c&&KSTY[c.id]==='wonder'){const g=qs('#g');if(g){const wrap=()=>g.querySelectorAll('.it>.ph').forEach(ph=>{const it=ph.parentNode,i=[...g.children].indexOf(it),u=(ph.style.backgroundImage.match(/url\(["']?(.*?)["']?\)/)||[])[1]||'';const k=['tall','lancet','panel','cartouche','keyhole'][i%5];const w=document.createElement('div');w.className='kfw s-'+k;w.innerHTML=kFrame(k,u,k==='tall'||k==='panel'?'meet':'slice');ph.replaceWith(w)});wrap();new MutationObserver(wrap).observe(g,{childList:true})}}}
+  if(c&&KSTY[c.id]==='wonder'){const g=qs('#g');if(g){const wrap=()=>g.querySelectorAll('.it>.ph').forEach(ph=>{const it=ph.parentNode,i=[...g.children].indexOf(it),u=(ph.style.backgroundImage.match(/url\(["']?(.*?)["']?\)/)||[])[1]||'';const k=KPF_ORDER[i%KPF_ORDER.length];const w=document.createElement('div');w.className='kfw p-'+k;w.innerHTML=kPF(k,u,'meet');ph.replaceWith(w)});wrap();new MutationObserver(wrap).observe(g,{childList:true})}}}
 /* compass menu on every page */
 function kMenuMount(on){let b=$('kCmp'),m=$('kMenu');
   if(!on){b&&b.remove();m&&m.remove();return}
