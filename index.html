@@ -933,12 +933,14 @@ body.key #g .it .nw{background:var(--kb);color:#fff}
 
 /* ---------- «Ключи» per-hero style: Nielle's salon (frames on Wonderland wallpaper) ---------- */
 body.key[data-kst=wonder]{--kbg:#2a2426;--ka:#e9d9cf;--kb:#9b4a5a;--kt:#f6efe9;--kg:#c9a96e}
-body.key[data-kst=wonder]::before{background:radial-gradient(ellipse at 50% 20%,rgba(255,240,230,.10),transparent 60%),linear-gradient(180deg,rgba(40,32,34,.35),rgba(40,32,34,.62)),url(heroes/key/wonder_wall.jpg) center top/cover no-repeat fixed}
+body.key[data-kst=wonder]::before{background:radial-gradient(ellipse at 50% 35%,transparent 30%,rgba(10,4,6,.78) 100%),linear-gradient(180deg,rgba(28,12,16,.55),rgba(18,8,10,.72)),url(heroes/key/wonder_wall.jpg) center top/cover no-repeat fixed}
+body.key[data-kst=wonder]::after{content:'';position:fixed;left:0;right:0;top:0;height:34px;z-index:1;pointer-events:none;background:url(heroes/key/fr/lace.svg) 0 0/58px 34px repeat-x;filter:drop-shadow(0 4px 4px rgba(0,0,0,.5))}
 .ks{width:min(1240px,calc(100% - 24px));margin:14px auto 0;position:relative}
 .ks-top{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:6px 0 18px}
 .ks-top .back{color:var(--kt);font:600 11px 'Special Elite',monospace;letter-spacing:.2em;text-transform:uppercase;opacity:.85}
 .ks-plq{margin:0 auto;padding:10px 28px 9px;text-align:center;border-radius:4px;background:linear-gradient(180deg,#e6cf98,#b8935a 55%,#d9bf86);color:#3b2a18;box-shadow:inset 0 1px 0 rgba(255,255,255,.6),inset 0 -2px 0 rgba(0,0,0,.2),0 6px 16px rgba(0,0,0,.35)}
 .ks-plq b{display:block;font:600 clamp(18px,1.8vw,24px) 'Cormorant Garamond',serif;letter-spacing:.06em}
+.ks-plq i{display:block;font:italic 500 13px 'Cormorant Garamond',serif;letter-spacing:.04em;opacity:.8;margin-top:2px}
 .ks-plq small{display:block;font:500 10px 'Special Elite',monospace;letter-spacing:.2em;text-transform:uppercase;opacity:.75}
 .ks-wall{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(190px,42vw),1fr));grid-auto-flow:dense;gap:clamp(20px,3vw,44px) clamp(14px,2.4vw,34px);align-items:start;padding:10px 0 30px}
  /* gilded frame drawn in CSS + SVG corners, picture always shown whole */
@@ -971,7 +973,25 @@ body.key[data-kst=wonder]::before{background:radial-gradient(ellipse at 50% 20%,
 .ks-f.s-oval .gf,.ks-f.s-arch .gf{margin-top:24px}
 .ks-f{position:relative;cursor:pointer;transition:transform .45s ease;margin-top:var(--dy,0)}
 .ks-f.big{grid-column:span 2;grid-row:span 2}
-.ks-f:hover{transform:translateY(-4px) rotate(var(--tilt,0deg))}
+.ks-f{transform:rotate(var(--tilt,0deg));transform-origin:50% 0}
+.ks-f:hover{transform:rotate(0deg) translateY(-4px)}
+/* candle sconces + a clock that runs backwards */
+.ks-cdl{position:relative;height:clamp(180px,22vw,260px);display:flex;justify-content:center;align-items:flex-end;pointer-events:none}
+.ks-cdl::before{content:'';position:absolute;left:50%;top:18%;width:240px;height:240px;transform:translateX(-50%);border-radius:50%;background:radial-gradient(circle,rgba(255,190,110,.32),rgba(255,150,80,.08) 45%,transparent 70%);animation:kFlk 3.2s infinite ease-in-out}
+.ks-cdl .pl8{width:46px;height:96px;border-radius:24px 24px 10px 10px;background:linear-gradient(135deg,#e1c98e,#9a7234 45%,#d6b56c 70%,#6a4b1d);box-shadow:inset 0 0 0 1px #3d2810,0 8px 14px rgba(0,0,0,.5);position:absolute;left:50%;bottom:18px;transform:translateX(-50%)}
+.ks-cdl .pl8::before{content:'';position:absolute;left:50%;top:-6px;width:58px;height:10px;transform:translateX(-50%);border-radius:50%;background:linear-gradient(180deg,#f0d995,#8a6428);box-shadow:0 2px 3px rgba(0,0,0,.5)}
+.ks-cdl .wax{position:absolute;left:50%;bottom:116px;width:16px;height:74px;z-index:1;transform:translateX(-50%);border-radius:3px 3px 1px 1px;background:linear-gradient(90deg,#d9cfc0,#f6efe4 45%,#cfc3b2)}
+.ks-cdl .wax::before{content:'';position:absolute;left:3px;top:-2px;width:6px;height:26px;border-radius:0 0 4px 4px;background:#efe6d8}
+.ks-cdl .fl{position:absolute;left:50%;bottom:189px;width:12px;height:26px;transform:translateX(-50%);border-radius:50% 50% 45% 45%/65% 65% 35% 35%;background:radial-gradient(ellipse at 50% 75%,#fff7d6 0,#ffd27a 35%,#ff8a3c 70%,transparent 72%);filter:blur(.4px);animation:kFl 1.6s infinite ease-in-out;transform-origin:50% 100%}
+@keyframes kFl{0%,100%{transform:translateX(-50%) scale(1) rotate(-2deg)}30%{transform:translateX(-50%) scale(1.06,.94) rotate(3deg)}60%{transform:translateX(-50%) scale(.95,1.08) rotate(-3deg)}}
+@keyframes kFlk{0%,100%{opacity:.85}40%{opacity:1}70%{opacity:.7}}
+.ks-clk{cursor:default}
+.ks-clk .face{position:relative;aspect-ratio:1;border-radius:50%;background:radial-gradient(circle,#f6efe2,#e3d6bf 70%,#cdbb9a);overflow:hidden}
+.ks-clk .face svg{position:absolute;inset:0;width:100%;height:100%}
+.ks-clk .hd{transform-origin:50px 50px;animation:kBack 60s linear infinite}
+.ks-clk .hd.h{animation-duration:720s}
+.ks-clk .hd.s{animation-duration:6s}
+@keyframes kBack{from{transform:rotate(0)}to{transform:rotate(-360deg)}}
 .ks-f .pl{display:block;width:max-content;max-width:100%;margin:12px auto 0;padding:5px 14px 4px;text-align:center;border-radius:3px;background:linear-gradient(180deg,#e6cf98,#b8935a 60%,#d9bf86);color:#3b2a18;box-shadow:0 3px 8px rgba(0,0,0,.35)}
 .ks-f .pl b{display:block;font:600 15px/1.1 'Cormorant Garamond',serif;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
 .ks-f .pl small{font:500 9px 'Special Elite',monospace;letter-spacing:.14em;text-transform:uppercase;opacity:.75}
@@ -2228,9 +2248,11 @@ const KWIN=`<svg class="fr" viewBox="0 0 100 180" preserveAspectRatio="none"><pa
 function kSalon(c){
   const cs=catsOf(c.id),its=itemsOf(c.id),fig=KAV[c.id]||(typeof vFig==='function'&&vFig(c))||c.img||heroImg(c);
   const SHP=['port','oval','sq','arch','circ','port','tall','oval','sq','port','circ','arch'];
-  const fr=(img,j,cls,click,name,sub)=>`<div class="ks-f ${cls} s-${j?SHP[j%SHP.length]:'port'}" style="--dy:${[0,26,8,40,14][j%5]}px;--tilt:${[-1,1,0,-.5,.8][j%5]}deg" onclick="${click}"><div class="gf v${j%3} s-${j?SHP[j%SHP.length]:'port'}"><div class="pic"><img src="${img}" alt="" loading="lazy"></div></div><span class="pl"><b>${esc(name)}</b><small>${sub}</small></span></div>`;
-  const wall=[fr(fig,0,'big own',`openCh('${c.id}')`,c.name,'the owner'),...cs.map((k,j)=>fr(kCover(k),j+1,'',`go('cat','${k.id}')`,k.name,kItems(k).length+' '+pl(kItems(k).length,'образ','образа','образов')))];
-  $('view').innerHTML=`<section class="ks"><div class="ks-top"><button class="back" onclick="go('home')">‹ key room</button><div class="ks-plq"><b>${esc(c.name)}</b><small>Wonderland collection · ${cs.length} ${pl(cs.length,'полка','полки','полок')} · ${its.length} ${pl(its.length,'образ','образа','образов')}</small></div><span style="width:90px"></span></div>
+  const fr=(img,j,cls,click,name,sub)=>`<div class="ks-f ${cls} s-${j?SHP[j%SHP.length]:'port'}" style="--dy:${[0,26,8,40,14][j%5]}px;--tilt:${j?[-3.5,2.2,-1.2,4,-2.6,1.4,-4.2,2.8][j%8]:0}deg" onclick="${click}"><div class="gf v${j%3} s-${j?SHP[j%SHP.length]:'port'}"><div class="pic"><img src="${img}" alt="" loading="lazy"></div></div><span class="pl"><b>${esc(name)}</b><small>${sub}</small></span></div>`;
+  const CLK=`<div class="ks-f ks-clk s-circ" style="--tilt:-6deg"><div class="gf v1 s-circ"><div class="pic"><div class="face"><svg viewBox="0 0 100 100">${Array.from({length:12},(_,i)=>`<text x="50" y="16" text-anchor="middle" font-family="Cormorant Garamond,serif" font-size="9" fill="#3b2a18" transform="rotate(${-i*30} 50 50)">${['XII','I','II','III','IV','V','VI','VII','VIII','IX','X','XI'][(12-i)%12]}</text>`).join('')}<g class="hd h"><path d="M50 50L50 28" stroke="#1c1012" stroke-width="3" stroke-linecap="round"/></g><g class="hd"><path d="M50 50L50 18" stroke="#1c1012" stroke-width="2" stroke-linecap="round"/></g><g class="hd s"><path d="M50 56L50 14" stroke="#8a1f2c" stroke-width=".9"/></g><circle cx="50" cy="50" r="2.6" fill="#8a6428"/></svg></div></div></div><span class="pl"><b>always tea-time</b><small>часы идут назад</small></span></div>`,CDL='<div class="ks-cdl" aria-hidden="true"><span class="pl8"></span><span class="wax"></span><span class="fl"></span></div>';
+  const wall0=[fr(fig,0,'big own',`openCh('${c.id}')`,c.name,'the owner'),...cs.map((k,j)=>fr(kCover(k),j+1,'',`go('cat','${k.id}')`,k.name,kItems(k).length+' '+pl(kItems(k).length,'образ','образа','образов')))];
+  const wall=[];wall0.forEach((x,i)=>{wall.push(x);if(i===3)wall.push(CDL);if(i===6)wall.push(CLK);if(i===12)wall.push(CDL);if(i===18)wall.push(CDL)});
+  $('view').innerHTML=`<section class="ks"><div class="ks-top"><button class="back" onclick="go('home')">‹ key room</button><div class="ks-plq"><b>${esc(c.name)}</b><i>we’re all mad here</i><small>Wonderland collection · ${cs.length} ${pl(cs.length,'полка','полки','полок')} · ${its.length} ${pl(its.length,'образ','образа','образов')}</small></div><span style="width:90px"></span></div>
     <div class="ks-wall">${wall.join('')}</div></section>
     <main><div class="ks-low"><button onclick="clearF();go('find')">все образы</button><button onclick="clearF();go('fav')">♡ любимое</button><button class="ed" onclick="addCat()">+ полка</button></div>
     <form class="find" style="margin-top:14px" onsubmit="event.preventDefault();F.q=$('hq').value.trim().toLowerCase();F.c.clear();go('find')"><input id="hq" placeholder="Найти образ: кружево, корсет, красное…" autocomplete="off" data-lpignore="true" data-form-type="other"><button class="go">Найти</button></form></main>`;
