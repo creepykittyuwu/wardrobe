@@ -87,6 +87,12 @@
    "img": "images/c1796903004596.jpg"
   },
   {
+   "id": "c1797598967615",
+   "name": "Home",
+   "char": "ch1",
+   "img": ""
+  },
+  {
    "id": "c1791370377078",
    "name": "Sleep",
    "char": "ch1",
@@ -5117,6 +5123,54 @@
    "img": "images/i1796958298426-2f9a7b8a.jpg",
    "fav": false,
    "nai": "striped shirt, oversized shirt, off shoulder, cleavage, boxers, striped shorts, grey socks, loose socks, slippers, messy bun, very long hair, hand on own head, morning, sleepwear"
+  },
+  {
+   "id": "i1797598995129",
+   "cat": "c1797598967615",
+   "desc": "Main color: Cream / ivory. Outfit: Cream cashmere cropped cardigan with pearl buttons, buttoned up, worn with matching wide-leg ribbed knit lounge pants with an elastic waist. Fabric / transparency: Soft brushed cashmere knit and thick ribbed knit, fully opaque. Cutouts / straps: None; a strip of midriff shows between the cropped cardigan and the high waistband. Figure: Very full, large bust; narrow waist; wide hips and thick, soft thighs. Silhouette: Relaxed and cozy: a short boxy top over very wide, floor-sweeping trousers. Length: Cardigan ends above the navel, pants pool over the feet. Sleeves: Long dropped sleeves pulled over the hands. Footwear: Fluffy cream faux-fur slippers. Accessories: Pearl claw clip in the hair. Makeup: Soft natural makeup, rosy blush, glossy nude pink lips. Hairstyle: Very long loose wavy hair, half up and twisted into a pearl claw clip, center part. Pose: Three-quarter view, both hands tucked into the sleeves and raised to the chin.",
+   "img": "images/i1797598995129-881ad457.jpg",
+   "fav": false,
+   "nai": "cream cardigan, cropped cardigan, pearl buttons, cashmere, ribbed pants, wide-leg pants, lounge pants, midriff peek, fur slippers, sleeves past wrists, hair clip, claw clip, half updo, very long hair, wavy hair, center part, three-quarter view, hands up to chin"
+  },
+  {
+   "id": "i1797598995130",
+   "cat": "c1797598967615",
+   "desc": "Main color: Baby pink / white. Outfit: Baby pink cable-knit zip-up hoodie, half zipped, with matching knit mini shorts edged with a little frill. Fabric / transparency: Chunky cable knit, opaque. Cutouts / straps: None. Figure: Very full, large bust; narrow waist; wide hips and thick, soft thighs. Silhouette: Cute and sporty-cozy: a slightly loose hoodie over very short fitted shorts. Length: Hoodie to the hips, shorts at the upper thigh. Sleeves: Long sleeves. Footwear: White crew socks with pink frill trim and fuzzy pink slides. Accessories: Pink scrunchies on the braids. Makeup: Rosy blush, pink tinted lip balm. Hairstyle: Two low loose braids tied with pink scrunchies, soft bangs. Pose: Standing on one leg with the other knee bent up behind, one hand tugging the hood string.",
+   "img": "images/i1797598995130-6894b9bf.jpg",
+   "fav": false,
+   "nai": "pink hoodie, zip-up hoodie, half-zipped, cable knit, pink shorts, knit shorts, frilled shorts, white socks, frilled socks, fur slides, pink slippers, scrunchie, twin braids, low twin braids, bangs, standing on one leg, leg up, pulling hood string"
+  },
+  {
+   "id": "i1797598995131",
+   "cat": "c1797598967615",
+   "desc": "Main color: Lilac / white. Outfit: Oversized fluffy lilac sweater with a wide neckline, worn with short white bike shorts and chunky cream knit leg warmers. Fabric / transparency: Fuzzy mohair-like knit, opaque cotton-stretch shorts, ribbed knit leg warmers. Cutouts / straps: None; wide boat neckline shows the collarbones. Figure: Very full, large bust; narrow waist; wide hips and thick, soft thighs. Silhouette: Big soft oversized top over bare legs, leg warmers bunched at the ankles. Length: Sweater to the upper hips, shorts at the upper thigh, leg warmers from shin to ankle. Sleeves: Long wide sleeves. Footwear: Lilac fuzzy slippers. Accessories: None. Makeup: Fresh no-makeup look, sheer peach lip tint. Hairstyle: Big messy bun on top of the head with loose strands at the face. Pose: Front view, ankles crossed, both arms stretched up behind the head.",
+   "img": "images/i1797598995131-d986bde8.jpg",
+   "fav": false,
+   "nai": "lilac sweater, oversized sweater, fuzzy sweater, mohair, wide neckline, collarbone, white bike shorts, leg warmers, white leg warmers, fur slippers, messy bun, hair bun, loose strands, arms behind head, arms up, crossed ankles"
+  },
+  {
+   "id": "i1797598995132",
+   "cat": "c1797598967615",
+   "desc": "Main color: Olive / khaki green. Outfit: Ribbed olive knit tank top with a scoop neck, a long matching ribbed cardigan worn open and slipping off the shoulders, and high-waisted flared ribbed lounge pants. Fabric / transparency: Soft ribbed knit throughout, opaque. Cutouts / straps: Scoop neckline on the tank. Figure: Very full, large bust; narrow waist; wide hips and thick, soft thighs. Silhouette: Fitted top and pants with a loose long cardigan over them. Length: Cardigan to mid-thigh, pants to the floor. Sleeves: Sleeveless tank; long cardigan sleeves. Footwear: Cream knit socks, no shoes. Accessories: Olive knotted silk headband. Makeup: Soft brown eyeshadow, rosy mauve lips. Hairstyle: Very long loose soft waves pushed back with a knotted headband, center part. Pose: Walking toward the viewer, one hand holding the cardigan edge.",
+   "img": "images/i1797598995132-3d47f201.jpg",
+   "fav": false,
+   "nai": "olive tank top, ribbed tank top, scoop neck, cleavage, olive cardigan, long cardigan, open cardigan, off shoulder, flared pants, ribbed pants, lounge set, cream socks, no shoes, headband, knotted headband, very long hair, wavy hair, center part, walking"
+  },
+  {
+   "id": "i1797598995133",
+   "cat": "c1797598967615",
+   "desc": "Main color: White / pink. Outfit: White puff-sleeve cotton blouse with a scoop neck, a pink gingham mini skirt, and a frilly white cotton apron with lace trim tied in a big bow at the waist. Fabric / transparency: Crisp cotton blouse and apron, cotton gingham skirt, all opaque. Cutouts / straps: None. Figure: Very full, large bust; narrow waist; wide hips and thick, soft thighs. Silhouette: Sweet homemaker look: fitted bodice, apron flaring over a short skirt. Length: Apron and skirt at the upper thigh. Sleeves: Short puffed sleeves. Footwear: White ruffle ankle socks and pink ballet-flat house slippers. Accessories: Big white ribbon bow in the hair. Makeup: Glossy strawberry pink lips, blushed cheeks. Hairstyle: Low loose side ponytail tied with a big white ribbon bow, soft bangs. Pose: Leaning forward slightly, hands clasped behind the back, head tilted.",
+   "img": "images/i1797598995133-1a2983b9.jpg",
+   "fav": false,
+   "nai": "white blouse, puffy short sleeves, scoop neck, pink gingham skirt, miniskirt, white apron, frilled apron, lace trim, waist bow, frilled socks, ankle socks, pink flats, hair ribbon, white bow, side ponytail, low ponytail, bangs, leaning forward, hands behind back, head tilt"
+  },
+  {
+   "id": "i1797598995134",
+   "cat": "c1797598967615",
+   "desc": "Main color: Baby pink / white. Outfit: Y2K baby pink tracksuit: a cropped zip-up hoodie with a white rhinestone heart on the chest and matching low-rise wide flared lounge pants. Fabric / transparency: Soft velour-like jersey with a slight sheen, opaque. Cutouts / straps: None; bare midriff between the cropped hoodie and the low waistband. Figure: Very full, large bust; narrow waist; wide hips and thick, soft thighs. Silhouette: Fitted cropped top over very wide, flowing trousers. Length: Hoodie ends under the bust, pants pool to the floor. Sleeves: Long loose sleeves. Footwear: White fluffy slippers. Accessories: Pink fluffy headband, small pink heart stud earrings. Makeup: Shimmery pink eyeshadow, glossy pink Y2K lips. Hairstyle: Very long voluminous loose curls pushed back with a fluffy headband. Pose: Front view, both hands on the hips, weight on one leg.",
+   "img": "images/i1797598995134-12caf3ce.jpg",
+   "fav": false,
+   "nai": "pink tracksuit, velour, cropped hoodie, zip-up hoodie, rhinestone heart, midriff, navel, low-rise pants, flared pants, wide-leg pants, fur slippers, white slippers, pink headband, fluffy headband, heart earrings, very long hair, curly hair, hands on hips, y2k"
   }
  ]
 }
